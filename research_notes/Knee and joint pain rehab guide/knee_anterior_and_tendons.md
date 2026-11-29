@@ -1,9 +1,31 @@
-# Anterior knee pain and knee extensor-mechanism conditions
+# Anterior knee pain and knee extensor-mechanism conditions (scope #1)
 
-## 1. Distinguishing conditions (location, behaviour, self-tests)
-## 2. Patellofemoral pain (guidelines, exercise, prognosis)
-## 3. Patellar and quadriceps tendinopathy (protocols)
-## 4. Osgood-Schlatter, SLJ, fat pad, plica, bursitis, bipartite patella, chondral/PFOA
-## 5. Patellar instability/dislocation
-## 6. Movement deficits and risk factors
-## 7. Red flags and rupture
+NOTE ON SOURCING (read first): this session had limited tool access (jospt.org, bjsm.bmj.com, cochranelibrary.com, pmc.ncbi.nlm.nih.gov all blocked/unresolvable; WebSearch not used). Everything under "Cited Findings" was read from PubMed/Europe PMC abstracts or the Europe PMC full text of the JUMPER trial. Items under "Background knowledge (NOT verified this session)" come from the researcher's general clinical knowledge and need confirming before publication; they are listed so the report-writer knows what to check. Several conditions (plica, fat pad, bursitis, bipartite patella, quadriceps tendinopathy, SLJ, chondral/PFOA) got little or no primary-source retrieval - see Gaps.
+
+## Q1. How to tell the anterior-knee conditions apart (location, behaviour, self-tests)
+
+### Takeaway
+Location is the main discriminator: behind/around the kneecap = patellofemoral pain (PFP); inferior pole or along the patellar tendon = patellar tendinopathy; tibial tuberosity (adolescent) = Osgood-Schlatter; above the patella = quadriceps tendinopathy. The JUMPER trial itself used a 6-picture knee pain map and a single-leg squat/palpation to separate patellar tendinopathy from PFP.
+
+### Cited Findings
+- JUMPER eligibility: pain "exclusively at the inferior pole of the patella or anywhere along the course of the patellar tendon" in association with load; positive exam = tenderness at inferior patellar pole/tendon reproduced on palpation AND a single-leg squat; PFP provocation tests per the PFP consensus statement were used to EXCLUDE PFP; ultrasound positive if hypoechoic/structural change, AP tendon thickness >6 mm, or intratendinous Doppler flow. Pain map options: medial, lateral, posterior, "behind and around the patella", "directly under the patella or along the patellar tendon", "directly above the patella". — [Breda 2021, Europe PMC full text of PMC8070614](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8070614/fullTextXML); abstract [PubMed 33219115](https://pubmed.ncbi.nlm.nih.gov/33219115/)
+- PFP definition (2019 JOSPT CPG): insidious onset of poorly defined pain localised to the anterior retropatellar and/or peripatellar region, worse with loaded lower-limb activities (squatting, prolonged sitting, stairs up/down, jumping, running); can recur and persist for years. — [Willy 2019 JOSPT CPG, PubMed](https://pubmed.ncbi.nlm.nih.gov/31475628/)
+- Cochrane PFP definition: retropatellar or peripatellar pain, mostly when load is put on the extensor mechanism: stairs, squatting, running, cycling, or sitting with flexed knees; mainly adolescents and young adults. — [van der Heijden 2015 Cochrane](https://pubmed.ncbi.nlm.nih.gov/25603546/)
+- Osgood-Schlatter disease (OSD): overuse injury with pain/inflammation at the tibial tubercle in skeletally immature patients; affects ~10% of (physically active) adolescents. — [Ndjonko 2026 OJSM](https://pubmed.ncbi.nlm.nih.gov/41788553/); [Rathleff 2020 OJSM](https://pubmed.ncbi.nlm.nih.gov/32284945/); [SOGOOD protocol 2024](https://pubmed.ncbi.nlm.nih.gov/38643184/)
+- Infrapatellar fat pad (IFP): richly innervated (substance-P fibres); disorders present as burning or aching infrapatellar pain reproduced by manoeuvres that produce impingement; sagittal MRI is the usual imaging (fibrosis, inflammation, oedema). — [Dragoo 2012 Sports Med](https://pubmed.ncbi.nlm.nih.gov/22149697/)
+- Medial plica: remnant synovial fold, present at autopsy in ~1 in 3-4 knees (so common and usually asymptomatic); when symptomatic gives pain, crepitus, snapping/popping or effusion related to patellofemoral motion; mimics medial meniscal tear or maltracking; palpating the snapping plica at the medial patellar edge reproduces symptoms; MRI/US/arthrography show plicae but presence is not pathology. — [Dupont 1997 Clin Sports Med](https://pubmed.ncbi.nlm.nih.gov/9012563/)
+- PFP epidemiology: annual prevalence 22.7% in general population and 28.9% in adolescents; point prevalence in adolescents 7.2% (95% CI 6.3-8.3), 22.7% in female adolescent athletes; incidence in amateur runners ~1080/1000 person-years (very heterogeneous studies). — [Smith 2018 PLoS One SR/MA](https://pubmed.ncbi.nlm.nih.gov/29324820/) (Europe PMC record 29324820)
+- Patellar tendon rupture: typically men in 3rd-4th decade, high tensile load on a biologically weakened tendon; complete discontinuity inferior pole to tubercle. Paediatric: >95% male, basketball, usually distal, often with tibial tubercle fracture and patella alta. — [StatPearls 2026](https://pubmed.ncbi.nlm.nih.gov/30020647/); [Ashfaq 2026 Cureus](https://pubmed.ncbi.nlm.nih.gov/42824921/)
+
+### Background knowledge (NOT verified this session - confirm before publishing)
+- Location-behaviour cheat sheet: PFP = diffuse/behind kneecap, stairs/squat/sitting ("moviegoer sign"), no single tender point; patellar tendinopathy = single focal point at inferior pole (proximal posterior tendon), "warm-up" pattern, pain with jumping/decline squat, worse with load not after sitting; quadriceps tendinopathy = superior pole, older/heavier, pain with squat/stairs up; OSD = tender, often prominent tibial tubercle, 10-15 y (girls ~8-12, boys ~12-15), kneeling and jumping painful; SLJ = inferior pole of patella in 10-14 y, pain with jumping; fat pad = either side of patellar tendon, worse in full extension/hyperextension, prolonged standing; plica = medial patellar edge, snapping 30-60 deg flexion; prepatellar bursitis = swelling in FRONT of patella from kneeling; infrapatellar bursitis = swelling below patella over tendon; bipartite patella = superolateral pole, usually incidental (~2% of people, more in males).
+- Home tests: single-leg squat / step-down (pain reproduction), single-leg decline squat on 25-degree board (patellar tendon, used in the Rio isometric trials: [Rio 2015](https://pubmed.ncbi.nlm.nih.gov/25979840/)), palpation of inferior pole with knee extended (tendinopathy tender with knee extended; tenderness that disappears when the tendon is tensed at 90 deg flexion suggests fat pad), kneeling test, 10-second hold of a deep squat. Accuracy of individual tests is poor to moderate; none verified here.
+
+### Inferences
+- Because tenderness at the inferior pole + single-leg squat pain is how a specialist trial population was confirmed, a lay reader can use the same two-step (point-tenderness map + single-leg squat/decline squat) as a reasonable first sort, with the caveat that fat pad and PFP can coexist.
+- A clear "pain map" (one fingertip vs whole hand) is the simplest lay differentiator: one-finger focal = tendon/apophysis/plica/bursa; whole-hand diffuse = PFP.
+
+### Gaps
+- Published sensitivity/specificity/LR for PFP clinical tests (squat, step-down, patellar tilt, Clarke's, apprehension) not retrieved (jospt/BJSM blocked; PubMed searches did not surface the diagnostic-accuracy reviews). Do not quote numbers without verification.
+- No source retrieved for symptomatic bipartite patella, prepatellar/infrapatellar bursitis, quadriceps tendinopathy diagnosis, SLJ.
+

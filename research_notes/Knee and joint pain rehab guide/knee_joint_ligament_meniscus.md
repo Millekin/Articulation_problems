@@ -114,7 +114,7 @@
 ### Gaps
 - No accuracy data were retrieved for the **Ober** or **Noble compression** tests (ITB syndrome), the **dial test** (posterolateral corner), the **duck walk / deep squat** (posterior-horn meniscus), or **effusion tests** (bulge/stroke, patellar tap).
 - No study of lay people applying the Ottawa or Pittsburgh rules to themselves was found.
-- **UNVERIFIED (background knowledge, verify before use):**
+- **Not verified in either pass (background knowledge; treat as leads, NOT CONFIRMED):** the points below were not checked against primary sources.
   - The Ottawa rule applies to injuries within 7 days. It was derived in adults and later validated in children aged 2–16.
   - Stroke (bulge) test: graded 0, trace, 1+, 2+, 3+. Clinicians agree well on it (kappa about 0.75; Sturgill 2009 JOSPT).
   - Extension loss can be self-checked by the prone heel-height difference: lie face down with knees off the bed edge; 1 cm of heel-height difference is roughly 1° of flexion contracture.
@@ -171,9 +171,9 @@
 ### Gaps
 - No source was retrieved for formal imaging-appropriateness criteria (for example the ACR Appropriateness Criteria for acute or chronic knee pain).
 - The NICE NG226 text could not be fetched; the wording above comes from search snippets of the NICE pages.
-- **UNVERIFIED:**
-  - Culvenor 2019 figures by feature (from memory): cartilage defects about 11% under 40 vs about 43% at 40 or older; bone marrow lesions about 15% vs about 23%; osteophytes about 7% vs about 25%. Check the paper.
-  - Englund 2008 by symptom status: among people with radiographic OA, tear prevalence 63% in those with frequent knee symptoms vs 60% in those without; among people without radiographic OA, 32% vs 23%. About 61% of all people with tears had no knee pain in the previous month. This would reconcile the "63%" above and the AFP "55%".
+- **Verification pass 2 (29 Nov 2026):**
+  - **CONFIRMED with correction** — Culvenor 2019 (63 studies, 4,751 adults): cartilage defects 11% (<40 y) vs 43% (≥40 y); meniscal tear 4% vs 19%; bone marrow lesions 18% overall and osteophytes 25% overall; osteophyte prevalence rose with age but bone marrow lesion prevalence did not. The earlier "BML 15% vs 23%" and "osteophytes 7% vs 25%" were wrong or unconfirmed and are discarded — [PubMed 30032144](https://pubmed.ncbi.nlm.nih.gov/?term=Culvenor+asymptomatic+uninjured+knees+MRI+osteoarthritis+features+prevalence).
+  - **CONFIRMED** — Englund 2008 (NEJM, Framingham, n=991, age 50–90): tear prevalence 63% (radiographic OA with frequent symptoms) vs 60% (radiographic OA without symptoms); 32% vs 23% without radiographic OA; 61% of people with tears had no pain, aching or stiffness in the previous month; 19% (women 50–59) to 56% (men 70–90) overall — [PubMed 18784100](https://pubmed.ncbi.nlm.nih.gov/18784100/).
 
 ---
 

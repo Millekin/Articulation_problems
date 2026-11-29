@@ -47,3 +47,140 @@ Many tears are painless and age-related, so imaging alone does not prove a tear 
 
 ### Gaps
 - Moosmayer 10-year paper and Levy detailed protocol not retrieved; BESS/BOA timing guidance not retrieved.
+
+## 3. Calcific tendinopathy of the cuff
+
+### Takeaway
+Self-limiting in most; deposits resorb in a resorptive phase causing severe pain. Exercise is a supporting treatment; procedures (needle aspiration/lavage, shockwave, injection) are the main adjuncts (rating B/C).
+
+### Cited Findings
+- 2025 network meta-analysis (19 RCTs, 1,160 pts): PRP, EDTA-iontophoresis/injection, needle aspiration and ESWT ranked highest for function; EDTA, kinesiotape and needle aspiration for pain. Ranking probabilities only, low certainty. — [PubMed 41002287](https://pubmed.ncbi.nlm.nih.gov/41002287/)
+- 2025 JOSPT CPG explicitly covers tendinopathy with calcifications (recommendation detail not retrieved). — [PubMed 40165544](https://pubmed.ncbi.nlm.nih.gov/40165544/)
+
+### Inferences
+- [UNVERIFIED-background] Mechanical picture: calcium hydroxyapatite deposit in supraspinatus (most common), age 30-60, women > men; acute resorptive phase = sudden severe pain, often worse at night, patient guards the arm. Diagnosis: plain X-ray (AP in neutral/ER rotation) shows deposit; ultrasound shows echogenic deposit. Not a home-diagnosable condition; suspect if pain is very severe and abrupt without trauma. Exercise: gentle pendulum/active-assisted ROM in resorptive phase, loading once pain settles.
+
+### Gaps
+- Natural history percentages, shockwave dosing, injection steroids vs lavage trial data not retrieved.
+
+## 4. Frozen shoulder (adhesive capsulitis)
+
+### Takeaway
+Capsular fibrosis with pain then stiffness; loss of PASSIVE external rotation is the hallmark. Rating B: gentle, pain-tolerated mobility/exercise is standard, but trials show no clinically superior option among physio, MUA, capsular release at 12 months; early steroid injection is a useful adjunct.
+
+### Cited Findings
+- UK FROST (Lancet 2020; 503 pts, 3 arms): at 12 months Oxford Shoulder Score: manipulation under anaesthesia 38.3, arthroscopic capsular release 40.3, early structured physiotherapy (with steroid injection) 37.2; all mean differences below target difference, so no intervention clinically superior; capsular release 8 serious adverse events vs 2 for MUA; MUA most cost-effective. — [PubMed 33010843](https://pubmed.ncbi.nlm.nih.gov/33010843/)
+- JOSPT CPG 2013 adhesive capsulitis (Kelley et al.) is the guideline cited for this topic; abstract text not retrievable and no revision found in this session. — [PubMed 23636125](https://pubmed.ncbi.nlm.nih.gov/23636125/)
+- Cochrane review of manual therapy and exercise for adhesive capsulitis exists (Page 2014; conclusions not read) — [PubMed 25157702](https://pubmed.ncbi.nlm.nih.gov/25157702/)
+- Shoulder shrug sign is sensitive for stiffness disorders (Hegedus 2012). — [PubMed 22773322](https://pubmed.ncbi.nlm.nih.gov/22773322/)
+
+### Inferences
+- [UNVERIFIED-background] Staging: freezing (painful, 2-9 months, night pain), frozen (stiff, 4-12 months), thawing (months to ~2 years); total often 1-3 years, with mild residual loss in a minority (contested). Strong association with diabetes (~10-20% of diabetics), thyroid disease, Dupuytren, post-immobilisation/surgery. Home test: lie on back, partner moves arm - passive ER at side stops at <50% of the other side with firm "capsular" end-feel, plus restricted abduction/hand-behind-back; active = passive limitation (unlike cuff tear). Clinic: X-ray to exclude OA/locked posterior dislocation (both also lose ER), ultrasound/MRI not usually needed; check HbA1c/TFT.
+- [UNVERIFIED-background] Exercise protocol: stay within "moderate/tolerable" stretch (pain <=4-5/10, settling within an hour) rather than forceful end-range stretching, which can flare pain in the freezing stage; 3-5 sessions daily of 3-5 reps held 20-30 s: table-slide forward flexion, pendulum, supine stick-assisted ER at side, cross-body and sleeper-style stretch later, towel behind-back; strengthening added in thawing. Steroid injection (intra-articular) in painful phase gives faster pain relief for several weeks; hydrodilatation an option.
+- Red flag: bilateral rapid stiffness, fever, trauma, or locked ER after a fall/seizure/shock (posterior dislocation) - see Section 5.
+
+### Gaps
+- Natural-history systematic review (search returned nothing); hydrodilatation and injection effect sizes not retrieved.
+
+## 5. Instability: traumatic anterior dislocation, atraumatic/MDI, posterior
+
+### Takeaway
+Traumatic anterior dislocation in the young recurs often with rehab alone, so surgical stabilisation reduces recurrence (rating C for young contact athletes, B otherwise). Multidirectional instability is a rehab-first condition (rating A/B) with a validated programme (Watson).
+
+### Cited Findings
+- Meta-analysis (5 studies, 259 pts, mean age ~23, mean follow-up ~60 mo): recurrent instability 6.3% after surgical stabilisation vs 46.6% with sling-only treatment; subsequent instability surgery 4.0% vs 30.8%; similar when nonoperative group immobilised in internal rotation. — [PubMed 35148222](https://pubmed.ncbi.nlm.nih.gov/35148222/)
+- Warby 2018 RCT (MDI): 12 sessions of the Watson MDI programme beat the Rockwood programme: WOSI +11.1 at 12 wk and +12.6 at 24 wk, MISS +15.4 at 24 wk, lower pain at 24 wk. — [PubMed 29048942](https://pubmed.ncbi.nlm.nih.gov/29048942/)
+- Current follow-up RCT of Watson Instability Programme (WIP1) incl. brain imaging, ongoing (protocol 2024). — [PubMed 38373861](https://pubmed.ncbi.nlm.nih.gov/38373861/)
+
+### Inferences
+- [UNVERIFIED-background] Traumatic anterior: fall on abducted-externally rotated arm; apprehension (fear of slipping out) in abduction/ER ("stop sign/throwing" position), relocation test relieves it (Hegedus: relocation sens 52% for SLAP, apprehension more specific for anterior instability). Recurrence <20 y old ~70-90% without surgery, falling with age. Reduction at A&E then X-ray; MRI/MR arthrogram for Bankart/Hill-Sachs, glenoid bone loss; axillary lateral view for posterior. Return to contact sport 4-6 months after stabilisation; rehab progresses rotator cuff/scapular control from isometrics to closed- then open-chain, perturbation, then sport-specific.
+- [UNVERIFIED-background] Watson MDI programme: stage 1 teach "scapular setting" and muscle-pattern retraining (correcting overactive pec major/lat dorsi/deltoid that translates humerus; 'drive' of rotator cuff with scapula in neutral); stage 2 progressive control in daily positions, avoiding provocative positions; stage 3 strength/endurance with controlled range; stage 4 return to functional/sport. Home test for hypermobility: Beighton score >=4-5/9, sulcus sign (traction of arm at side creates gap under acromion), shoulder subluxing voluntarily. Stanmore classification: traumatic structural (I), atraumatic structural (II), muscle patterning/non-structural (III) - not verified here.
+- Posterior instability: pain/subluxing when pushing/bench press or arm flexed/adducted/internally rotated (Jerk, Kim tests); lock in internal rotation after seizure/electric shock = locked posterior dislocation, emergency (missed in ~50% initially) - no PMID retrieved.
+
+### Gaps
+- Immobilisation in external rotation trials, return-to-sport criteria, Stanmore original source not retrieved.
+
+## 6. Labrum / SLAP and long head of biceps (LHB) tendinopathy
+
+### Takeaway
+Diagnostic tests are weak; SLAP tears are common incidental findings in overhead athletes and older adults, and surgery for degenerative SLAP is not clearly better than sham/rehab. Exercise-first (rating B).
+
+### Cited Findings
+- Hegedus 2012: for SLAP, relocation test best sensitivity (52%), Yergason's best specificity (95%), compression-rotation best LR+ 2.81; passive distraction test highly specific (LR+ >=5, single study) — no single test reliably diagnoses SLAP. — [PubMed 22773322](https://pubmed.ncbi.nlm.nih.gov/22773322/)
+- A randomised sham-controlled trial of SLAP repair vs biceps tenodesis vs sham surgery exists (Schrøder, Norway); the retrieved abstract was only the sick-leave secondary report: no significant difference in sick leave among sham, repair and tenodesis. — [PubMed 32241790](https://pubmed.ncbi.nlm.nih.gov/32241790/)
+
+### Inferences
+- [UNVERIFIED-background] LHB tendinopathy: anterior shoulder pain over bicipital groove (~3 inches below front of acromion), worse with overhead and lifting, "Speed's" and "Yergason's" tests; commonly accompanies cuff pathology; treat like cuff tendinopathy (isometric -> eccentric loading, avoid heavy curls/chin-ups temporarily); tenodesis/tenotomy for failure after ~6-12 months. SLAP: deep pain/clicking with overhead throwing, labrum seen on MR arthrogram (sens ~ 90%+), but many asymptomatic.
+
+### Gaps
+- Primary sham-controlled SLAP trial results and LHB exercise-specific trials not retrieved.
+
+## 7. Scapular dyskinesis and winging
+
+### Takeaway
+Dyskinesis is a weak risk marker, not a diagnosis; exercise addresses the shoulder, not "scapular position" per se. True winging with a nerve palsy is a medical problem.
+
+### Cited Findings
+- Hickey 2018 meta-analysis (5 prospective studies, 419 asymptomatic athletes): scapular dyskinesis at baseline carried 43% higher risk of later shoulder pain (35% vs 25% over 9-24 mo; RR 1.43, CI 1.05-1.93). Modest, in athletes only; dyskinesis is also common in people without pain. — [PubMed 28735288](https://pubmed.ncbi.nlm.nih.gov/28735288/)
+- Holmgren 2012 included scapular stabiliser exercises as part of the specific programme (cannot separate their effect). — [PubMed 22349588](https://pubmed.ncbi.nlm.nih.gov/22349588/)
+
+### Inferences
+- [UNVERIFIED-background] Home: wall push-up or "push-up plus" looking from behind (partner/mirror/video): medial border of scapula lifts off ribs (winging) - mild winging with fatigue is common; marked winging at rest with arm weakness suggests long thoracic (serratus anterior; winging worse pushing/forward) or spinal accessory (trapezius; drooping shoulder, weak shrug, winging worse with abduction) palsy; most recover over 6-24 months with conservative care; refer for EMG/neurology if progressive or after trauma/surgery. Scapular-focused exercise vs general exercise: no consistent superiority [UNVERIFIED - no review retrieved].
+
+## 8. Throwing/overhead athlete shoulder (GIRD, internal impingement), swimmer's shoulder
+
+### Takeaway
+Prevention exercise programmes in the warm-up reduce shoulder problems (modest effect); GIRD and cuff/scapular weakness are modifiable risk factors. Rating A/B.
+
+### Cited Findings
+- OSTRC Shoulder Injury Prevention Programme (Andersson 2017 BJSM; cluster RCT, 45 elite handball teams, 660 players, 7-month season): delivered by coaches/captains 3x/week in warm-up; exercises to increase glenohumeral internal rotation, external-rotation strength, scapular muscle strength, kinetic chain and thoracic mobility. Prevalence of shoulder problems 17% vs 23% (OR 0.72, CI 0.52-0.98); substantial problems 5% vs 8% (OR 0.78, CI 0.53-1.16, not significant). — [PubMed 27313171](https://pubmed.ncbi.nlm.nih.gov/27313171/)
+- Reduced rotation, ER weakness and scapular dyskinesis are named risk factors in that trial's background; Hickey 2018 RR 1.43 for dyskinesis. — [PubMed 27313171](https://pubmed.ncbi.nlm.nih.gov/27313171/), [PubMed 28735288](https://pubmed.ncbi.nlm.nih.gov/28735288/)
+- 2025 JOSPT CPG includes return to function/sport for elite and recreational athletes. — [PubMed 40165544](https://pubmed.ncbi.nlm.nih.gov/40165544/)
+
+### Inferences
+- [UNVERIFIED-background] GIRD = loss of internal rotation >18-20 degrees vs other arm; clinically what matters is total arc (IR+ER) deficit >5 degrees; measure supine with scapula stabilised (partner + phone inclinometer). Treat with cross-body (horizontal adduction) and sleeper stretch 30 s x 3-5, daily; sleeper stretch only to mild pull. Internal impingement: posterior shoulder pain in late cocking (abducted/ER), relocation test relieves; tx = posterior capsule mobility, cuff/scapular strength, kinetic-chain, throwing volume/rest rules. Thrower's Ten (band ER/IR at 0 and 90 degrees, rows, prone T/Y, push-up plus, etc., ~2-3 sets x 10-15, 3-5x/week) is a standard programme - dose not verified. Swimmer's shoulder: anterior-superior pain in freestyle/butterfly, tx: stroke correction (bilateral breathing, hand entry), cuff/serratus strength, reduce paddles/volume; activity-specific detail belongs to the swimming/throwing researcher (#9).
+
+### Gaps
+- Exact OSTRC exercise doses (sets/reps/progression), Thrower's Ten source, GIRD cut-offs and workload (acute:chronic) data not retrieved.
+
+## 9. AC joint sprain, AC osteoarthritis, distal clavicle osteolysis; glenohumeral OA; pectoralis major tear; suprascapular neuropathy
+
+### Takeaway
+Little sourced evidence retrieved this session; section is background knowledge with lower confidence. Point tenderness over AC joint + cross-body pain separates AC problems from cuff problems.
+
+### Cited Findings
+- None retrieved with sources for these specific conditions (see Gaps).
+
+### Inferences
+- [UNVERIFIED-background] AC sprain (Rockwood I-III conservative, rating A/B: sling few days, then ROM, scapular/cuff strength, 6-12 wk; IV-VI or high-demand manual workers considered for surgery). AC OA/osteolysis: pain directly over AC joint at top of shoulder, worse with cross-body adduction, bench press/dips/push-ups, sleeping on it; weightlifter's osteolysis shows lucent resorption of distal clavicle on X-ray; tx = stop/modify triggering lifts 6-12 weeks (use neutral/narrow grip, floor press, avoid dips/deep flys), local steroid injection (also diagnostic), distal clavicle excision if failing; rating B.
+- [UNVERIFIED-background] Glenohumeral OA: deep aching, crepitus, loss of passive ER and global motion, X-ray joint narrowing/osteophytes (Grashey view); age >60; exercise helps pain/function (strengthening within comfortable range, low-impact) but cannot restore cartilage; arthroplasty if end-stage (rating B/C). Differentiate from frozen shoulder: X-ray.
+- [UNVERIFIED-background] Pectoralis major tear: sudden "pop" during bench press/eccentric lowering in young male lifters; bruising chest/axilla, loss of anterior axillary fold; acute complete tear in active people usually repaired within ~8 weeks (rating C); partial tears rehab (B). Imaging MRI/US.
+- [UNVERIFIED-background] Suprascapular neuropathy: posterior/lateral shoulder ache, weak and wasted infraspinatus (± supraspinatus) without much pain with movement; overhead athletes (volleyball), cyst compression at spinoglenoid notch; EMG/MRI; rating B (stop causing activity, rehab; decompress cysts).
+
+### Gaps
+- No primary sources fetched for AC joint, GH OA, pec major, or suprascapular neuropathy. Report writer should search or mark as general knowledge.
+
+## 10. Referred pain and red flags (stop self-managing)
+
+### Takeaway
+Shoulder pain unchanged by shoulder movement but changed by neck movement, exertion, breathing or meals points away from the shoulder joint.
+
+### Cited Findings
+- Imaging/exam caveat: rotator cuff abnormalities occur in up to 62% of people >=80 even without symptoms (so an incidental finding doesn't exclude a non-shoulder cause). — [PubMed 25441568](https://pubmed.ncbi.nlm.nih.gov/25441568/)
+- BMJ Rapid Recommendation says frozen shoulder may follow decompression surgery (harm of unnecessary surgery) — [PubMed 30728120](https://pubmed.ncbi.nlm.nih.gov/30728120/)
+
+### Inferences
+- [UNVERIFIED-background] Referred sources: cervical radiculopathy (neck-movement/Spurling reproduces arm pain, dermatomal numbness, relief with hand-on-head "shoulder abduction relief sign"; cross-ref neck researcher #8); cardiac (exertional left shoulder/arm/jaw pain, breathlessness, sweating - call emergency services); diaphragm/gallbladder/liver (right shoulder-tip pain, pleuritic or after meals; ruptured spleen left shoulder-tip after trauma); lung apex/Pancoast (shoulder-arm pain, Horner's, hand weakness, smoker); pleurisy/pneumothorax.
+- [UNVERIFIED-background] Go to urgent care/hospital: hot swollen painful joint + fever (septic arthritis); inability to move arm after a fall/deformity (fracture/dislocation; locked internal rotation after seizure/shock = posterior dislocation); sudden pop with loss of active elevation (acute cuff/pec tear; see surgeon within days-2 weeks); constant unrelenting night pain, weight loss, history of cancer (tumour/metastasis); progressive weakness, numbness or muscle wasting (nerve lesion, cervical myelopathy); chest pain/breathlessness; failure of 12 weeks of well-dosed exercise; neurovascular compromise (cold, pale, pulseless arm, swelling - axillary/subclavian thrombosis).
+
+### Gaps
+- No sourced references for red-flag lists; NICE CKS shoulder pain was not fetched.
+
+## Cross-cutting quantitative summary (all sourced above)
+- Surgery vs sham for subacromial pain: no clinically important difference (CSAW OSS diff -1.3; FIMPACT VAS difference <MCID 15). Recommendation against decompression: BMJ 2019 (strong).
+- Specific exercise 12 wk: Constant +24 vs +9 (Holmgren); surgery chosen 20% vs 63%.
+- Cuff tear imaging prevalence: 0% age 20-40s to 36.6% in 80s full-thickness (Minagawa); abnormalities 9.7% to 62% (Teunis).
+- Tear management: physio non-inferior at 6 yr for small supraspinatus tears over 55 (Kukkonen) but repair superior at 15 yr in Norwegian trial (Moosmayer) - evidence conflicting, differences by tear size/age/design.
+- Frozen shoulder: three treatments equivalent at 12 mo (FROST).
+- Anterior dislocation in ~23-year-olds: recurrence 46.6% non-op vs 6.3% surgical.
+- Dyskinesis RR 1.43; OSTRC programme OR 0.72 for shoulder problems.

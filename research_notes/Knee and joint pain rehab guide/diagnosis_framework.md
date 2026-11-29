@@ -97,3 +97,73 @@ Imaging shows structure, not pain. Many "abnormal" findings (disc bulges, menisc
 ### Gaps
 - Heerey 2018 hip, Teunis 2014 shoulder, Webster 2013 nocebo, and later (2019-2026) RCTs on imaging-report wording were not retrieved. Radiation dose numbers are from memory (to verify against ACR/UK HPA tables).
 
+
+## 5. Labs and other tests
+
+### Takeaway
+Most mechanical joint pain needs no blood tests. Labs are for suspected inflammatory, crystal, infective, metabolic or bone-health problems; they are interpreted in context (a normal CRP does not exclude arthritis; a positive ANA/RF is common in healthy people). Joint aspiration is the key test for a hot swollen joint. Instrumented testing is rarely needed for individuals.
+
+### Cited Findings (all [background]; not re-verified this session)
+- CBC (anaemia, leucocytosis, myeloma/leukaemia clues); CRP/ESR (non-specific inflammation; useful with fever, night pain, suspected infection/PMR/GCA; ESR rises with age); RF and anti-CCP (anti-CCP ~95% specific for RA, RF less specific; test only if inflammatory arthritis suspected — ACR/EULAR 2010 RA criteria [https://ard.bmj.com/content/69/9/1580](https://ard.bmj.com/content/69/9/1580)); ANA (low specificity; only with features of connective tissue disease; ~20-30% of healthy adults positive at 1:40); HLA-B27 (axial SpA; positive in ~6-8% of white population, so useful only with a clinical picture; ASAS criteria); serum urate (can be normal during a gout flare; crystal confirmation by joint fluid analysis; ACR/EULAR 2015 gout criteria [https://ard.bmj.com/content/74/10/1789](https://ard.bmj.com/content/74/10/1789)); joint aspiration (WBC >50,000/µL suggests infection, but lower counts do not exclude it; Gram stain/culture, crystals under polarised light; gout and septic arthritis can co-exist); vitamin D, calcium, PTH, TSH, ferritin, testosterone/oestrogen status, DEXA in suspected bone stress injury/RED-S (low energy availability; IOC RED-S consensus 2023 [https://bjsm.bmj.com/content/57/17/1073](https://bjsm.bmj.com/content/57/17/1073)); NCS/EMG (for suspected radiculopathy/entrapment neuropathy with persistent numbness/weakness; abnormalities may not appear until 2-3 weeks after nerve injury; confirms but does not locate pain source); diagnostic anaesthetic injections (e.g., intra-articular hip lidocaine with >50-90% pain relief supports intra-articular source; facet/medial-branch blocks have false-positive rates 25-40% with single blocks; value is for localisation, effect short-lived); instrumented testing: isokinetic dynamometry (research/return-to-sport strength profiling), force plates (jump/landing asymmetries), 3D gait/motion capture and pressure plates (research, specialist labs; limited evidence for changing diagnosis in routine care).
+
+### Inferences
+- Home users should not self-order labs; flag blood tests only as "ask your clinician if: swelling in several joints, prolonged morning stiffness, fevers, rash, or unexplained fatigue".
+
+### Gaps
+- All figures in this section are unverified in this session; the writer should cite them to the listed guideline URLs or omit specific numbers.
+
+## 6. Red flags and triage ladder
+
+### Takeaway
+Red flags are screening prompts, not diagnoses: individually most have poor accuracy (many false positives), so clusters, severity and trajectory matter. The truly urgent combinations are: suspected cauda equina, suspected fracture with deformity/inability to bear weight, hot swollen joint with fever (septic arthritis), suspected DVT/compartment syndrome/limb ischaemia, neurological deficit that is progressing, and chest pain/dyspnoea.
+
+### Cited Findings
+- Downie 2013 BMJ (14 studies, 53 red flags; no pooling): for fracture, highest post-test probabilities — older age 9% (3-25%), prolonged corticosteroid use 33% (10-67%), severe trauma 11% (8-16%), contusion/abrasion 62% (49-74%), multiple red flags 90% (34-99%); for malignancy, history of cancer 33% (22-46%); only a small subset of guideline red flags had evidence of being informative; authors suggest revising guidelines. [verified-search] — [Downie 2013 PMC3898572](https://pmc.ncbi.nlm.nih.gov/articles/PMC3898572/); [BMJ doi 10.1136/bmj.f7095](https://doi.org/10.1136/bmj.f7095)
+- Finucane 2020 IFOMPT: four spinal pathologies; red flags remain useful when combined with history/exam; absence of high-quality accuracy data. [verified-search] — [IFOMPT PDF](https://www.ifompt.org/site/ifompt/International%20Framework%20for%20Red%20Flags%20for%20Potential%20Serious%20Spinal%20Pathologies%20master%20copy%20.pdf)
+- Henschke 2009 (Arthritis Rheum): in primary care, fracture prevalence ~4% of acute LBP; cancer <1%; most individual red flags had LR+ not strongly informative [background; [Henschke 2009](https://doi.org/10.1002/art.24624)].
+
+Red-flag lists [background; synthesised from IFOMPT 2020, NICE, and common guidance]:
+- **Fracture:** significant trauma (or minor trauma in older/osteoporotic/long-term steroid users); localised bony tenderness; deformity; inability to bear weight; pain with percussion/hop; sudden severe night/rest pain at stress-fracture sites (femoral neck, navicular, tarsals, tibia anterior cortex, 5th metatarsal base, sacrum, pars) especially with low energy availability.
+- **Septic arthritis/infection:** a single hot, red, swollen, very painful joint with fever/malaise and inability to move it; recent injection/surgery/prosthesis, IV drug use, immunosuppression, diabetes -> **emergency department same day** (untreated septic arthritis destroys cartilage in days).
+- **Malignancy:** history of cancer, unexplained weight loss, age >50 with new persistent pain, constant night pain unrelieved by position, pain not mechanical.
+- **Cauda equina:** new bladder/bowel dysfunction (retention, incontinence, loss of urge), saddle numbness, genital sensory change/sexual dysfunction, bilateral or progressive leg weakness/sciatica -> **emergency now**.
+- **Cervical myelopathy:** gait unsteadiness, clumsy hands, bilateral hand numbness, Lhermitte sign, Hoffmann/hyperreflexia -> urgent specialist assessment.
+- **Cervical artery dissection:** new unusual severe neck/head pain, especially after trauma/manipulation, with dizziness, diplopia, dysarthria, dysphagia, drop attacks, facial numbness, Horner's -> **emergency (stroke pathway)** (IFOMPT cervical framework 2020 [https://www.ifompt.org/Cervical%20framework](https://www.ifompt.org/)).
+- **Inflammatory arthritis:** persistent swelling of ≥1 joints >6 weeks, morning stiffness >30-60 min, small-joint involvement, psoriasis, uveitis, family history -> GP/rheumatology within weeks; urgent (days) when suspected persistent synovitis of unknown cause or giant cell arteritis/PMR symptoms (new headache/jaw claudication/visual loss -> same day).
+- **Gout/pseudogout:** abrupt hot, red, exquisitely tender joint (big toe, knee, wrist), often peaking within 12-24 h; needs same-day assessment to exclude infection if fever or first episode.
+- **DVT/PE:** unilateral calf pain/swelling/warmth after immobilisation/travel/surgery (Wells score); breathlessness/pleuritic chest pain -> emergency.
+- **Compartment syndrome:** pain out of proportion after injury/crush/cast, tense swollen compartment, pain on passive stretch, paraesthesia -> emergency. Exertional compartment syndrome: reproducible exertional pain/tightness that resolves with rest -> routine.
+- **Vascular vs neurogenic claudication:** vascular — calf cramp at a consistent walking distance, relieved within minutes by standing still, cool/pale feet, absent pulses; neurogenic — leg/buttock pain/heaviness with walking or standing, relieved by sitting/flexion (stoop), shopping-cart sign. Acute limb ischaemia (6 Ps: pain, pallor, pulselessness, paraesthesia, paralysis, poikilothermia) -> emergency.
+- **Children/adolescents:** limp or hip/knee pain in a 10-16-year-old (SCFE, esp. overweight, limited hip internal rotation), 4-10-year-old limping with groin/knee pain (Perthes), irritable hip with fever (septic) -> same-day assessment; no X-ray of knee only (include hip).
+- **AVN:** deep groin/hip pain with risk factors (steroids, alcohol, sickle cell, lupus, previous hip fracture) -> MRI-led work-up within days-weeks.
+- **Systemic/visceral:** chest pain with exertion/dyspnoea/sweating (call emergency), right shoulder tip pain with abdominal pain, flank pain with fever/haematuria, pulsatile abdominal mass with back pain (AAA, emergency).
+- **Neurological emergency (any region):** rapidly progressing weakness, foot drop, new loss of sensation over several days.
+
+**Triage ladder (practical synthesis; derived from IFOMPT 2020 and NICE principles)** [background]:
+1. **Emergency department/call emergency services now:** cauda equina features; suspected septic joint (hot swollen joint + fever); suspected fracture with deformity/unable to bear weight/open wound; limb pale/cold/pulseless; compartment syndrome; chest pain/breathlessness; signs of stroke/dissection; rapidly progressive weakness; severe trauma.
+2. **Same day to 24-48 h (urgent GP/urgent care/same-day physio):** new hot swollen joint without fever; unexplained constant night pain; unilateral calf swelling; locked knee after injury; suspected tendon rupture; Ottawa-positive ankle/knee; haemarthrosis (swelling within 2 h); worsening numbness/weakness; history of cancer with new bone pain.
+3. **Within 1-3 weeks (GP/physio/sports medicine):** pain not settling after 1-2 weeks or limiting function; recurrent swelling; persistent morning stiffness >30-60 min with multiple joints; mild progressive weakness; suspected inflammatory arthritis (rheumatology within 3 days if persistent synovitis suspected per NICE).
+4. **Self-manage with monitoring (2-6 weeks):** load-dependent, localised pain with no red flags, improving or stable, able to walk and sleep; apply load modification and progressive loading, track diary and PROM.
+
+### Inferences
+- Because individual red flags are weak (Downie 2013), the ladder should emphasise combinations, trajectory and severity; absence of red flags does not exclude serious disease, and a single flag (e.g., age >50) should not alone trigger imaging.
+
+### Gaps
+- Henschke 2009 numbers, the IFOMPT 2020 cervical framework URL, NICE referral-time specifics and Wells score thresholds were not fetched; cited from memory.
+
+## 7. Judging a failing self-management trial
+
+### Takeaway
+Reasonable time-frames: expect a clear trend (pain, function or PROM score) within 2-6 weeks for most mechanical overuse problems with appropriate load management; escalate earlier for worsening, new neurological signs, or red flags. Judge on function and trend (diary, PROM, performance tests relative to MCID/MDC), not a single day.
+
+### Cited Findings
+- Acute LBP and most MSK pain: natural history favours substantial improvement in the first 6 weeks, so non-specific LBP imaging is discouraged <6 weeks absent red flags (Choosing Wisely) [background; [choosingwisely.org](https://www.choosingwisely.org)]; the Örebro/STarT Back tools identify patients at risk of persistence for earlier intervention [background; [STarT Back, Hill 2011 Lancet](https://doi.org/10.1016/S0140-6736(11)60937-9)].
+- NPRS MCID ≈ 2 points or 30% change (IMMPACT) [background; [PubMed 18054344](https://pubmed.ncbi.nlm.nih.gov/18054344/)].
+
+### Inferences (proposed decision rules; clinical consensus, not trial-validated)
+- Stop and seek care if: worse after 1-2 weeks of consistent load modification; new night/rest pain; new swelling, locking, giving way, numbness/weakness; pain not improved by >=30% (or PROM change < MCID) by 4-6 weeks; unable to do daily tasks, or pain spreading.
+- Pattern interpretation: "better with load reduction but flares on return" -> loading too fast or capacity insufficient (needs graded progression, physio); "no response to any change" -> reconsider source (referred, inflammatory, nociplastic); "pain same but function improving" is still progress.
+- Next steps: physio/sports medicine assessment -> targeted imaging only if it will change management -> specialist referral after 3 months of well-delivered rehab with persistent disabling pain and concordant imaging (surgical or injection decisions).
+
+### Gaps
+- No source defined universal "failure" timeframes; those above are synthesis. Condition-specific timeframes belong to the other researchers' notes.
