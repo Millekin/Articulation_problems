@@ -2,8 +2,8 @@
 
 **Sourcing status (read first).** Researched 2026-11-29. Twenty web searches ran before the shared per-turn web-search budget ran out. Full-text fetching was blocked in this session (acsm.org and pubmed.ncbi.nlm.nih.gov could not be reached). As a result:
 1. Every bullet under "Cited Findings" was verified this session, but against search-result abstracts and summaries, not full texts.
-2. Bullets tagged **UNVERIFIED-BK** (all in "Gaps") come from background knowledge of well-known papers and were NOT confirmed this session. Confidence is marked (high/moderate), and the numbers should be verified before publication or presented with caution.
-3. "Inferences" are syntheses and practical rules drawn from the cited findings. Where one also leans on UNVERIFIED-BK items, it says so.
+2. **Pass 2 (29 Nov 2026, verification):** abstracts were retrieved from PubMed and the NICE NG226 page read directly. CONFIRMED with URLs: Silbernagel 2007 (design only), Kongsgaard 2009, Beyer 2015, WHO 2020 aerobic minutes and muscle-strengthening recommendation, ACSM 2026 position stand (new; supersedes 2009), Currier 2023, Hughes 2017 and a 2026 BFR meta-analysis, Behm 2016, Lauersen 2014 and 2018 (2018 wording corrected: percentage points), Messier 2005, Morton 2018 (plateau 1.62 g/kg/day), Spiering 2021, Coombes 2013, McAlindon 2017, Pereira 2022, RESTORE, FIDELITY, Wartolowska 2014, Ardern 2014, Grindem 2016, Buist 2008, Nicolson 2017, Shaw 2017 (weak: n=8, blood marker). NOT CONFIRMED (remain background knowledge; low confidence): Thomeé/Silbernagel numeric pain thresholds (5/10, next-morning), HSR loading schedules, WHO ≥2 days/≥3 days wording, Patterson BFR parameters, tendon/muscle/bone/LIFTMOR timelines, IASP definition, Louw PNE, fear-avoidance literature, Derry/Johnson/Dupuy/Lim adjunct figures, FIFA 11+ and other programme effect sizes, Mitchell/NSCA ageing figures, Sherrington falls figures, ISSN protein range. Evidence on isometrics for analgesia remains negative-to-mixed. Items tagged NOT CONFIRMED below were unconfirmed after a reasonable attempt or not attempted for budget reasons. Confidence is marked (high/moderate), and the numbers should be verified before publication or presented with caution.
+3. "Inferences" are syntheses and practical rules drawn from the cited findings. Where one also leans on NOT CONFIRMED items, it says so.
 
 Cross-references: condition-specific protocols are covered by researchers #1–#8, sport-specific prevention programmes by #9, and diagnosis and red flags by #10.
 
@@ -32,26 +32,19 @@ Tissues adapt slowly and in proportion to the *intensity* of load. Tendon stiffn
 - The "active ingredient" for tendon adaptation is load intensity kept up over months. Contraction type (isometric, slow heavy isotonic, eccentric) can be chosen for tolerance and convenience, as long as the load eventually becomes heavy.
 - Measurable structural tendon change needs more than 12 weeks, so gains in pain and function in the first weeks are mostly neural and pain-system changes. Set expectations accordingly: at least 12 weeks of consistent loading before judging a tendon programme, and 6–12 months for full recovery from stubborn tendinopathy.
 - Running dose vs OA looks U-shaped: both sedentary people and elite-volume runners do worse than recreational runners. "Running wears out your knees" is therefore a MYTH at recreational doses. This rests on observational evidence, so confounding is possible.
-- Lay timeline heuristic (verified tendon data plus the UNVERIFIED-BK muscle and bone data below):
+- Lay timeline heuristic (verified tendon data plus muscle and bone heuristics that are NOT CONFIRMED, see Gaps):
   - Weeks 1–4: neural strength gains and pain modulation.
   - Weeks 6–12: visible muscle growth.
   - 12 weeks and beyond: tendon material change.
   - 6–12+ months: bone density change and full recovery from chronic tendinopathy.
 
 ### Gaps
-- The budget ran out before muscle, bone, cartilage and ligament timelines could be verified. UNVERIFIED-BK:
-  - (high) Adult tendon core collagen is essentially not renewed after skeletal maturity (carbon-14 "bomb-pulse" study, Heinemeier et al. 2013, FASEB J). Review: Magnusson & Kjaer 2019, J Physiol, "The impact of loading, unloading, ageing and injury on the human tendon".
-  - (moderate) After a loading bout, tendon collagen synthesis roughly doubles by about 24 h and stays raised for about 72 h. Breakdown also rises, so net collagen balance may be negative for the first 1–1.5 days before turning positive (Miller et al. 2005, J Physiol; Magnusson et al. 2010, Nat Rev Rheumatol). This is the usual rationale for 48–72 h between heavy sessions that load the same tendon (e.g., heavy slow resistance 3×/week).
-  - (high) Early strength gains (first 2–4 weeks) are mainly neural (Moritani & deVries 1979).
-  - (moderate) Hypertrophy can be detected after about 3 weeks (~20 days of training; Seynnes et al. 2007, J Appl Physiol). Early increases in CSA partly reflect muscle oedema and damage (Damas et al. 2016, J Physiol). Robust hypertrophy typically shows at 6–12 weeks.
-  - (high) A bone remodelling cycle takes about 3–6 months, and bone density (DXA) changes take 6–12 months or more to detect.
-  - (moderate-high) LIFTMOR RCT (Watson et al. 2018, J Bone Miner Res), in postmenopausal women with low bone mass:
-    - Programme: 8 months of supervised 30-min sessions 2×/week. High-intensity resistance training (5 sets × 5 reps at >80–85% 1RM: deadlift, back squat, overhead press) plus impact (jumping chin-ups with drop landings).
-    - Lumbar spine BMD about +2.9% vs −1.2% in controls; femoral neck about +0.3% vs −1.9%.
-    - No serious adverse events.
-  - (moderate-high) Cartilage: a systematic review of RCTs (Bricca et al. 2019, BJSM) found no evidence that exercise harms knee cartilage in people with, or at risk of, knee OA. Unloading or immobilisation thins cartilage.
-  - (moderate) Ligament healing runs from inflammation (days) to proliferation (weeks) to remodelling (months to years). Healed ligament stays mechanically inferior for a year or more (Frank 2004 review).
-  - (high) Mechanotransduction framing for lay explanation: Khan & Scott 2009, BJSM, "Mechanotherapy: how physical therapists' prescription of exercise promotes tissue repair".
+- **Muscle, bone, cartilage and ligament timelines — pass 2 result: NOT CONFIRMED.** No primary source was retrieved for these background-knowledge figures; present them as rough heuristics only:
+  - Adult tendon core collagen is essentially not renewed after maturity (Heinemeier 2013 carbon-14 study; Magnusson & Kjaer 2019) — not retrieved.
+  - Tendon collagen synthesis rises for about 72 h after loading, net balance possibly negative for 1–1.5 days (Miller 2005; Magnusson 2010) — not retrieved; the 48–72 h gap between heavy sessions on the same tendon is therefore an unverified convention.
+  - Early strength gains in the first 2–4 weeks are mainly neural; hypertrophy detectable after about 3 weeks and robust by 6–12 weeks (Moritani 1979; Seynnes 2007; Damas 2016) — not retrieved.
+  - Bone remodelling cycle about 3–6 months; DXA changes take 6–12+ months — not retrieved.
+  - LIFTMOR (Watson 2018, JBMR; postmenopausal women with low bone mass, 8 months, 2×/week supervised high-intensity resistance plus impact; lumbar spine BMD about +2.9% vs −1.2%) — not retrieved; it needs supervision and screening and is not a home protocol.
 - No sourced, quantitative cartilage-adaptation timeline was found.
 
 ## 2. Load–capacity model, pain-monitoring rules, relative rest and load management
@@ -89,7 +82,7 @@ Exercising into some pain is acceptable. In RCTs of chronic musculoskeletal (MSK
 - The 2016 return-to-sport consensus calls for "a graded, criterion-based progression" that applies to any sport — [Ardern 2016 (PubMed)](https://pubmed.ncbi.nlm.nih.gov/27226389/)
 
 ### Inferences
-- **Pain-monitoring "traffic light" (operating rule).** Built from Smith 2017, Silbernagel 2007 and the UNVERIFIED-BK rule details in Gaps:
+- **Pain-monitoring "traffic light" (operating rule).** Built from Smith 2017 and Silbernagel 2007; the numeric thresholds (5/10, next-morning) are expert convention, NOT CONFIRMED in the primary abstracts (see Gaps):
   - **Green (0–2/10):** continue and progress.
   - **Amber (3–5/10):** acceptable if pain and stiffness are back to usual by the next morning and are not creeping up week to week. Hold the load.
   - **Red:** pain >5/10 during exercise, worse the next morning, or rising week on week. Reduce the aggravating part (load, volume, speed, range of motion or frequency) at the next session, but do not stop all activity.
@@ -106,21 +99,10 @@ Exercising into some pain is acceptable. In RCTs of chronic musculoskeletal (MSK
   6. Get reviewed if there are red flags (#10), no settling within about 2 weeks, or steady worsening.
 
 ### Gaps
-- UNVERIFIED-BK (high): the full pain-monitoring rules (Thomeé 1997, Phys Ther 77:1690–1703; Silbernagel et al. 2007, AJSM 35:897–906):
-  - Pain during activity may reach 5/10.
-  - Pain after activity may reach 5/10 but must subside by the following morning.
-  - Pain and stiffness must not increase from week to week.
-  - In Silbernagel 2007, the group that kept running and jumping under the model did as well as the group that stopped running and jumping for the first 6 weeks.
-- UNVERIFIED-BK (high): IOC 2016 consensus on load and injury risk (Soligard et al., BJSM 2016;50:1030–1041):
-  - "Load" covers external load, internal load and non-sport stressors.
-  - Rapid increases in load are a key risk factor.
-  - Recommended monitoring and individualised load management.
-  - It drew on ACWR work: Gabbett 2016, BJSM, "The training–injury prevention paradox" (ACWR ≈0.8–1.3 "sweet spot", ≥1.5 "danger zone"; a well-developed chronic load is protective). These thresholds are now considered unvalidated (see the verified critiques above).
-- UNVERIFIED-BK (moderate-high): Wang, Vargas, Stokes, Steele & Shrier 2020, Sports Med, "Analyzing activity and injury: lessons learned from the acute:chronic workload ratio". It concluded the ACWR is a problematic metric and argued for better modelling of load history.
-- UNVERIFIED-BK (high): PEACE & LOVE for acute soft-tissue injury (Dubois & Esculier 2020, BJSM).
-  - PEACE: Protect for only 1–3 days (avoid prolonged rest), Elevate, Avoid anti-inflammatories, Compress, Educate.
-  - Then LOVE: Load, Optimism, Vascularisation (pain-free cardio), Exercise.
-  - This supersedes the RICE/PRICE emphasis on rest and ice.
+- **Pain-monitoring model, pass-2 check.** Silbernagel et al. 2007 (AJSM, RCT, n=38, Achilles tendinopathy) CONFIRMED: patients who kept running and jumping under a pain-monitoring model did not differ from those told to stop those activities for 6 weeks; both improved (VISA-A-S 57 to 85 at 12 months in the continued-activity group) — [PubMed 17307888](https://pubmed.ncbi.nlm.nih.gov/17307888/). The numeric rules usually attributed to Thomeé 1997/Silbernagel (pain during activity up to 5/10; pain after activity up to 5/10 but gone by next morning; no week-to-week increase in pain or stiffness) were NOT CONFIRMED: the abstract does not state them and the Thomeé 1997 abstract was not found. Treat the 0–5/10 and next-morning thresholds as expert convention. NICE NG226 (rec 1.3.3) independently says exercise may initially cause pain or discomfort and that regular, consistent exercise is beneficial, without giving a number — [NICE NG226](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations).
+- **IOC 2016 consensus on load and injury (Soligard et al., BJSM 2016) — CONFIRMED in outline:** poor load management (including rapid changes in training load) is a major injury risk factor; the statement gives guidelines for prescribing and monitoring load — [PubMed 27535989](https://pubmed.ncbi.nlm.nih.gov/27535989/). The Gabbett ACWR "sweet spot" (0.8–1.3) and "danger zone" (≥1.5) figures: NOT CONFIRMED and considered unvalidated, as the verified critiques above state.
+- Wang et al. 2020 (Sports Med) ACWR critique: NOT CONFIRMED in this pass (abstract not retrieved).
+- PEACE & LOVE (Dubois & Esculier, BJSM 2020) exists as an editorial, "Soft-tissue injuries simply need PEACE and LOVE" — [PubMed 31377722](https://pubmed.ncbi.nlm.nih.gov/31377722/); its component details (Protect 1–3 days, avoid anti-inflammatories, Load/Optimism/Vascularisation/Exercise) were NOT CONFIRMED (no abstract available).
 - No separate primary source was found for the "24-hour rule". It corresponds to the next-morning part of the pain-monitoring model.
 - No RCT of flare-up management protocols was found.
 
@@ -190,29 +172,18 @@ Isometrics are a tolerable way to load, but not a superior painkiller: later rev
 - **Stretching is for ROM goals, not injury prevention.** Before performance, keep static holds under 60 s per muscle and follow with dynamic work. Strength training through the full range of motion is an alternative way to gain ROM (BK: Afonso 2021).
 
 ### Gaps
-- UNVERIFIED-BK (high): HSR protocols.
-  - Kongsgaard et al. 2009, AJSM (patellar tendinopathy):
-    - 3×/week for 12 weeks; squat, leg press and hack squat; 4 sets.
-    - Loads: 15RM (week 1) → 12RM (weeks 2–3) → 10RM (weeks 4–5) → 8RM (weeks 6–8) → 6RM (weeks 9–12).
-    - Tempo: 3 s concentric + 3 s eccentric.
-    - Results: HSR matched eccentric decline-squat training at 12 weeks, with better patient satisfaction. Both beat corticosteroid injection at 6 months.
-  - Beyer et al. 2015, AJSM (Achilles tendinopathy): HSR 3×/week vs Alfredson eccentrics (3 × 15, twice daily, 7 days/week) for 12 weeks. Improvements were similar at 12 and 52 weeks, with a trend to higher satisfaction and adherence with HSR.
-- UNVERIFIED-BK (high): WHO 2020 guidelines (Bull et al., BJSM 2020):
-  - Adults: 150–300 min/week of moderate or 75–150 min of vigorous aerobic activity.
-  - Muscle-strengthening at moderate or greater intensity for all major muscle groups on ≥2 days/week.
-  - Adults 65+: add varied multicomponent activity emphasising functional balance and strength on ≥3 days/week.
-  - Limit sedentary time; "every move counts".
-- UNVERIFIED-BK (moderate-high): minimum effective dose for strength gains in trained men (Androulakis-Korakakis et al. 2020, Sports Med): one set of about 6–12 reps at about 70–85% of 1RM, 2–3×/week, for 8–12 weeks.
-- UNVERIFIED-BK (moderate-high): Currier et al. 2023, BJSM, Bayesian network meta-analysis. Every resistance-training prescription improved strength and hypertrophy. Heavier loads were best for strength. Multiple sets and 2–3+ sessions/week were marginally better.
-- UNVERIFIED-BK (moderate): Juhl et al. 2014 (Arthritis Rheumatol), meta-regression in knee OA. Effects were larger with a single exercise type (aerobic, resistance or performance), supervised, about 3×/week, and with 12 or more supervised sessions.
-- UNVERIFIED-BK (high): BFR methodology (Patterson et al. 2019, Front Physiol position stand):
-  - 20–40% of 1RM, with the cuff at 40–80% of arterial occlusion pressure.
-  - 75 reps as 30-15-15-15 with 30–60 s rest; 2–3×/week.
-  - Adverse events are rare with screening.
-- UNVERIFIED-BK (moderate): stretching dose for lasting ROM gains is about ≥5 min per muscle group per week, on ≥5 days/week (Thomas et al. 2018, Int J Sports Med). Resistance training through full range improves ROM about as much as stretching (Afonso et al. 2021).
-- UNVERIFIED-BK (moderate-high): exercise-induced hypoalgesia (Rice et al. 2019, J Pain). A single bout of aerobic, isometric or dynamic resistance exercise reduces pain sensitivity in pain-free people. The response is smaller or inconsistent in some chronic-pain groups (e.g., widespread pain, fibromyalgia).
-- UNVERIFIED-BK (high): motor control exercise is not better than other forms of exercise for chronic low back pain (Saragiotto et al. 2016, Cochrane). Cross-reference #5.
-- UNVERIFIED-BK (moderate): adherence. Booster sessions with a physiotherapist, motivational strategies and behavioural graded exercise improve adherence in older adults with low back pain or hip/knee OA (Nicolson et al. 2017, BJSM).
+- **HSR protocols — outcomes CONFIRMED, loading schedules NOT CONFIRMED:**
+  - Kongsgaard 2009 (Scand J Med Sci Sports; n=39 men, patellar tendinopathy, 12 weeks): HSR, eccentric decline squats and corticosteroid injection all improved VISA-P and pain by 12 weeks; improvements were maintained at the 6-month follow-up with HSR and eccentric training but deteriorated with injection; HSR gave the highest satisfaction and increased collagen turnover — [PubMed 19793213](https://pubmed.ncbi.nlm.nih.gov/19793213/). The 15RM→6RM weekly progression and 3-s up/3-s down tempo are NOT CONFIRMED from the abstract (they are the protocol commonly cited: 3×/week, 4 sets, squat/leg press/hack squat).
+  - Beyer 2015 (AJSM; n=58, chronic midportion Achilles tendinopathy, 12 weeks): HSR and eccentric training both improved VISA-A and pain, maintained at 52 weeks, with no group difference; satisfaction at 12 weeks 100% (HSR) vs 80% (eccentric), P=0.052 — [PubMed 26018970](https://pubmed.ncbi.nlm.nih.gov/26018970/). Session frequency and the Alfredson dose are NOT CONFIRMED from the abstract.
+- **WHO 2020 (Bull et al., BJSM) — CONFIRMED in part:** all adults should do 150–300 min/week of moderate or 75–150 min/week of vigorous aerobic activity (or an equivalent mix); regular muscle-strengthening activity is recommended for all age groups; reduce sedentary behaviour (evidence insufficient to set a threshold) — [PubMed 33239350](https://pubmed.ncbi.nlm.nih.gov/33239350/). The specifics "all major muscle groups on ≥2 days/week" and the older-adult "multicomponent balance/strength on ≥3 days/week" were NOT CONFIRMED in the abstract or the WHO fact sheet retrieved ([WHO](https://www.who.int/news-room/fact-sheets/detail/physical-activity)); they are widely quoted from the full guideline.
+- **ACSM 2026 position stand (supersedes ACSM 2009) — CONFIRMED:** an overview of 137 systematic reviews (>30,000 participants): resistance training improves strength, size, power, endurance, gait speed, balance and physical function; strength is enhanced by heavier loads (≥80% 1RM), full range of motion, 2–3 sets and ≥2 sessions/week; hypertrophy by higher volume (≥10 sets/week per muscle group) and eccentric overload; power by moderate loads (30–70% 1RM) — [PubMed 41843416](https://pubmed.ncbi.nlm.nih.gov/41843416/). The 2020 Androulakis-Korakakis minimal-dose figures: NOT CONFIRMED.
+- **Currier 2023 (BJSM Bayesian network meta-analysis; 178 strength studies, n=5,097) — CONFIRMED:** all resistance-training prescriptions beat no exercise; higher loads (>80% 1RM) maximised strength; all prescriptions promoted similar hypertrophy; top-ranked for strength was higher-load, multiset, three times a week (SMD 1.60 vs control) — [PubMed 37414459](https://pubmed.ncbi.nlm.nih.gov/37414459/).
+- Juhl 2014 (Arthritis Rheumatol; 48 trials) — CONFIRMED except one detail: effects were larger for single-aim programmes (aerobic, resistance or performance), supervised, 3 times a week. The "12 or more supervised sessions" detail is NOT CONFIRMED — [PubMed 24574223](https://pubmed.ncbi.nlm.nih.gov/24574223/).
+- **BFR evidence update:** Hughes 2017 (BJSM; 20 studies) found low-load BFR had a moderate effect on strength (Hedges' g 0.52, 95% CI 0.26–0.78) but was less effective than heavy-load training — [PubMed 28259850](https://pubmed.ncbi.nlm.nih.gov/28259850/). A 2026 BJSM meta-analysis (45 RCTs, 1,652 participants) found low-certainty evidence that low-load BFR beats low-load exercise for strength (SMD 0.82) and disability (SMD 0.63), and moderate-certainty evidence of no clear difference vs high-load exercise for strength — [PubMed 42399091](https://pubmed.ncbi.nlm.nih.gov/42399091/). Patterson 2019 parameters (20–40% 1RM, cuff 40–80% of occlusion pressure, 75 reps as 30-15-15-15): NOT CONFIRMED.
+- Stretching dose for lasting ROM gains (≥5 min per muscle group per week; Thomas 2018) and Afonso 2021: NOT CONFIRMED. The Behm 2016 review above is the verified stretching source.
+- Exercise-induced hypoalgesia (Rice 2019, J Pain): NOT CONFIRMED (not found in this pass); and isometric analgesia was not confirmed by later reviews (see the isometrics section).
+- Saragiotto 2016 Cochrane (motor control exercise vs other exercise for low back pain): NOT CONFIRMED in this pass.
+- **Adherence (Nicolson 2017, BJSM; 9 studies, 1,045 participants) — CONFIRMED:** motivational strategies or behavioural graded exercise improved adherence in 4 studies (d 0.26–1.23); booster sessions with a physiotherapist for osteoarthritis had a small-to-medium pooled effect (SMD 0.39, 95% CI 0.05–0.72); behavioural counselling, action/coping plans and audio/video cues did not significantly help — [PubMed 28087567](https://pubmed.ncbi.nlm.nih.gov/28087567/).
 - Not found:
   - Trial-based dosing for reintroducing plyometrics.
   - A verified head-to-head comparison of supervised vs home programmes.
@@ -248,18 +219,13 @@ Pain is shaped by the nervous system and by context, not just by the state of th
 - Avoid threatening labels ("bone-on-bone", "degenerate", "worn out"). This is inferred from expectation/nocebo logic; the BK evidence is in Gaps.
 
 ### Gaps
-- UNVERIFIED-BK (high): IASP 2020 revised definition of pain (Raja et al. 2020, Pain): "An unpleasant sensory and emotional experience associated with, or resembling that associated with, actual or potential tissue damage". Its accompanying notes:
-  - Pain is always personal and is influenced to varying degrees by biological, psychological and social factors.
-  - Pain and nociception are different phenomena; pain cannot be inferred solely from activity in sensory neurons.
-  - People learn the concept of pain through life experiences.
-  - A person's report of pain should be respected.
-  - Pain usually serves an adaptive role but may have adverse effects on function and social and psychological well-being.
-- UNVERIFIED-BK (moderate-high): Louw et al. 2016 (Physiother Theory Pract) systematic review. PNE for chronic MSK pain produced short-term improvements in pain, disability, catastrophising, kinesiophobia, movement and healthcare use. This is more optimistic than Watson 2019.
-- UNVERIFIED-BK (high/moderate):
+- IASP 2020 revised definition of pain (Raja et al.) and its notes: NOT CONFIRMED in this pass (widely quoted; verify before publishing).
+- Louw 2016 PNE review: NOT CONFIRMED.
+- NOT CONFIRMED in this pass:
   - The fear-avoidance model (Vlaeyen & Linton 2000/2012, Pain).
   - Fear-avoidance beliefs and catastrophising as prognostic factors for poorer low-back-pain outcomes (Wertli et al. 2014, Spine J, two systematic reviews).
   - Higher self-efficacy is linked to better outcomes in chronic MSK pain (Martinez-Calderon et al. 2018, J Pain).
-- UNVERIFIED-BK (high/moderate): imaging findings are common in people without pain, which supports avoiding alarming labels.
+- Imaging findings are common in people without pain — CONFIRMED with numbers in the knee file (Culvenor 2019: meniscal tears 4% under 40, 19% at 40+; Englund 2008: 61% of people with tears had no recent pain) — [PubMed 18784100](https://pubmed.ncbi.nlm.nih.gov/18784100/); [Culvenor 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6837253).
   - Lumbar disc degeneration on imaging in 37% of asymptomatic 20-year-olds, rising to 96% at age 80 (Brinjikji et al. 2015, AJNR).
   - Knee MRI OA features (cartilage defects, meniscal tears) are common in asymptomatic adults, more so from age 40 (Culvenor et al. 2019, BJSM).
 - Nothing was retrieved this session on RCTs of graded activity or graded exposure, on stress–pain links, or on nocebo effects of diagnostic labels.
@@ -299,27 +265,19 @@ Most passive treatments give short-term symptom relief at best. Use them to make
   7. **Refer:** to physiotherapy or sports medicine, to pain psychology, or for a surgical opinion if a structural problem is confirmed.
 
 ### Gaps
-UNVERIFIED-BK items (not confirmed this session):
-- (moderate-high) Coombes et al. 2013, JAMA (lateral epicondylalgia, n = 165): corticosteroid injection vs placebo gave worse 1-year outcomes and more recurrence. Physiotherapy added no long-term benefit.
-- (high) McAlindon et al. 2017, JAMA: intra-articular triamcinolone every 12 weeks for 2 years in knee OA led to greater cartilage volume loss and no difference in knee pain vs saline.
-- (moderate-high) Hyaluronic acid: Pereira et al. 2022, BMJ meta-analysis (about 169 trials, more than 20,000 participants). Pain reduction vs placebo was small and below the minimal clinically important difference, with a higher risk of serious adverse events.
-- (high) PRP: Bennell et al. 2021, JAMA (RESTORE, knee OA, n ≈ 288) found PRP no better than saline placebo for pain or cartilage at 12 months. de Vos et al. 2010, JAMA (Achilles tendinopathy) found PRP no better than a saline injection.
-- (moderate-high) Topical NSAIDs: Cochrane (Derry et al. 2016) found topical diclofenac and ketoprofen effective for knee and hand OA pain. Effects are modest (number needed to treat roughly 6–10 over 6–12 weeks), with few whole-body side-effects. Topical NSAIDs also work for acute strains and sprains (Derry 2015).
-- (moderate-high) Oral NSAIDs give modest pain relief but carry gastrointestinal, cardiovascular and kidney risks. Guidelines (e.g., OARSI 2019) favour topical NSAIDs first for knee OA.
-- (high) Kinesio taping: Lim & Tay 2015, BJSM, found no clinically meaningful benefit over other treatments for chronic MSK pain.
-- (high) TENS: Johnson et al. 2022, BMJ Open meta-analysis (about 381 RCTs). Moderate-certainty evidence that TENS reduces pain intensity during or immediately after use vs placebo (SMD ≈ −0.96).
-- (high) Ice and heat: PEACE & LOVE (Dubois & Esculier 2020) questions routine ice and anti-inflammatories after acute soft-tissue injury. A heat wrap gives short-term relief in acute low back pain (Cochrane, French et al. 2006).
-- (high) Massage: Dupuy et al. 2018 (Front Physiol) meta-analysis found massage the most effective recovery technique for delayed-onset muscle soreness (DOMS) and perceived fatigue. Percussion devices have only limited, short-term ROM evidence.
-- (moderate) Other adjuncts:
-  - Manual therapy has short-term effects on pain and ROM and works best alongside exercise.
-  - Dry needling gives low-certainty short-term pain relief.
-  - Shockwave has its best evidence in calcific shoulder tendinopathy and plantar heel pain (cross-reference #4, #6).
-  - Bracing and orthoses are condition-specific (cross-reference #1–#4).
-- (high) Sham-controlled orthopaedic surgery after 2014:
-  - Arthroscopic partial meniscectomy for degenerative tears was no better than sham (Sihvonen et al. 2013, NEJM, FIDELITY).
-  - Arthroscopic subacromial decompression was no better than diagnostic arthroscopy or placebo (Beard et al. 2018, Lancet, CSAW; Paavola et al. 2018, BMJ, FIMPACT).
-  - The BMJ Rapid Recommendation (Siemieniuk et al. 2017) strongly recommends against arthroscopy for degenerative knee disease.
-  - Louw et al. 2017 (Pain Med) reviewed sham surgery in orthopaedics.
+Verification pass 2 (items without a URL below remain NOT CONFIRMED):
+- **Coombes 2013 (JAMA, n=165, lateral epicondylalgia) — CONFIRMED:** corticosteroid injection gave worse 1-year outcomes than placebo injection, and physiotherapy made no significant difference at 1 year (it helped at 4 weeks only with placebo injection) — [PubMed 23385272](https://pubmed.ncbi.nlm.nih.gov/23385272/).
+- **McAlindon 2017 — CONFIRMED:** triamcinolone every 12 weeks for 2 years: cartilage thickness loss −0.21 vs −0.10 mm with saline, no pain difference — [PubMed 28510679](https://pubmed.ncbi.nlm.nih.gov/28510679/).
+- **Hyaluronic acid (Pereira 2022) — CONFIRMED:** 169 trials, 21,163 patients; pain effect about −2 mm on 100 mm (SMD −0.08), below the clinically important threshold; serious adverse events RR 1.49 — [PubMed 36333100](https://pubmed.ncbi.nlm.nih.gov/36333100/). NICE NG226 rec 1.4.9: do not offer intra-articular hyaluronan — [NICE](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations).
+- **PRP (RESTORE, JAMA 2021) — CONFIRMED:** n=288, 12-month pain −2.1 vs −1.8 (difference −0.4, 95% CI −0.9 to 0.2), cartilage change not different — [PubMed 34812863](https://pubmed.ncbi.nlm.nih.gov/34812863/). de Vos 2010 (Achilles PRP): NOT CONFIRMED.
+- Topical NSAIDs: NICE NG226 rec 1.4.2 says to offer a topical NSAID to people with knee OA, and 1.4.4 to consider an oral NSAID with gastroprotection if topical fails — CONFIRMED — [NICE NG226](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations). The Cochrane NNT figures (Derry 2016) and the OARSI 2019 wording: NOT CONFIRMED here.
+- Oral NSAID risks: NICE 1.4.4 (consider GI, renal, liver, cardiovascular toxicity) supports this; exact risk sizes NOT CONFIRMED.
+- Kinesio taping (Lim & Tay 2015): NOT CONFIRMED in this pass. NICE 1.3.11 advises against routine tape, splints or supports unless instability and exercise is ineffective.
+- TENS: the Johnson 2022 meta-analysis (SMD −0.96) was NOT CONFIRMED. NOTE the conflict: NICE NG226 rec 1.3.9 says do not offer TENS (or ultrasound, interferential, laser, pulsed short-wave, NMES) for osteoarthritis because of insufficient evidence — [NICE NG226](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations). Report TENS as optional, short-lived, and not recommended by NICE for OA.
+- Ice and heat: PEACE & LOVE editorial exists (see above); French 2006 Cochrane heat-wrap claim NOT CONFIRMED.
+- Massage for DOMS (Dupuy 2018): NOT CONFIRMED in this pass; percussion-device claim NOT CONFIRMED.
+- Other adjuncts: NICE NG226 confirms manual therapy only alongside exercise (1.3.6–1.3.7), no acupuncture or dry needling for OA (1.3.8). Shockwave and bracing statements NOT CONFIRMED.
+- **Sham-controlled surgery:** FIDELITY (Sihvonen 2013) CONFIRMED (Lysholm +21.7 vs +23.3 at 12 months, no difference) — [PubMed 24369076](https://pubmed.ncbi.nlm.nih.gov/24369076/). Wartolowska 2014 (BMJ) CONFIRMED: of 53 placebo-controlled surgical trials, 74% showed improvement in the placebo arm, 51% showed no difference from surgery, and in the 49% where surgery was superior the effect was generally small — [PubMed 24850821](https://pubmed.ncbi.nlm.nih.gov/24850821/). CSAW/FIMPACT and the BMJ Rapid Recommendation details: NOT CONFIRMED in this pass (the NICE 1.7.1 'do not offer arthroscopic lavage or debridement' is confirmed).
 - No sourced evidence was found on structured management of rehab plateaus.
 
 ## 6. Return to activity and sport
@@ -345,12 +303,11 @@ Return to sport (RTS) is a graded, criterion-based continuum that runs alongside
 - **Objective criteria:** a limb symmetry index (LSI) of ≥90% on strength and hop tests is widely used (BK, below; detail belongs to #2).
 
 ### Gaps
-- UNVERIFIED-BK (high): the three elements are return to participation, return to sport and return to performance (Ardern 2016). The StARRT framework (Shrier 2015, BJSM) weighs tissue health, tissue stresses and risk-tolerance modifiers.
-- UNVERIFIED-BK (high): evidence for objective criteria (knee-specific; detail belongs to #2). Grindem et al. 2016, BJSM (Delaware–Oslo ACL cohort):
-  - Passing RTS criteria (including quadriceps and hop LSI ≥90%) was linked to 84% fewer knee reinjuries.
+- Ardern 2016 consensus (BJSM; continuum of return to participation, return to sport, return to performance): the full text/abstract was not retrieved, so the three-element continuum is NOT CONFIRMED here (the 2017 infographic exists — [PubMed 28213400](https://pubmed.ncbi.nlm.nih.gov/28213400/)). The StARRT framework (Shrier 2015, BJSM) weighs tissue health, tissue stresses and risk-tolerance modifiers.
+- **Grindem 2016 (BJSM, Delaware–Oslo ACL cohort, n=106) — CONFIRMED:** passing return criteria (>90 on all tests) was associated with 84% fewer reinjuries (HR 0.16, p=0.075, not statistically significant on its own); reinjury 38.2% if criteria failed vs 5.6% if passed — [PubMed 27162233](https://pubmed.ncbi.nlm.nih.gov/27162233/):
   - Each month RTS was delayed, up to 9 months after surgery, cut the reinjury rate by 51%.
-- UNVERIFIED-BK (high): psychological readiness. In the Ardern et al. 2014 (BJSM) meta-analysis, after ACL reconstruction 81% returned to some sport, 65% to their pre-injury level and 55% to competitive sport. Fear of reinjury is a common reason for not returning. Readiness can be measured with the ACL-RSI scale.
-- UNVERIFIED-BK (moderate): the "10% rule" for running progression lacks support. In an RCT in novice runners (Buist et al. 2008, AJSM), a graded 10%-style programme did not reduce injuries.
+- **Ardern 2014 (BJSM; 69 articles, 7,556 participants) — CONFIRMED:** after ACL reconstruction, on average 81% returned to any sport, 65% to pre-injury level, 55% to competitive sport; symmetrical hopping, younger age, male sex, elite sport and a positive psychological response favoured return — [PubMed 25157180](https://pubmed.ncbi.nlm.nih.gov/25157180/). Fear of reinjury as a reason for non-return and the ACL-RSI scale: NOT CONFIRMED here.
+- **"10% rule" — CONFIRMED lacking support:** in GRONORUN (Buist 2008, AJSM; 532 novice runners) a graded 13-week programme based on the 10% rule did not reduce running-related injuries (incidence 20.8% in the graded group; P=0.90 vs standard 8-week programme) — [PubMed 17940147](https://pubmed.ncbi.nlm.nih.gov/17940147/).
 - No source was retrieved this session for a validated generic return-to-run protocol.
 
 ## 7. Lifelong maintenance and prevention
@@ -404,33 +361,19 @@ Strength training is the best-evidenced injury-prevention exercise: it cut sport
   - Vary training and allow lighter weeks (deloads) when run-down, recognising that evidence for deloads is limited.
 
 ### Gaps
-UNVERIFIED-BK items:
-- (high) Lauersen 2014 pooled RRs by intervention: strength training 0.315 (0.207–0.480), proprioception 0.550 (0.347–0.869), multiple-exposure 0.655 (0.520–0.826). The review pooled 25 trials, 26,610 participants and 3,464 injuries.
-- (moderate-high) Lauersen et al. 2018, BJSM: the preventive effect of strength training is dose-dependent; roughly, a 10% increase in strength-training volume cut injury risk by more than 4%.
-- (moderate-high) Specific programmes (detail belongs to #9):
-  - FIFA 11+: about 20 min, ≥2×/week; a meta-analysis found about 39% fewer injuries in football (Thorborg et al. 2017, BJSM).
-  - Nordic hamstring exercise programmes: about 51% fewer hamstring injuries (van Dyk et al. 2019, BJSM). Low volumes appear sufficient.
-  - Copenhagen adduction programme: about 41% lower prevalence of groin problems in male football (Harøy et al. 2019, BJSM).
-  - 8-week home balance-board programme after an ankle sprain: about 35% fewer repeat sprains (Hupperets et al. 2009, BMJ).
-  - OSTRC shoulder programme: about 28% lower risk of shoulder problems in elite handball (Andersson et al. 2017, BJSM).
-- (moderate) Age-related decline (Mitchell et al. 2012, Front Physiol, quantitative review):
-  - Muscle mass falls by about 0.5%/year in mid-life, rising to about 0.6–1%/year after about age 75.
-  - Strength falls faster (about 2.5–4%/year around age 75), and power faster still (about 3–4%/year; Skelton 1994).
-  - Resistance training builds strength and muscle even in older and very old adults. NSCA 2019 position statement (Fragala et al.): 2–3×/week; 1–3 sets of 8–12 reps at 70–85% of 1RM; include power training with fast lifting at about 40–60% of 1RM; add balance work.
-- (high/moderate) Falls:
-  - Sherrington et al. 2019, Cochrane: exercise cuts the rate of falls by about 23%. Balance and functional exercise cuts it by about 24%; multicomponent programmes including resistance work by about 34%.
-  - Sherrington et al. 2017, BJSM: effects were larger for programmes with high balance challenge and more than 3 h/week.
-- (high) Protein:
-  - Morton et al. 2018, BJSM meta-analysis: protein supplementation boosts resistance-training gains in strength and fat-free mass, with benefits plateauing around 1.6 g/kg/day (upper 95% CI ≈2.2).
-  - ISSN position stand (Jäger et al. 2017): 1.4–2.0 g/kg/day for people who exercise.
-  - PROT-AGE (Bauer et al. 2013): ≥1.0–1.2 g/kg/day for healthy older adults; 1.2–1.5 g/kg/day with acute or chronic disease; ≥1.2 for older adults who exercise.
-  - About 25–40 g of high-quality protein per meal.
+Verification pass 2 (items without a URL below remain NOT CONFIRMED):
+- **Lauersen 2014 (BJSM) — CONFIRMED:** 25 trials, 26,610 participants, 3,464 injuries; stretching RR 0.963 (0.846–1.095, no effect); multiple-exposure 0.655 (0.520–0.826); proprioception 0.550 (0.347–0.869); strength training 0.315 (0.207–0.480) — [PubMed 24100287](https://pubmed.ncbi.nlm.nih.gov/24100287/).
+- **Lauersen 2018 (BJSM) — CONFIRMED, wording corrected:** 6 RCTs, 7,738 participants aged 12–40; pooled RR 0.338 (0.238–0.480) for strength-training-based programmes; a 10% increase in strength-training volume reduced injury risk by more than four *percentage points* (not 4%) — [PubMed 30131332](https://pubmed.ncbi.nlm.nih.gov/30131332/).
+- Specific programme effect sizes (FIFA 11+ 39%, Nordic hamstring 51%, Copenhagen 41%, ankle balance board 35%, OSTRC shoulder 28%): NOT CONFIRMED in this pass; treat as approximate and cite the primary papers in the sport-specific notes.
+- Age-related decline rates (Mitchell 2012, Skelton 1994) and NSCA 2019 older-adult dosing: NOT CONFIRMED in this pass. For general resistance-training dosing, the 2026 ACSM position stand above is the verified source.
+- Falls (Sherrington 2019 Cochrane, 2017 BJSM; 23%/24%/34% and >3 h/week): NOT CONFIRMED in this pass.
+- **Protein (Morton 2018, BJSM) — CONFIRMED:** 49 studies, 1,863 participants; supplementation increased strength (+2.49 kg 1RM) and fat-free mass (+0.30 kg); no further fat-free-mass gain beyond total intakes of about 1.62 g/kg/day; benefit smaller with older age and larger in resistance-trained people — [PubMed 28698222](https://pubmed.ncbi.nlm.nih.gov/28698222/). ISSN 1.4–2.0 g/kg/day: NOT CONFIRMED here.
 - (high) Calcium and vitamin D:
   - Meet dietary reference intakes (IOM 2011: calcium 1,000–1,200 mg/day; vitamin D 600–800 IU/day).
   - VITAL (LeBoff et al. 2022, NEJM): vitamin D3 at 2,000 IU/day did not reduce fractures in generally healthy midlife and older adults who had not been selected for deficiency.
   - USPSTF 2018 recommended against low-dose supplementation for primary fracture prevention in postmenopausal women living in the community.
   - Supplement when deficient or at risk.
-- (high) Collagen plus vitamin C (Shaw et al. 2017, AJCN): 15 g of vitamin C-enriched gelatin taken 1 h before 6 min of rope-skipping doubled a blood marker of collagen synthesis (PINP) vs placebo, and improved collagen content in an engineered-ligament model. This is mechanistic only, with no clinical outcome. Small RCTs of collagen peptides (e.g., Praet 2019, Achilles tendinopathy) suggest possible benefit. Low certainty overall.
+- **Collagen/gelatin (Shaw 2017, AJCN) — CONFIRMED, but weak:** 8 healthy men, crossover; vitamin C-enriched gelatin before 6 min of rope-skipping raised a blood marker of collagen synthesis (PINP) — a marker, not a clinical outcome — [PubMed 27852613](https://pubmed.ncbi.nlm.nih.gov/27852613/). No evidence found that it heals tendon, ligament or cartilage in people.
 - (high) Glucosamine and chondroitin give no clinically relevant pain benefit (Wandel et al. 2010, BMJ network meta-analysis); OARSI 2019 recommends against them.
 - (high/moderate) Weight-loss trials and risk:
   - IDEA (Messier et al. 2013, JAMA): diet plus exercise (about 11% weight loss) improved pain and function and reduced knee compressive force more than exercise alone.
@@ -477,7 +420,7 @@ Older adults add balance-challenging activity on at least 3 days/week, plus powe
 - Training can continue through minor flare-ups within pain limits — [Smith 2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5739826/)
 
 ### Inferences
-**Template A: healthy adult (about 18–64), roughly 3.5–5 h/week.** This is a synthesis; the aerobic minutes and balance dosing rely on UNVERIFIED-BK WHO 2020.
+**Template A: healthy adult (about 18–64), roughly 3.5–5 h/week.** This is a synthesis; the aerobic minutes are confirmed (WHO 2020: 150–300 min moderate or 75–150 min vigorous); the balance dosing is NOT CONFIRMED.
 
 | Day | Session | Content and dose |
 |---|---|---|
@@ -493,7 +436,7 @@ Older adults add balance-challenging activity on at least 3 days/week, plus powe
 - **If a joint is currently painful:** swap in that joint's rehab exercise for the matching movement pattern and apply the pain-monitoring rules (Q2).
 - **Sport players** add the relevant prevention exercises: Nordic hamstring, Copenhagen adduction, ankle balance or the shoulder programme (dosing belongs to #9).
 
-**Template B: older adult (about 65+), roughly 3.5–5 h/week.** This is a synthesis; the NSCA, WHO and Sherrington specifics are UNVERIFIED-BK.
+**Template B: older adult (about 65+), roughly 3.5–5 h/week.** This is a synthesis; the NSCA, WHO older-adult and Sherrington specifics are NOT CONFIRMED.
 
 | Day | Session | Content and dose |
 |---|---|---|
@@ -522,5 +465,5 @@ Older adults add balance-challenging activity on at least 3 days/week, plus powe
 
 ### Gaps
 - No trial has tested a complete weekly "joint maintenance" programme for preventing joint pain in healthy adults; the templates are evidence-informed syntheses.
-- UNVERIFIED-BK (high): the WHO 2020 aerobic minutes and the older-adult recommendation of multicomponent balance and strength work on ≥3 days/week; NSCA 2019 older-adult dosing; Sherrington's >3 h/week of balance work; the protein and sleep targets (see Gaps in Q3 and Q7).
+- Pass 2: WHO 2020 aerobic minutes CONFIRMED; the older-adult recommendation of multicomponent balance and strength work on ≥3 days/week; NSCA 2019 older-adult dosing; Sherrington's >3 h/week of balance work; the protein and sleep targets (see Gaps in Q3 and Q7).
 - The sources retrieved do not establish the best dose of plyometrics or impact for lifelong joint and bone health in the general adult population.

@@ -80,3 +80,59 @@ Best-evidence protocol: JUMPER progressive tendon-loading (4 stages, daily, pain
 ### Gaps
 - Late isometric RCTs, return-to-jumping test criteria (e.g. single-leg hop symmetry, VISA-P cut-offs), shockwave/PRP effect sizes, and any quadriceps-tendinopathy evidence not retrieved.
 
+## Q4. Osgood-Schlatter, Sinding-Larsen-Johansson, fat pad, plica (and other minor anterior-knee conditions)
+
+### Takeaway
+OSD: activity-ladder + progressive strengthening gave ~80% success at 12 weeks and 90% at 12 months in a case series; level-1 RCT (SOGOOD) is registered but results not found. Rating A/B (self-limiting at skeletal maturity; exercise + load modification is first-line; surgery only for closed physes with refractory pain). Fat pad: physio first, injection/arthroscopic resection if refractory (rating B). Plica: conservative 3 months then arthroscopic resection (rating B/C). SLJ, bursitis, bipartite patella, chondral lesions, PFOA: no primary sources retrieved.
+
+### Cited Findings
+- OSD cohort (n=51, age 10-14, mean pain duration 21 months): 12-week programme (activity ladder to manage patellar-tendon load and pain, knee-strengthening exercises, gradual return to sport): 80% "improved/much improved" at 12 weeks, 90% at 12 months; return to sport 16% at 12 weeks, 69% at 12 months; KOOS +7-20 points; knee extension strength +32%, hip abduction +24%, jump height +19% at 12 weeks. Level 4 evidence (no control). — [Rathleff 2020 OJSM](https://pubmed.ncbi.nlm.nih.gov/32284945/)
+- SOGOOD RCT (ages 10-16; 3 months self-management vs usual care, primary KOOS-child Sport/play at 5 months; n=130) is registered; results not found. Protocol notes: previous SRs found low-level evidence for surgery/injections and no studies on conservative management. — [Krommes 2024](https://pubmed.ncbi.nlm.nih.gov/38643184/)
+- 2026 scoping review of OSD treatments (15 studies, 712 pts): non-operative full ADL recovery 14.3-100%; injections (dextrose, PRP) full recovery 31.8-84.3%; surgery reserved for closed growth plates with persistent symptoms, ADL return 79-100% but complications in 5/6 surgical studies; evidence level 4. — [Ndjonko 2026](https://pubmed.ncbi.nlm.nih.gov/41788553/); dextrose injection meta-analysis 2025 — [PMID 40428275](https://pubmed.ncbi.nlm.nih.gov/40428275/) (results not read). Review of patellar-tendon-related pain in children/adolescents — [PMID 30167318](https://pubmed.ncbi.nlm.nih.gov/30167318/).
+- Fat pad (Dragoo 2012 narrative review): often managed successfully with physical therapy; passive taping to unload/shorten inflamed pad; closed-chain quadriceps exercise; gluteus medius training and anterior-hip stretching; gait training and avoiding hyperextension; injections (local anaesthetic + corticosteroid; US-guided alcohol ablation) and arthroscopic partial resection when refractory. — [PubMed 22149697](https://pubmed.ncbi.nlm.nih.gov/22149697/)
+- Plica (Dupont 1997 review): superior/inferior plicae 50-65% of knees, lateral 1-3%, medial plica in 1 in 3-4; rarely symptomatic (blunt trauma/overuse); treated with NSAIDs, physiotherapy, injection; arthroscopic complete resection "cures the symptoms in a few days" if conservative therapy fails (low-level evidence, 1997). — [PubMed 9012563](https://pubmed.ncbi.nlm.nih.gov/9012563/)
+
+### Background knowledge (NOT verified this session)
+- OSD protocol details (Rathleff): activity ladder with pain-monitoring (pain <=3-4/10 during, back to baseline next morning), exercises e.g. quad strengthening (static -> wall sit/squat -> loaded), hip abduction, hamstring, calf; stay in sport if pain acceptable; most resolve within 12-24 months or at physeal closure; residual tubercle prominence/ossicle common; avulsion fracture is the complication to exclude with sudden severe pain and inability to extend. SLJ: same principles (load management, strengthening), self-limiting at 10-14 y; X-ray shows fragmentation of inferior pole. Bipartite patella: ~2% prevalence, superolateral, usually incidental; symptomatic after trauma/overuse; mostly conservative (activity modification), surgery (excision/lateral release) if >6-12 months failed. Prepatellar bursitis: avoid kneeling, kneepads, aspirate/NSAIDs; red flag septic bursitis (hot, red, fever, break in skin) needs same-day care. PFOA/chondral lesions: exercise and weight loss as for OA; MRI chondral changes do not predict pain well.
+
+### Inferences
+- Adolescents should be taught to use pain as a guide to dosing (not stop sport entirely): this is the core departure from the old "rest until growth stops" approach, but rests on level-4 evidence plus a pending RCT.
+
+### Gaps
+- No sources retrieved for SLJ, bursitis, bipartite patella, PFOA/chondral lesions, plica exercise protocol; fat-pad evidence is a 2012 narrative review only.
+
+## Q5. Lateral patellar dislocation / instability
+
+### Takeaway
+First-time dislocation without major anatomical risk factors: rehab first (standard of care), but pooled RCT data show surgery (esp. MPFL repair/reconstruction) lowers re-dislocation. Recurrent dislocation: an RCT shows isolated MPFL reconstruction beats active rehab for subjective instability even without anatomic risk factors. Rating C (exercise alone often insufficient to prevent recurrence; rehab still needed pre- and post-op).
+
+### Cited Findings
+- Recurrence risk after first-time dislocation: overall 33.6% (SR/MA, 17 studies). Risk factors (OR): younger age 2.61, open physes 2.72, trochlear dysplasia 4.15, raised TT-TG 2.87, patella alta 2.38; sex, MPFL injury pattern and contralateral history NOT associated. Recurrence 7.7-13.8% with no risk factors, 29.6-60.2% with 2, 70.4-78.5% with 3. — [Risk-factor SR/MA, AJSM 2020, PMID 31825650](https://pubmed.ncbi.nlm.nih.gov/31825650/) (first author not confirmed)
+- RCT in RECURRENT dislocation, ages 12-30, no severe trochlear dysplasia (Dejour D) and TT-TG <=20 mm on CT (n=61): subjective persistent instability at 3 y 16.7% (MPFL-R) vs 53.6% (active rehab); OR 5.8 (1.7-19.4); PROMs improved in both groups with no between-group difference. At 12 months 6.7% vs 41.9%. — [Straume-Naesheim 2026 AJSM](https://pubmed.ncbi.nlm.nih.gov/41655186/); [2022 KSSTA 12-month](https://pubmed.ncbi.nlm.nih.gov/35347375/)
+- 2026 SR/MA of RCTs (306 pts, mean f/u ~22 months) operative vs non-operative MPFL injury: recurrent instability 10.7% vs 29.9% (RR 2.49, 1.34-4.61); reconstruction 3.9% vs 33.3% (RR 6.8); repair 15.7% vs 35.4%; Kujala no significant difference; trial sequential analysis did NOT cross the required information size (conclusions provisional). — [Patel 2026 AJSM](https://pubmed.ncbi.nlm.nih.gov/41496495/)
+- 2023 network MA (10 RCTs): arthroscopic/open MPFL repair ranked best for redislocation — [Injury 2023](https://pubmed.ncbi.nlm.nih.gov/37473507/). 2021 RCT conservative vs tailored surgery in first-time dislocation (abstract results not retrieved) — [PMID 34120628](https://pubmed.ncbi.nlm.nih.gov/34120628/). 2024 SR repair vs bracing — [PMID 39703292](https://pubmed.ncbi.nlm.nih.gov/39703292/).
+
+### Background knowledge (NOT verified this session)
+- First-time dislocation standard care: aspirate/MRI if osteochondral fracture/loose body suspected; brief protected phase, then quad/hip/core strengthening and neuromuscular control over 3-6 months, return to sport ~3-6 months (non-op) with brace optional; surgery earlier for osteochondral fracture/loose body, MPFL avulsion, high-risk anatomy (severe trochlear dysplasia, patella alta Caton-Deschamps >1.2, TT-TG >20 mm - add tibial tubercle osteotomy). Apprehension (Fairbank) test is the key exam sign. Cochrane 2015 (Smith) found low-quality evidence without clear surgical benefit; could not retrieve.
+
+### Gaps
+- Cochrane review, rehab protocol text, and first-time-dislocation RCT results not retrieved. Authors of PMID 31825650 not confirmed.
+
+## Q6. Movement patterns and deficits
+### Takeaway
+Prospective evidence is strongest for landing valgus (adolescent female PFP); training-load spikes and deep loaded flexion are plausible but unsourced.
+### Cited Findings
+- Female athletes (n=240) who developed PFP had higher knee abduction moments at landing preseason (see Q2). — [Myer 2010](https://pubmed.ncbi.nlm.nih.gov/20466469/)
+- Adolescents with PFP did NOT have greater peak or cumulative patellofemoral joint force running than asymptomatic peers (n=26 vs 24, 2026) — challenging simple "overload" explanations. — [Europe PMC 41868973](https://europepmc.org/article/MED/41868973)
+- PFP pathomechanical model statement emphasises load/capacity framing — [2017 pathomechanical model consensus, PMID 29109118](https://pubmed.ncbi.nlm.nih.gov/29109118/) (abstract not read).
+### Gaps
+- Prospective evidence for hip weakness, quad weakness, load spikes (Malliaras/Cook) not retrieved; treat as unsupported here. Patellar tendinopathy risk factors (jump volume) unsourced.
+
+## Q7. Red flags and rupture
+### Takeaway
+Extensor-mechanism rupture and fractures/tumours/infection are not self-manageable.
+### Cited Findings
+- Patellar tendon rupture: complete discontinuity; acute complete ruptures generally surgically repaired (transosseous tunnels, increasingly suture anchors); chronic/poor tissue needs graft reconstruction. — [StatPearls 2026](https://pubmed.ncbi.nlm.nih.gov/30020647/). Paediatric: consider with acute trauma and extensor dysfunction, esp. tibial tubercle fracture; patella alta; all surgical — [Ashfaq 2026](https://pubmed.ncbi.nlm.nih.gov/42824921/). Chronic neglected rupture needs complex reconstruction — [PMID 43052931](https://pubmed.ncbi.nlm.nih.gov/43052931/).
+- Case: giant cell tumour of bone mislabelled as PFP for 5 years of conservative care — non-mechanical causes should be reconsidered if pain is unresponsive. — [PMID 27069267](https://pubmed.ncbi.nlm.nih.gov/27069267/)
+### Background knowledge (NOT verified)
+- Go to hospital/doctor: sudden pop with inability to straight-leg raise or extend against gravity, palpable gap, high-riding/low-riding patella; dislocation not reduced; rapid haemarthrosis after trauma; locked knee; hot red swollen knee/fever (septic arthritis/bursitis); night/rest pain, constant pain, systemic illness, unexplained weight loss, mass (tumour); adolescent knee pain with limp or hip restricted rotation (SCFE/hip referral); calf swelling (DVT); no improvement after ~6-12 weeks of good rehab; recent fluoroquinolone/steroid use plus tendon pain.

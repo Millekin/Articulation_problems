@@ -1,9 +1,8 @@
 # Elbow, Wrist and Hand: Mechanical Problems — How to Tell Them Apart, Self-Assess, Diagnose, and Treat with Exercise (Researcher #7 notes)
 
 > **Evidence status — read before using (compiled 29 Nov 2026).**
-> - Only **14 web searches** ran before the **shared per-turn web-search cap (200 calls, shared by all agents in the turn)** ran out. **WebFetch could not reach pmc.ncbi.nlm.nih.gov or www.orthopt.org** because those hosts aren't allowed in this session's network settings, so no full texts were read. Every "Cited Findings" bullet comes from search-result summaries of the linked pages. Where the search summary did not tie a claim to one specific link, the bullet says "attribution approximate".
-> - **How well each section is sourced:** §1 (lateral elbow tendinopathy) is source-verified. §2 (medial elbow) is partly verified. **§§3–32 have no source verified in this session.** For those sections, each "Gaps" block holds clearly labelled **UNVERIFIED leads** from the researcher's prior knowledge (named trials and guidelines, test-accuracy figures, protocols), written so a follow-up search pass can confirm or correct them quickly. **Do not present them as verified facts.** Figures marked "~" are approximate recollections.
-> - Nothing could be checked for 2025–2026 updates (e.g., the content of the AAOS 2024 carpal tunnel guideline, any EULAR hand-OA update after 2018, JOSPT hand/wrist CPGs, Cochrane updates).
+> - **Pass 2 (29 Nov 2026) update:** PubMed/Europe PMC abstracts (no full texts) were used to VERIFY and cite: Tyler 2010 (FlexBar, partly), Coombes 2013 JAMA, Bisset 2006/2007, Kroslak 2018 (§1, already verified); AAOS carpal tunnel CPG (2024, via 2026 synopsis); 2022 JOSPT meta-analysis of CTS provocation tests (hand elevation test best); Graham 2008 CTS-6 pre-test finding; Wainner 2005 CTS prediction rule; Cochrane 2012 nerve-gliding review (heterogeneous, low quality); Goubau 2014 WHAT test (sens 0.99, spec 0.29); de Quervain conservative-care review 2020; trigger-finger splint vs injection RCT 2023; mallet-finger surgery vs splint meta-analysis 2023; scaphoid pathway/SWIFFT emulation 2026; pulley-injury systematic review 2022; EULAR hand-OA evidence update 2025; Stener lesion (case report only). **Everything still labelled "NOT CONFIRMED in pass 2" is unsourced background knowledge** (includes: Tinel/Phalen/flick/Durkan percentages, CTS-6 weights, Eichhoff accuracy, TFCC test accuracy and protocols, NICE NG38 wording, original SWIFFT figures, thumb-UCL laxity thresholds, Schöffl grade table, EULAR 2018 recommendation list, Dupuytren and RSI details, all red-flag lists) and must not be presented as fact. The JOSPT 2022 lateral elbow CPG was confirmed to exist (PubMed 36453071) but its graded recommendations were not read (abstract only).
+> - **How well each section is sourced:** §1 (lateral elbow tendinopathy) is source-verified. §2 (medial elbow) is partly verified. **§§3–32: only the items listed in the Pass 2 line above are verified; the rest is unverified background knowledge.** For those sections, each "Gaps" block holds clearly labelled **NOT CONFIRMED leads (pass 2)** from the researcher's prior knowledge (named trials and guidelines, test-accuracy figures, protocols), written so a follow-up search pass can confirm or correct them quickly. **Do not present them as verified facts.** Figures marked "~" are approximate recollections.
 > - Cross-references (other researchers): cervical radiculopathy and thoracic outlet in depth (#8); sport-specific workloads such as throwing, climbing and racket sports (#9); general red-flag framework (#10); general rehab and loading principles (#11).
 
 ---
@@ -137,7 +136,7 @@ Lateral elbow tendinopathy (LET) usually gets better on its own (roughly 80–90
   - the exact Tyler 2010 protocol;
   - the LET-specific dose findings of Pavlova 2023;
   - any validated PFGS cutoff, which the search summary said was not found.
-- **UNVERIFIED leads (prior knowledge — verify before use):**
+- **NOT CONFIRMED leads (pass 2) (prior knowledge — verify before use):**
   - **(1) Tissue and who gets it:**
     - The lesion is a failed-healing tendinopathy of the common extensor origin, chiefly the ECRB at the lateral epicondyle. Histology is degenerative ("angiofibroblastic"), not inflammatory.
     - Peak age is ~35–54. Manual workers with forceful or repetitive gripping are the main group; tennis players are a minority of cases.
@@ -163,7 +162,7 @@ Lateral elbow tendinopathy (LET) usually gets better on its own (roughly 80–90
     - Ultrasound changes (thickening, hypoechoic areas, neovascularity) are also common in people without symptoms.
     - MRI is reserved for refractory cases or suspected LCL/LUCL injury. X-ray is used if OA, loose bodies or OCD are suspected. Nerve conduction studies are used if PIN or radial tunnel involvement is suspected.
   - **(6) Exercise protocols to verify:**
-    - *Tyler 2010 FlexBar protocol*, reportedly 3 × 15 reps once daily for ~6–7 weeks, starting with the lightest (red) bar and moving up resistance as tolerated. Technique: hold the bar in the affected hand with the wrist extended, twist it with the other hand, bring the arms forward with elbows straight, then slowly release the twist with the affected wrist (the eccentric phase, ~4 s).
+    - *Tyler 2010 FlexBar protocol* — VERIFIED in part (pass 2; [Europe PMC 20579907](https://europepmc.org/article/MED/20579907)): RCT of 21 patients with chronic lateral epicondylosis, FlexBar eccentric group (n=11) vs standard treatment (n=10), ~7 weeks of treatment; improvements were greater with eccentric training: DASH 76% vs 13%, VAS pain 81% vs 22%, tenderness 71% vs 5%, strength 79% vs 15% (all P≤.01). Small trial. The dose (3 × 15, frequency) is NOT CONFIRMED for the 2010 paper; the only verified dose is the 2014 medial-elbow case series (3 × 15 TWICE daily, [PubMed 24944855](https://pubmed.ncbi.nlm.nih.gov/24944855/)). Unverified recollection: 3 × 15 reps once daily for ~6–7 weeks, starting with the lightest (red) bar and moving up resistance as tolerated. Technique: hold the bar in the affected hand with the wrist extended, twist it with the other hand, bring the arms forward with elbows straight, then slowly release the twist with the affected wrist (the eccentric phase, ~4 s).
     - *Stasinopoulos & Stasinopoulos, Clin Rehabil 2004/2006*: slow eccentric wrist-extensor exercise, 3 × 10 with 1-minute rests, plus static stretch 3 × 30–45 s before and after, daily for 4 weeks, increasing load when the sets are pain-free.
     - *Peterson et al.*: home exercise with a water bottle or dumbbell for 3 months. Versions were *Ups J Med Sci 2011* (exercise vs wait-list) and *Clin Rehabil 2014* (eccentric vs concentric graded exercise, n≈120).
     - *Stasinopoulos J Hand Ther 2017*: eccentric vs eccentric-concentric vs eccentric-concentric plus isometric.
@@ -204,7 +203,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 
 ### Gaps
 - Stahl & Kaufman's corticosteroid RCT was not retrieved. No dosing data were found.
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - **(1) Tissue and who gets it:**
     - The common flexor-pronator origin: pronator teres and FCR most often, also PL, FDS and FCU.
     - Repetitive wrist flexion and pronation, or valgus load: golf, throwing, racket forehand and serve, manual trades.
@@ -221,7 +220,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
     - Pain with resisted wrist flexion (elbow straight, palm up) and with resisted pronation.
     - Check for tingling in the little finger when the elbow is held fully bent for 60 s; a positive result suggests ulnar nerve involvement.
   - **(4) Clinic:** clinical diagnosis. Ultrasound or MRI if refractory. Valgus stress tests to exclude UCL injury. Nerve conduction studies if ulnar symptoms are present.
-  - **(6) Exercise protocol:** the reverse Tyler twist (FlexBar; probably 3 × 15 daily, as for the Tyler lateral protocol — verify in Tyler 2014). Otherwise use the LET phasing applied to wrist flexors and pronators.
+  - **(6) Exercise protocol:** the reverse Tyler twist (FlexBar; 3 × 15 twice daily per the Tyler 2014 abstract, PubMed 24944855; 20 patients, uncontrolled, level 2b). Otherwise use the LET phasing applied to wrist flexors and pronators.
   - **(7) Other treatments:**
     - Stahl & Kaufman, JBJS Am 1997 (~30 elbows): steroid injection gave benefit at ~6 weeks but no difference at 3 months or 1 year.
     - Surgical debridement for refractory cases (good results in case series; no sham trial).
@@ -237,7 +236,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 3. Distal biceps tendinopathy and rupture
 
 ### Takeaway
-[UNVERIFIED — no source retrieved] A sudden "pop" in the front of the elbow with bruising, a balled-up biceps and weak supination, plus an absent tendon on the hook test, means a likely complete rupture. Active people should get early orthopaedic review, because repair works best within ~2–3 weeks (rating **C**). Partial tears and tendinopathy are managed with load management and progressive loading (rating **B**).
+[NOT CONFIRMED in pass 2] A sudden "pop" in the front of the elbow with bruising, a balled-up biceps and weak supination, plus an absent tendon on the hook test, means a likely complete rupture. Active people should get early orthopaedic review, because repair works best within ~2–3 weeks (rating **C**). Partial tears and tendinopathy are managed with load management and progressive loading (rating **B**).
 
 ### Cited Findings
 - None retrieved this session (the shared search budget ran out before this topic).
@@ -246,7 +245,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 - None drawn from cited evidence. The provisional rating is in Gaps.
 
 ### Gaps
-- **UNVERIFIED leads (prior knowledge — verify before use):**
+- **NOT CONFIRMED leads (pass 2) (prior knowledge — verify before use):**
   - **(1) Mechanism and who:**
     - Complete rupture comes from a sudden eccentric load on a flexed, supinated elbow (catching or lifting a heavy object), with the tendon avulsing from the radial tuberosity.
     - Typically the dominant arm of men aged ~40–60. Incidence is ~1.2 per 100,000 per year, and smokers have ~7.5 times the risk (Safran & Graham, Clin Orthop 2002). Anabolic steroids are another risk factor.
@@ -280,7 +279,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 4. Distal triceps tendinopathy and rupture
 
 ### Takeaway
-[UNVERIFIED] Triceps tendinopathy at the olecranon is a loading problem (rating **A/B**). Complete rupture is rare and causes weak or absent elbow extension against gravity, a palpable gap, and an X-ray "flake sign"; it needs surgery (rating **C**).
+[NOT CONFIRMED in pass 2] Triceps tendinopathy at the olecranon is a loading problem (rating **A/B**). Complete rupture is rare and causes weak or absent elbow extension against gravity, a palpable gap, and an X-ray "flake sign"; it needs surgery (rating **C**).
 
 ### Cited Findings
 - None retrieved this session.
@@ -289,7 +288,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - **(1)** Rupture is rare (<1% of tendon ruptures). Causes: a fall on an outstretched hand with an eccentric triceps contraction, a direct blow, heavy pressing (bench press, dips). Risks: anabolic steroids, local steroid injections, olecranon bursitis, renal disease. Tendinopathy appears in weightlifters, CrossFit athletes and throwers.
   - **(2) Presentation and look-alikes:**
     - Pain at the triceps insertion on the olecranon, worse with push-ups, dips, overhead extension and forceful terminal extension.
@@ -308,7 +307,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 5. Olecranon bursitis
 
 ### Takeaway
-[UNVERIFIED] Swelling over the point of the elbow with a full, painless range of motion means the bursa, not the joint. Aseptic bursitis needs pressure avoidance and time (exercise plays no role, rating **C**). A hot, red, painful bursa, especially with fever or a skin break, needs same-day assessment for septic bursitis.
+[NOT CONFIRMED in pass 2] Swelling over the point of the elbow with a full, painless range of motion means the bursa, not the joint. Aseptic bursitis needs pressure avoidance and time (exercise plays no role, rating **C**). A hot, red, painful bursa, especially with fever or a skin break, needs same-day assessment for septic bursitis.
 
 ### Cited Findings
 - None retrieved this session.
@@ -317,7 +316,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - **(1)** Inflammation of the superficial bursa over the olecranon. Causes: repeated pressure or leaning ("student's," plumber's, miner's elbow), a single blow, gout, RA, dialysis, or infection through a skin breach. *Staphylococcus aureus* is the usual organism, and a sizeable minority of cases are septic.
   - **(2) Presentation and look-alikes:**
     - A soft "goose-egg" over the olecranon.
@@ -343,7 +342,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 6. Thrower's elbow: UCL sprain and insufficiency (with pitch counts and Thrower's Ten)
 
 ### Takeaway
-[UNVERIFIED] Medial elbow pain in late cocking or early acceleration, sometimes with a pop, loss of velocity and ulnar tingling, suggests a UCL injury. Partial tears are treated with rest from throwing, the Thrower's Ten, kinetic-chain work and an interval throwing programme (rating **B**; PRP has only observational support). Complete tears in high-level throwers usually need reconstruction or repair (rating **C**). Workload limits (Pitch Smart) are the main prevention tool.
+[NOT CONFIRMED in pass 2] Medial elbow pain in late cocking or early acceleration, sometimes with a pop, loss of velocity and ulnar tingling, suggests a UCL injury. Partial tears are treated with rest from throwing, the Thrower's Ten, kinetic-chain work and an interval throwing programme (rating **B**; PRP has only observational support). Complete tears in high-level throwers usually need reconstruction or repair (rating **C**). Workload limits (Pitch Smart) are the main prevention tool.
 
 ### Cited Findings
 - None retrieved this session.
@@ -352,7 +351,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - **(1)** The anterior bundle of the UCL fails under repeated valgus-extension overload. Seen in baseball pitchers, javelin throwers, also volleyball players, gymnasts and wrestlers. Risk rises with high pitch volume, year-round throwing, pitching while fatigued, and poor kinetic-chain mechanics.
   - **(2) Presentation and look-alikes:**
     - Medial pain during throwing, tenderness at the sublime tubercle ~2 cm distal to the medial epicondyle, reduced velocity or control, with or without ulnar paraesthesia.
@@ -390,7 +389,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 7. Adolescent elbow: capitellar OCD ("little league" / gymnast elbow), Panner's disease, medial epicondyle apophysitis
 
 ### Takeaway
-[UNVERIFIED] A young thrower or gymnast (~11–16) with lateral elbow pain, loss of full extension or catching needs imaging and specialist referral for capitellar OCD. Stable early lesions heal with months of rest from loading; unstable lesions need surgery (rating **C**). Medial epicondyle apophysitis responds to rest from throwing and graded return (rating **B**).
+[NOT CONFIRMED in pass 2] A young thrower or gymnast (~11–16) with lateral elbow pain, loss of full extension or catching needs imaging and specialist referral for capitellar OCD. Stable early lesions heal with months of rest from loading; unstable lesions need surgery (rating **C**). Medial epicondyle apophysitis responds to rest from throwing and graded return (rating **B**).
 
 ### Cited Findings
 - None retrieved this session.
@@ -399,7 +398,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - **(1)**
     - *Capitellar OCD:* repeated radiocapitellar compression (throwing valgus, gymnastics weight-bearing) damages the subchondral bone and cartilage of the capitellum, ages ~11–16.
     - *Panner's disease:* children under ~10, osteochondrosis of the whole capitellum, self-limiting.
@@ -423,7 +422,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 8. Posterolateral rotatory instability (PLRI) of the elbow
 
 ### Takeaway
-[UNVERIFIED] Lateral elbow clicking, clunking or apprehension when pushing up from a chair with the palms up, after a dislocation or multiple steroid injections for "tennis elbow," suggests LUCL insufficiency. Apprehension tests (chair and push-up signs) screen well; symptomatic recurrent instability usually needs ligament reconstruction (rating **C**).
+[NOT CONFIRMED in pass 2] Lateral elbow clicking, clunking or apprehension when pushing up from a chair with the palms up, after a dislocation or multiple steroid injections for "tennis elbow," suggests LUCL insufficiency. Apprehension tests (chair and push-up signs) screen well; symptomatic recurrent instability usually needs ligament reconstruction (rating **C**).
 
 ### Cited Findings
 - None retrieved this session.
@@ -432,7 +431,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - **(1)** Insufficiency of the lateral ulnar collateral ligament lets the radius and ulna rotate posterolaterally off the humerus. Causes: previous elbow dislocation (most common), iatrogenic injury from lateral release or repeated steroid injections for LET, cubitus varus, long-term crutch use.
   - **(2)** Lateral elbow pain, clicking or clunking, locking, giving way, apprehension when pushing up from a chair with the forearm supinated. It can be mistaken for refractory LET.
   - **(3) Home:**
@@ -455,7 +454,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 9. Elbow osteoarthritis and post-traumatic stiffness
 
 ### Takeaway
-[UNVERIFIED] Primary elbow OA (heavy manual workers, weightlifters, throwers) causes end-range pain from osteophyte impingement, loss of motion and locking from loose bodies. Post-traumatic stiffness follows fractures or dislocations. Range-of-motion exercise and progressive splinting help stiffness, and arthroscopic debridement treats impinging osteophytes and loose bodies (rating **B/C**).
+[NOT CONFIRMED in pass 2] Primary elbow OA (heavy manual workers, weightlifters, throwers) causes end-range pain from osteophyte impingement, loss of motion and locking from loose bodies. Post-traumatic stiffness follows fractures or dislocations. Range-of-motion exercise and progressive splinting help stiffness, and arthroscopic debridement treats impinging osteophytes and loose bodies (rating **B/C**).
 
 ### Cited Findings
 - None retrieved this session.
@@ -464,7 +463,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - **(1)** Primary elbow OA is uncommon and mostly affects middle-aged men doing heavy work. Osteophytes on the olecranon and coronoid impinge at the ends of extension and flexion. Post-traumatic stiffness comes from capsular contracture and heterotopic ossification after fracture or dislocation.
   - **(2)** Pain at the ends of range rather than mid-range, loss of extension and/or flexion, locking or catching. Ulnar neuropathy is common in elbow OA.
   - **(3) Home:** measure range against the other side (photo or goniometer app). Functional arc is ~30–130° flexion with ~50° pronation and ~50° supination (Morrey et al., JBJS Am 1981); modern tasks such as phones and keyboards may need more (Sardelli et al., JBJS Am 2011).
@@ -479,7 +478,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 10. Cubital tunnel syndrome (ulnar nerve at the elbow)
 
 ### Takeaway
-[UNVERIFIED] Tingling in the little finger and the ulnar half of the ring finger, including the back of the hand, worse with prolonged elbow bending, is cubital tunnel syndrome. In mild to moderate cases, education about avoiding sustained elbow flexion and leaning on the elbow is as effective as splinting or nerve gliding (Svernlöv 2009) (rating **B**). Weakness or wasting of the hand intrinsics means early surgical referral (rating **C**).
+[NOT CONFIRMED in pass 2] Tingling in the little finger and the ulnar half of the ring finger, including the back of the hand, worse with prolonged elbow bending, is cubital tunnel syndrome. In mild to moderate cases, education about avoiding sustained elbow flexion and leaning on the elbow is as effective as splinting or nerve gliding (Svernlöv 2009) (rating **B**). Weakness or wasting of the hand intrinsics means early surgical referral (rating **C**).
 
 ### Cited Findings
 - None retrieved this session.
@@ -488,7 +487,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - **(1)**
     - The second most common upper-limb entrapment, ~20–25 per 100,000 person-years (verify).
     - Elbow flexion stretches the nerve (it elongates several mm) and raises intraneural pressure.
@@ -528,7 +527,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 11. Radial tunnel syndrome, plus other forearm nerve look-alikes (PIN syndrome, pronator syndrome/AIN, Wartenberg's syndrome)
 
 ### Takeaway
-[UNVERIFIED] Radial tunnel syndrome is a controversial pain-only compression of the posterior interosseous nerve. It causes deep lateral forearm pain 3–5 cm distal to the epicondyle, worse with resisted supination or resisted middle-finger extension, with normal strength and often normal nerve conduction. Conservative care comes first (rating **B**). PIN syndrome (weakness of finger extension) and AIN syndrome (loss of the "OK" pinch) need referral.
+[NOT CONFIRMED in pass 2] Radial tunnel syndrome is a controversial pain-only compression of the posterior interosseous nerve. It causes deep lateral forearm pain 3–5 cm distal to the epicondyle, worse with resisted supination or resisted middle-finger extension, with normal strength and often normal nerve conduction. Conservative care comes first (rating **B**). PIN syndrome (weakness of finger extension) and AIN syndrome (loss of the "OK" pinch) need referral.
 
 ### Cited Findings
 - None retrieved this session.
@@ -537,7 +536,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - **(1)**
     - The PIN is compressed in the radial tunnel, from the radiocapitellar joint to the distal edge of the supinator: at the arcade of Frohse, the leash of Henry, and the ECRB edge.
     - Linked to repeated pronation and supination with wrist extension. It can coexist with LET.
@@ -560,16 +559,20 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 12. Carpal tunnel syndrome (CTS)
 
 ### Takeaway
-[UNVERIFIED] Night-time tingling in the thumb, index, middle and half the ring finger, with the palm spared and the hand shaken for relief, is classic CTS. Symptom pattern (Katz diagram, CTS-6) and sensory loss are more useful than Tinel's or Phalen's tests. Mild to moderate CTS is treated with a neutral night splint, education and possibly a steroid injection; nerve and tendon gliding is a low-evidence adjunct (rating **B**). Constant numbness, thenar weakness or wasting, or severe nerve conduction findings point to surgical release, which outperforms splinting long-term (rating **C**).
+[PARTLY VERIFIED in pass 2; rest NOT CONFIRMED] Night-time tingling in the thumb, index, middle and half the ring finger, with the palm spared and the hand shaken for relief, is classic CTS. Symptom pattern (Katz diagram, CTS-6) and sensory loss are more useful than Tinel's or Phalen's tests. Mild to moderate CTS is treated with a neutral night splint, education and possibly a steroid injection; nerve and tendon gliding is a low-evidence adjunct (rating **B**). Constant numbness, thenar weakness or wasting, or severe nerve conduction findings point to surgical release, which outperforms splinting long-term (rating **C**).
 
 ### Cited Findings
-- None retrieved this session.
+- **AAOS carpal tunnel CPG (2024; synopsis J Gen Intern Med, Nov 2026):** CTS is a clinical diagnosis; strong evidence supports validated tools such as CTS-6 for typical presentations without routine ultrasound or electrodiagnostic testing (reserve for uncertainty or recurrence); steroid injection helps short-term but does not change the long-term course; therapeutic ultrasound, oral steroids, NSAIDs and PRP injections lack evidence of benefit and are not recommended; surgical release is appropriate for moderate-severe symptoms, thenar atrophy or failed non-operative care — [PubMed 42970225](https://pubmed.ncbi.nlm.nih.gov/42970225/). Note: this is a synopsis of the guideline; the splint, exercise and nerve-gliding recommendations were not in the abstract (NOT CONFIRMED). The 2016 AAOS CPG is superseded by it.
+- **Provocation-test accuracy (meta-analysis, 37 studies, JOSPT 2022):** pooled diagnostic odds ratios: hand elevation test 128.6, Durkan 15.8, Phalen 7.2, Tinel 5.3, median-nerve ULNT1 1.8 (CI crossed 1, i.e. not useful); the authors suggest the hand elevation test (raise both hands overhead for ~1 min; symptoms = positive) as the first screening test — [PubMed 35722757](https://pubmed.ncbi.nlm.nih.gov/35722757/). This updates the older MacDermid 2004/D'Arcy 2000 sensitivity/specificity figures below, which remain NOT CONFIRMED.
+- **CTS-6:** in 143 patients referred for nerve conduction testing, mean pre-test probability by CTS-6 was 0.81; for patients with pre-test probability ≥0.80 (73%), electrodiagnostic testing changed the probability by only −0.02 to −0.06 — [Graham 2008, PubMed 19047703](https://pubmed.ncbi.nlm.nih.gov/19047703/). The scoring weights listed below are NOT CONFIRMED.
+- **Clinical prediction rule (Wainner 2005):** shaking hands for relief, wrist-ratio index >0.67, Symptom Severity Scale >1.9, reduced median sensory field of digit 1 and age >45; all five positive gave +LR 18.3; needs external validation — [PubMed 15827908](https://pubmed.ncbi.nlm.nih.gov/15827908/).
+- **Exercise and nerve gliding (Cochrane 2012, 16 trials, 741 people):** studies too heterogeneous to pool; low-to-very-low quality evidence only; very low quality trials suggest nerve/carpal bone mobilisation may help, but certainty is minimal — [Page 2012, Cochrane CD009899](https://doi.org/10.1002/14651858.CD009899).
 
 ### Inferences
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - **(1) Mechanism and who:**
     - Raised pressure in the carpal tunnel (lowest with the wrist near neutral, raised by flexion and extension) causes ischaemia, then demyelination, then axonal loss in the median nerve.
     - *Prevalence* (Atroshi et al., JAMA 1999, Sweden): symptoms in ~14.4%; clinically certain CTS ~3.8%; clinical plus electrophysiological confirmation ~2.7%.
@@ -628,16 +631,17 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 13. De Quervain's tenosynovitis
 
 ### Takeaway
-[UNVERIFIED] Pain over the radial styloid with thumb use, especially lifting a baby or a kettle, is De Quervain's. The WHAT test is more sensitive and specific than the commonly used Eichhoff manoeuvre (often mislabelled "Finkelstein"). A thumb spica splint plus steroid injection is the most effective non-surgical care; exercise is a later-stage adjunct (rating **C**).
+[PARTLY VERIFIED in pass 2; rest NOT CONFIRMED] Pain over the radial styloid with thumb use, especially lifting a baby or a kettle, is De Quervain's. The WHAT test is more sensitive and specific than the commonly used Eichhoff manoeuvre (often mislabelled "Finkelstein"). A thumb spica splint plus steroid injection is the most effective non-surgical care; exercise is a later-stage adjunct (rating **C**).
 
 ### Cited Findings
-- None retrieved this session.
+- **WHAT test (Goubau 2014, J Hand Surg Eur):** 100 patients (88 women) with radial wrist pain, ultrasound as reference: WHAT test sensitivity 0.99, specificity 0.29, PPV 0.95, NPV 0.67 versus Eichhoff; the WHAT test also detects tendon instability after release surgery — [Europe PMC 23340762](https://europepmc.org/article/MED/23340762). Eichhoff's own figures (sens 0.89 / spec 0.14) are NOT CONFIRMED in the abstract. Because specificity is low, a positive WHAT test alone does not prove de Quervain's.
+- **Conservative care (narrative systematic review, 66 articles):** corticosteroid injection is most effective (reported success 61–83%); a splint + injection combination appears better than either alone; no consensus protocol; evidence is mostly low quality — [Abi-Rafeh 2020, Plast Reconstr Surg 146:105–26](https://doi.org/10.1097/PRS.0000000000006901).
 
 ### Inferences
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - **(1)**
     - The retinaculum and sheath of the first dorsal compartment (APL and EPB) thicken, with myxoid degeneration rather than inflammation.
     - A septum separating EPB from APL is present in a large minority to a majority of people. It contributes to injection failure.
@@ -656,7 +660,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
     - Palpate for tenderness and swelling 1–2 cm proximal to the styloid.
   - **(4) Clinic:**
     - The original *Finkelstein* test is examiner-performed: the examiner grasps the thumb and quickly deviates the hand ulnarward.
-    - *Goubau et al., J Hand Surg Eur 2014:* WHAT test sensitivity ~0.99, specificity ~0.29; Eichhoff sensitivity ~0.89, specificity ~0.14.
+    - *Goubau et al., J Hand Surg Eur 2014:* WHAT test sensitivity 0.99, specificity 0.29 — VERIFIED (see Cited Findings); Eichhoff figures (~0.89 / ~0.14) NOT CONFIRMED.
     - Ultrasound shows thickening and any septum. X-ray to exclude CMC OA.
   - **(5) Rating:** **C** (splint ± injection are the mainstay; exercise is an adjunct).
   - **(6) Exercise and movement retraining** (low evidence):
@@ -676,7 +680,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 14. Intersection syndrome
 
 ### Takeaway
-[UNVERIFIED] Pain, swelling and creaking ("squeaker's wrist") 4–8 cm above the wrist on the back of the thumb side, in rowers, paddlers, weightlifters and skiers, is intersection syndrome. It is treated with activity and technique modification plus a short splint period, then graded return (rating **B**).
+[NOT CONFIRMED in pass 2] Pain, swelling and creaking ("squeaker's wrist") 4–8 cm above the wrist on the back of the thumb side, in rowers, paddlers, weightlifters and skiers, is intersection syndrome. It is treated with activity and technique modification plus a short splint period, then graded return (rating **B**).
 
 ### Cited Findings
 - None retrieved this session.
@@ -685,7 +689,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - **(1)** Friction or tenosynovitis where the APL and EPB muscle bellies cross over the ECRL and ECRB tendons, ~4–8 cm proximal to Lister's tubercle. Seen with repetitive wrist extension and flexion under load (rowing, canoeing, weightlifting, skiing pole-plants, horse riding).
   - **(2)** Dorsoradial distal forearm pain, swelling and palpable crepitus. It sits more proximal than De Quervain's. A distal variant (the EPL crossing the radial wrist extensors at Lister's tubercle) carries a risk of EPL rupture.
   - **(3) Home:** feel for creaking over the forearm while flexing and extending the wrist; locate the pain.
@@ -700,7 +704,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 15. ECU tendinopathy and instability
 
 ### Takeaway
-[UNVERIFIED] Dorsal-ulnar wrist pain just past the ulnar head, sometimes with snapping during supination (common in tennis two-handed backhands, golf and lifting), is ECU tendinopathy or subsheath instability. The ECU synergy test separates the tendon from TFCC pathology. Tendinopathy is loadable (rating **B**); acute subluxation needs casting and chronic instability may need surgery (rating **C**).
+[NOT CONFIRMED in pass 2] Dorsal-ulnar wrist pain just past the ulnar head, sometimes with snapping during supination (common in tennis two-handed backhands, golf and lifting), is ECU tendinopathy or subsheath instability. The ECU synergy test separates the tendon from TFCC pathology. Tendinopathy is loadable (rating **B**); acute subluxation needs casting and chronic instability may need surgery (rating **C**).
 
 ### Cited Findings
 - None retrieved this session.
@@ -709,7 +713,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - **(1)**
     - The ECU runs in the sixth dorsal compartment within its own fibro-osseous subsheath in the ulnar groove.
     - Tendinopathy comes from repetitive ulnar deviation and rotation.
@@ -729,16 +733,16 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 16. TFCC injury and ulnar-sided wrist pain (including ulnar impaction and DRUJ instability); weight-bearing aggravation
 
 ### Takeaway
-[UNVERIFIED] Ulnar-sided wrist pain worse with rotation plus ulnar deviation or with weight-bearing (push-ups), clicking, and a tender ulnar fovea suggest a TFCC injury. The fovea sign is a sensitive and specific bedside test. Many tears settle with ~4–6 weeks of splinting followed by strengthening and proprioceptive rehab (rating **B**). DRUJ instability, foveal tears or ulnar impaction that don't respond go to MR arthrography, arthroscopy or surgery (rating **C**).
+[PARTLY VERIFIED in pass 2; rest NOT CONFIRMED] Ulnar-sided wrist pain worse with rotation plus ulnar deviation or with weight-bearing (push-ups), clicking, and a tender ulnar fovea suggest a TFCC injury. The fovea sign is a sensitive and specific bedside test. Many tears settle with ~4–6 weeks of splinting followed by strengthening and proprioceptive rehab (rating **B**). DRUJ instability, foveal tears or ulnar impaction that don't respond go to MR arthrography, arthroscopy or surgery (rating **C**).
 
 ### Cited Findings
-- None retrieved this session.
+- Ulnar fovea sign cohort (Chang, Lim & Tay 2019, J Hand Surg Asian Pac Vol): 100 wrists with ulnar-sided pain and a positive fovea sign; pain improved in 54% managed non-surgically vs 83% managed surgically (retrospective, not randomised; many had DRUJ instability) — [DOI 10.1142/S242483551950053X](https://doi.org/10.1142/S242483551950053X). The fovea sign accuracy figures (95.2%/86.5%) and the 4–6 week splint protocol below are NOT CONFIRMED. Practical reading: roughly half of people settle without surgery; persistent or unstable wrists need specialist review.
 
 ### Inferences
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - **(1)**
     - The TFCC comprises the articular disc, dorsal and volar radioulnar ligaments, ulnocarpal ligaments, meniscal homologue and ECU subsheath. It stabilises the DRUJ and carries ~20% of axial load at ulnar-neutral variance.
     - *Palmer classification:* class 1 traumatic (1A central, 1B ulnar/peripheral ± ulnar styloid fracture, 1C distal, 1D radial); class 2 degenerative (ulnocarpal abutment). The Atzei classification covers foveal tears.
@@ -773,7 +777,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 17. Scapholunate ligament injury and dynamic instability
 
 ### Takeaway
-[UNVERIFIED] Dorsal-central wrist pain just past Lister's tubercle after a fall, worse with weight-bearing and grip, with a painful clunk on the Watson shift test (which has many false positives), raises suspicion of a scapholunate injury. Acute complete tears need early surgical assessment because missed injuries progress to SLAC arthritis (rating **C**). Pre-dynamic and dynamic instability is treated with proprioceptive and neuromuscular rehab targeting "SL-friendly" muscles (FCR, APL, ECRL), e.g., the Birmingham Wrist Instability Programme (rating **B**).
+[NOT CONFIRMED in pass 2] Dorsal-central wrist pain just past Lister's tubercle after a fall, worse with weight-bearing and grip, with a painful clunk on the Watson shift test (which has many false positives), raises suspicion of a scapholunate injury. Acute complete tears need early surgical assessment because missed injuries progress to SLAC arthritis (rating **C**). Pre-dynamic and dynamic instability is treated with proprioceptive and neuromuscular rehab targeting "SL-friendly" muscles (FCR, APL, ECRL), e.g., the Birmingham Wrist Instability Programme (rating **B**).
 
 ### Cited Findings
 - None retrieved this session.
@@ -782,7 +786,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - **(1)**
     - The scapholunate interosseous ligament tears (its dorsal part is the strongest) in a fall on an extended, ulnar-deviated wrist.
     - Progression: pre-dynamic (partial) → dynamic (normal static X-ray, gap under load) → static (SL gap >3 mm, DISI) → SLAC arthritis.
@@ -812,16 +816,17 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 18. Scaphoid fracture (red flag)
 
 ### Takeaway
-[UNVERIFIED] Any fall on an outstretched hand with tenderness in the anatomical snuffbox or over the scaphoid tubercle, or pain on axial thumb compression, should be treated as a scaphoid fracture until imaging proves otherwise, even if the first X-ray is normal. Immobilise and arrange MRI or repeat imaging (NICE NG38 favours MRI). Minimally displaced waist fractures do as well in a cast as with surgery (SWIFFT) (rating **C**; exercise only after immobilisation).
+[PARTLY VERIFIED in pass 2; rest NOT CONFIRMED] Any fall on an outstretched hand with tenderness in the anatomical snuffbox or over the scaphoid tubercle, or pain on axial thumb compression, should be treated as a scaphoid fracture until imaging proves otherwise, even if the first X-ray is normal. Immobilise and arrange MRI or repeat imaging (NICE NG38 favours MRI). Minimally displaced waist fractures do as well in a cast as with surgery (SWIFFT) (rating **C**; exercise only after immobilisation).
 
 ### Cited Findings
-- None retrieved this session.
+- **Pathway:** a 2026 service evaluation of rapid 5-minute MRI for suspected scaphoid fracture (1,884 scans in 8 years, no missed fractures; only 13.2% had a scaphoid fracture, 21.6% another injury) supports MRI-based pathways as in NICE NG38 — [BMJ Leader 2026](https://doi.org/10.1136/leader-2026-001638). The NG38 wording itself is NOT CONFIRMED in pass 2.
+- **Surgery vs cast (SWIFFT):** a 2026 target-trial emulation of SWIFFT in 6,769 Chinese patients with bicortical waist fractures (≤2 mm displacement): surgery halved non-union (8.4% vs 17.5%) but complications rose from 2.0% to 14.1%; the 52-week DASH advantage (−4.2) was below the minimal important difference; 18.1% of cast-treated patients ended up with surgery — [JAAOS 2026, doi 10.5435/JAAOS-D-26-00386](https://doi.org/10.5435/JAAOS-D-26-00386). Observational emulation, not the original RCT; the original SWIFFT numbers below remain NOT CONFIRMED.
 
 ### Inferences
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - **(1)**
     - The most common carpal fracture, mostly in young men after a fall on an outstretched hand.
     - Location: waist (majority), proximal pole (~10–20%; higher risk of non-union and AVN because the blood supply runs retrograde), distal pole.
@@ -846,7 +851,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 19. Wrist ganglion (including occult dorsal ganglion)
 
 ### Takeaway
-[UNVERIFIED] A smooth, rubbery lump that transilluminates, usually on the back of the wrist, is almost always a benign ganglion. Many resolve on their own, aspiration often recurs, and surgery has lower but non-zero recurrence. Exercise does not resolve ganglia (rating **C**). Hitting a ganglion with a heavy book is not advised.
+[NOT CONFIRMED in pass 2] A smooth, rubbery lump that transilluminates, usually on the back of the wrist, is almost always a benign ganglion. Many resolve on their own, aspiration often recurs, and surgery has lower but non-zero recurrence. Exercise does not resolve ganglia (rating **C**). Hitting a ganglion with a heavy book is not advised.
 
 ### Cited Findings
 - None retrieved this session.
@@ -855,7 +860,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - **(1)**
     - A mucin-filled cyst from the joint capsule or tendon sheath. Dorsal ganglia (~60–70%) usually arise from the SL ligament; volar ganglia (~20%) from the radiocarpal or STT joints.
     - Commonest in women aged 20–40. The most common hand and wrist mass.
@@ -875,7 +880,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 20. Gymnast's wrist (distal radial physeal stress injury)
 
 ### Takeaway
-[UNVERIFIED] A child or adolescent gymnast (~10–14) with dorsal wrist pain on weight-bearing and tenderness over the distal radial growth plate has a growth-plate stress injury until proven otherwise. It needs X-ray or MRI and a period off hand weight-bearing, because repeated injury can close the physis early and cause positive ulnar variance, ulnar impaction and TFCC problems (rating **C**).
+[NOT CONFIRMED in pass 2] A child or adolescent gymnast (~10–14) with dorsal wrist pain on weight-bearing and tenderness over the distal radial growth plate has a growth-plate stress injury until proven otherwise. It needs X-ray or MRI and a period off hand weight-bearing, because repeated injury can close the physis early and cause positive ulnar variance, ulnar impaction and TFCC problems (rating **C**).
 
 ### Cited Findings
 - None retrieved this session.
@@ -884,7 +889,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - **(1)**
     - Repetitive axial loading in wrist extension (handstands, vault, tumbling, pommel horse) during growth injures the distal radial physis.
     - Wrist pain is very common in young gymnasts (reported in roughly half or more; DiFiori et al.).
@@ -901,7 +906,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 21. Weight-bearing wrist pain (push-ups, planks, yoga, handstands)
 
 ### Takeaway
-[UNVERIFIED] Pain only when bearing weight on an extended wrist, most often dorsal-central (dorsal capsular impingement, occult ganglion, SL) or ulnar (TFCC), usually responds to changing the wrist angle and load (fists, handles or parallettes, wedges, fingertip "claw" engagement, incline) combined with a graded wrist and forearm loading programme (rating **A**). Trauma, swelling, snuffbox pain or failure to improve warrants assessment.
+[NOT CONFIRMED in pass 2] Pain only when bearing weight on an extended wrist, most often dorsal-central (dorsal capsular impingement, occult ganglion, SL) or ulnar (TFCC), usually responds to changing the wrist angle and load (fists, handles or parallettes, wedges, fingertip "claw" engagement, incline) combined with a graded wrist and forearm loading programme (rating **A**). Trauma, swelling, snuffbox pain or failure to improve warrants assessment.
 
 ### Cited Findings
 - None retrieved this session.
@@ -910,7 +915,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads (largely expert opinion; no RCTs recalled):**
+- **NOT CONFIRMED leads (pass 2) (largely expert opinion; no RCTs recalled):**
   - **(1)** A flat-hand push-up or plank needs near end-range wrist extension (often ~90°), which compresses dorsal structures. This explains dorsal impingement or "dorsal impaction" in gymnasts and lifters, occult dorsal ganglia, SL overload, and TFCC loading with ulnar deviation.
   - **(2)** Pain location points to the tissue: dorsal-central = capsule, SL or ganglion; ulnar = TFCC or ECU; radial = scaphoid or STT. It appears only with loaded extension.
   - **(3) Home:**
@@ -935,16 +940,16 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 22. Thumb base (CMC/trapeziometacarpal) osteoarthritis
 
 ### Takeaway
-[UNVERIFIED] Thumb-base pain with pinch (keys, jar lids, buttons) in middle-aged and older people, especially women, with "squaring" of the thumb base, is CMC OA. EULAR 2018 recommends education and joint protection, exercise and orthoses for everyone, topical NSAIDs first among drugs, and trapeziectomy for refractory cases. Combined conservative packages improve pain and function (rating **B**).
+[PARTLY VERIFIED in pass 2; rest NOT CONFIRMED] Thumb-base pain with pinch (keys, jar lids, buttons) in middle-aged and older people, especially women, with "squaring" of the thumb base, is CMC OA. EULAR 2018 recommends education and joint protection, exercise and orthoses for everyone, topical NSAIDs first among drugs, and trapeziectomy for refractory cases. Combined conservative packages improve pain and function (rating **B**).
 
 ### Cited Findings
-- None retrieved this session.
+- **Hand OA evidence update (RMD Open 2025, systematic review, 65 new RCTs to Dec 2023):** low-certainty evidence for a small long-term effect of hand exercises on pain; moderate long-term effect of thumb orthoses on pain; moderate-certainty evidence that assistive devices improve function; oral NSAIDs moderate short-term pain effect (low certainty); topical NSAIDs small short-term effect; no intervention reliably improves grip strength; results largely support existing recommendations — [DOI 10.1136/rmdopen-2024-004963](https://doi.org/10.1136/rmdopen-2024-004963). The EULAR 2018 list below is NOT CONFIRMED in pass 2.
 
 ### Inferences
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - **(1)** OA of the saddle-shaped trapeziometacarpal joint. Laxity of the dorsoradial and beak ligaments → dorsoradial subluxation → cartilage loss → first web adduction contracture and MCP hyperextension (Z-deformity) in late stages. Risk factors: age, female sex, hypermobility, heavy pinch use.
   - **(2)** Pain at the volar-radial thumb base with pinch or grip, swelling, "shoulder sign," crepitus. Look-alikes: De Quervain's (more proximal; WHAT or Finkelstein positive), STT OA or FCR tendinitis (more proximal and volar), scaphoid non-union, radial sensory neuritis.
   - **(3) Home:**
@@ -987,7 +992,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 23. Hand (interphalangeal) osteoarthritis, including erosive hand OA
 
 ### Takeaway
-[UNVERIFIED] Bony nodules at the finger-end joints (Heberden's) or middle joints (Bouchard's) with short morning stiffness are hand OA. Management is education, joint protection, exercise, heat, topical NSAIDs and orthoses (EULAR 2018; rating **B**). Hydroxychloroquine doesn't work (HERO trial). Short-course prednisolone (HOPE) and methotrexate (METHODS) have shown modest benefit in inflammatory or synovitic hand OA.
+[NOT CONFIRMED in pass 2] Bony nodules at the finger-end joints (Heberden's) or middle joints (Bouchard's) with short morning stiffness are hand OA. Management is education, joint protection, exercise, heat, topical NSAIDs and orthoses (EULAR 2018; rating **B**). Hydroxychloroquine doesn't work (HERO trial). Short-course prednisolone (HOPE) and methotrexate (METHODS) have shown modest benefit in inflammatory or synovitic hand OA.
 
 ### Cited Findings
 - None retrieved this session.
@@ -996,7 +1001,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - **(1)** OA of the DIP and PIP joints, rising steeply with age and more common in women. Erosive hand OA is a subset with inflammation and central erosions.
   - **(2)** Nodes, stiffness under ~30 minutes, flares of redness and swelling (erosive OA), deviation. Distinguishing conditions:
     - *RA:* MCPs and wrists, symmetrical soft swelling, morning stiffness over 1 hour, raised ESR/CRP, RF or anti-CCP.
@@ -1022,16 +1027,16 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 24. Trigger finger (stenosing flexor tenosynovitis)
 
 ### Takeaway
-[UNVERIFIED] Painful clicking or locking of a finger or thumb, often worse in the morning, with a tender nodule at the base of the finger in the palm, is trigger finger. A steroid injection is first-line, an MCP-blocking splint for ~6–10 weeks works for milder cases, and surgical release is definitive. Exercise plays a minor role (rating **C**).
+[PARTLY VERIFIED in pass 2; rest NOT CONFIRMED] Painful clicking or locking of a finger or thumb, often worse in the morning, with a tender nodule at the base of the finger in the palm, is trigger finger. A steroid injection is first-line, an MCP-blocking splint for ~6–10 weeks works for milder cases, and surgical release is definitive. Exercise plays a minor role (rating **C**).
 
 ### Cited Findings
-- None retrieved this session.
+- **Splint vs steroid vs both (RCT, level I, 165 patients screened, 1-year follow-up, Clin Orthop Relat Res 2023):** no clinically important differences in pain (VAS) or Michigan Hand Questionnaire between splint alone, injection alone and combined at 6, 12 or 52 weeks; authors recommend splinting alone as initial treatment and found the combination offers no extra benefit — [Europe PMC 37083487](https://europepmc.org/article/MED/37083487). Single-centre; excluded multiple-digit and previously injected fingers. The splint duration (6–10 weeks) and Cochrane injection figures below are NOT CONFIRMED.
 
 ### Inferences
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - **(1)** The A1 pulley thickens and the flexor tendon develops a nodule. The ring finger and thumb are most often affected. Mostly women in their 50s–60s. Associated with diabetes (much higher prevalence), RA, CTS and amyloidosis.
   - **(2) Grading** (Quinnell/Green): I pain or history of catching; II catching but can actively extend; III needs passive help to extend (IIIA) or can't fully flex (IIIB); IV fixed flexion contracture.
   - **(3) Home:** feel the nodule move at the base of the finger in the palm while bending and straightening; note locking and morning stiffness; self-grade.
@@ -1051,16 +1056,16 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 25. Mallet finger, plus other finger tendon injuries (jersey finger, boutonnière/central slip, jammed PIP)
 
 ### Takeaway
-[UNVERIFIED] A drooping fingertip that can't be actively straightened after a blow to the tip is mallet finger. It is treated with **continuous** DIP extension splinting for ~6–8 weeks (no flexion at all, or the clock restarts), then ~2–4 weeks at night (rating **C**). Being unable to bend the fingertip after grabbing a jersey (jersey finger) needs surgery within ~7–10 days.
+[PARTLY VERIFIED in pass 2; rest NOT CONFIRMED] A drooping fingertip that can't be actively straightened after a blow to the tip is mallet finger. It is treated with **continuous** DIP extension splinting for ~6–8 weeks (no flexion at all, or the clock restarts), then ~2–4 weeks at night (rating **C**). Being unable to bend the fingertip after grabbing a jersey (jersey finger) needs surgery within ~7–10 days.
 
 ### Cited Findings
-- None retrieved this session.
+- Systematic review/meta-analysis (13 studies, 3 RCTs; 2023): surgery and orthosis splinting offer similar outcomes for bony and tendinous mallet finger; no high-level evidence that surgery is superior — [PubMed 36625383](https://pubmed.ncbi.nlm.nih.gov/36625383/). Splint duration (6–8 weeks continuous) is NOT CONFIRMED in pass 2 and remains the standard-practice figure.
 
 ### Inferences
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - **(1)** The terminal extensor tendon ruptures, or avulses with a bone fragment, from axial load or forced flexion of the extended tip (ball sports, tucking in sheets).
   - **(2)** The DIP droops, active extension is lost but passive extension is full, and the back of the DIP swells. Chronic cases develop a swan-neck deformity.
   - **(3) Home:** rest the hand flat on a table and see whether the tip droops; try to lift it.
@@ -1083,16 +1088,16 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 26. Skier's / gamekeeper's thumb (thumb MCP UCL), including the Stener lesion
 
 ### Takeaway
-[UNVERIFIED] Pain and swelling on the ulnar side of the thumb MCP after the thumb is forced outward (a fall with a ski pole), with weak pinch, is a UCL sprain. Gross laxity (>30–35°, or >15° more than the other side), no firm endpoint, or a lump proximal to the joint suggests a complete tear with a Stener lesion, which cannot heal and needs surgery within ~3 weeks (rating **C**). Partial tears are treated with a hand-based thumb spica for ~4–6 weeks, then graded strengthening (rating **B/C**).
+[PARTLY VERIFIED in pass 2; rest NOT CONFIRMED] Pain and swelling on the ulnar side of the thumb MCP after the thumb is forced outward (a fall with a ski pole), with weak pinch, is a UCL sprain. Gross laxity (>30–35°, or >15° more than the other side), no firm endpoint, or a lump proximal to the joint suggests a complete tear with a Stener lesion, which cannot heal and needs surgery within ~3 weeks (rating **C**). Partial tears are treated with a hand-based thumb spica for ~4–6 weeks, then graded strengthening (rating **B/C**).
 
 ### Cited Findings
-- None retrieved this session.
+- Supporting only: a Stener lesion (torn ligament stump trapped proximal/superficial to the adductor aponeurosis) prevents primary healing and is why it needs surgery; imaging (X-ray, ultrasound, MRI) can show it — [Europe PMC 28666051, case report](https://europepmc.org/article/MED/28666051). Laxity thresholds (>30–35°), the 64% Stener prevalence and the ~3-week surgical window are NOT CONFIRMED.
 
 ### Inferences
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - **(1)**
     - Acute radial deviation (abduction) of the thumb MCP causes skier's thumb; chronic attrition causes gamekeeper's thumb.
     - A *Stener lesion* is the adductor aponeurosis caught between the torn ligament and its insertion. Stener's original series (JBJS Br 1962) found it in ~64% of complete ruptures, and later series report up to ~80%+.
@@ -1115,16 +1120,16 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 27. Climber's finger pulley injuries
 
 ### Takeaway
-[UNVERIFIED] A pop at the base of the ring or middle finger during a crimp is usually an A2 (or A3/A4) pulley injury. Grades I–III (Schöffl) are managed without surgery: short protection, functional therapy, H-taping or a pulley ring, and a staged return over ~4 weeks to ~3 months (rating **B**). Grade IV (multiple ruptures or associated injury) needs surgery (rating **C**). Ultrasound is the diagnostic test of choice.
+[PARTLY VERIFIED in pass 2; rest NOT CONFIRMED] A pop at the base of the ring or middle finger during a crimp is usually an A2 (or A3/A4) pulley injury. Grades I–III (Schöffl) are managed without surgery: short protection, functional therapy, H-taping or a pulley ring, and a staged return over ~4 weeks to ~3 months (rating **B**). Grade IV (multiple ruptures or associated injury) needs surgery (rating **C**). Ultrasound is the diagnostic test of choice.
 
 ### Cited Findings
-- None retrieved this session.
+- Systematic review (4 clinical studies, 154 patients, 208 pulleys; Artiaco 2022, J Hand Microsurg): satisfactory function after both conservative and surgical treatment (Buck-Gramcko); surgery gave positive results for Schöffl grades 3–4; only minor complications; evidence low (non-randomised) — [DOI 10.1055/s-0042-1749420](https://doi.org/10.1055/s-0042-1749420). The Schöffl grading-and-return-to-climbing table below is NOT CONFIRMED in pass 2.
 
 ### Inferences
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - **(1)** Eccentric overload in the crimp grip (PIP flexed ~90–100°, DIP hyperextended) ruptures the annular pulleys, A2 most often, then A4 and A3. Ring and middle fingers. Pulley injuries are the most common climbing finger injury (Schöffl case series).
   - **(2)** A pop, pain and swelling at the base of the finger (A2) or the middle phalanx (A4), pain when crimping, and visible bowstringing with complete or multiple ruptures. Look-alikes:
     - *Lumbrical tear:* palm pain in the "quadriga" position, with one finger extended while the others are flexed.
@@ -1148,7 +1153,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 28. Dupuytren's disease (a non-exercise condition)
 
 ### Takeaway
-[UNVERIFIED] Painless nodules and cords in the palm that gradually pull the ring and little fingers into flexion are Dupuytren's disease. Stretching and exercise do not prevent progression (rating **C**). Refer when the hand can't lie flat on a table (Hueston test), or at about ≥30° MCP or any PIP contracture. Options are needle fasciotomy (quick recovery, high recurrence), collagenase where available, and limited fasciectomy (lower recurrence). Hand therapy supports recovery after a procedure.
+[NOT CONFIRMED in pass 2] Painless nodules and cords in the palm that gradually pull the ring and little fingers into flexion are Dupuytren's disease. Stretching and exercise do not prevent progression (rating **C**). Refer when the hand can't lie flat on a table (Hueston test), or at about ≥30° MCP or any PIP contracture. Options are needle fasciotomy (quick recovery, high recurrence), collagenase where available, and limited fasciectomy (lower recurrence). Hand therapy supports recovery after a procedure.
 
 ### Cited Findings
 - None retrieved this session.
@@ -1157,7 +1162,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - **(1)** A fibroproliferative disorder of the palmar fascia. Mostly men over 50 of Northern European ancestry. Associated with family history, diabetes, alcohol, smoking and some anti-epileptic drugs. Related conditions (the "diathesis"): knuckle pads, Ledderhose disease, Peyronie's disease.
   - **(2)** Nodules → cords → MCP and PIP contracture. Usually painless; an early nodule can be tender. Distinguish from trigger finger, which clicks and has a nodule at A1.
   - **(3) Home:** tabletop test (can you lay the palm and fingers flat?); track the angles.
@@ -1176,7 +1181,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 29. Work-related arm pain / "RSI" (work-related upper limb disorders)
 
 ### Takeaway
-[UNVERIFIED] "RSI" is an umbrella term, not a diagnosis. Find any specific condition first (CTS, LET, De Quervain's, trigger finger). Non-specific forearm pain is multifactorial: force, repetition, awkward postures and vibration, plus psychosocial factors such as high demand, low control and job strain. Ergonomic equipment changes have weak evidence (an arm support with an alternative mouse showed some benefit). Workplace strength training and graded activity are reasonable (rating **A/B** for non-specific pain).
+[NOT CONFIRMED in pass 2] "RSI" is an umbrella term, not a diagnosis. Find any specific condition first (CTS, LET, De Quervain's, trigger finger). Non-specific forearm pain is multifactorial: force, repetition, awkward postures and vibration, plus psychosocial factors such as high demand, low control and job strain. Ergonomic equipment changes have weak evidence (an arm support with an alternative mouse showed some benefit). Workplace strength training and graded activity are reasonable (rating **A/B** for non-specific pain).
 
 ### Cited Findings
 - None retrieved this session.
@@ -1185,7 +1190,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - **(1) Causation:**
     - *Elbow disorders* (van Rijn et al., Rheumatology 2009): LET associated with handling tools >1 kg, loads >20 kg at least 10 times a day, and repetitive elbow movements >2 h/day.
     - *CTS* (van Rijn et al., Scand J Work Environ Health 2009): associated with vibration, prolonged wrist flexion or extension, high hand force and repetition.
@@ -1209,7 +1214,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 30. Hypermobility-related hand and wrist pain (generalised joint hypermobility, HSD, hEDS)
 
 ### Takeaway
-[UNVERIFIED] Diffuse hand and wrist pain, fatigue with writing or typing, and recurrent "giving way" or subluxation in hypermobile people (by Beighton score or the 5-point questionnaire) is best managed with strength and proprioceptive training, joint-protection education and selective orthoses such as ring splints (rating **A/B**). The evidence is low quality and largely extrapolated.
+[NOT CONFIRMED in pass 2] Diffuse hand and wrist pain, fatigue with writing or typing, and recurrent "giving way" or subluxation in hypermobile people (by Beighton score or the 5-point questionnaire) is best managed with strength and proprioceptive training, joint-protection education and selective orthoses such as ring splints (rating **A/B**). The evidence is low quality and largely extrapolated.
 
 ### Cited Findings
 - None retrieved this session.
@@ -1218,7 +1223,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - **(1)** Hypermobility spectrum disorder (HSD) or hypermobile EDS (2017 international classification, Malfait et al., Am J Med Genet C 2017). Beighton cutoffs: ≥6 before puberty, ≥5 from puberty to age 50, ≥4 over 50. Pain arises from overload, poor proprioception and instability, for example at the thumb CMC, the PIPs (swan-neck), and the midcarpal or DRUJ joints.
   - **(2)** Pain with writing or keyboard use, a clicking or clunking wrist (midcarpal instability), thumb subluxation, hand fatigue.
   - **(3) Home:**
@@ -1234,7 +1239,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 31. Other elbow, wrist and hand conditions found worth including (brief)
 
 ### Takeaway
-[UNVERIFIED] Also consider:
+[NOT CONFIRMED in pass 2] Also consider:
 - Kienböck's disease: central dorsal wrist pain and stiffness in young adults, needing MRI and referral (rating **C**).
 - Hook of hamate fracture: hypothenar pain with grip in golf, baseball and racket sports; CT; often excised (rating **C**).
 - FCR tendinopathy: volar-radial wrist pain at the scaphoid tubercle and trapezium; loadable (rating **B**).
@@ -1248,7 +1253,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads:**
+- **NOT CONFIRMED leads (pass 2):**
   - *Kienböck's disease* (avascular necrosis of the lunate): central dorsal wrist pain, stiffness, weak grip, associated with negative ulnar variance. X-ray may be normal early, so MRI (Lichtman staging). Hand-surgery referral.
   - *Hook of hamate fracture:* the butt of a club or bat strikes the hypothenar eminence. Pain with grip, with or without ulnar paraesthesia; risk of little-finger flexor tendon rupture. Carpal tunnel view X-ray or CT. Excision often allows return in ~6–8 weeks.
   - *FCR tendinopathy:* pain with resisted wrist flexion plus radial deviation, often with STT OA. Splint, injection, progressive loading.
@@ -1260,7 +1265,7 @@ Medial elbow tendinopathy affects the flexor-pronator origin. It has a much thin
 ## 32. Cross-cutting: urgent red flags, look-alike map (including cervical radiculopathy), and verification priorities
 
 ### Takeaway
-[UNVERIFIED] Same-day or urgent care is needed for:
+[NOT CONFIRMED in pass 2] Same-day or urgent care is needed for:
 - suspected scaphoid fracture;
 - complete distal biceps rupture (seen within days);
 - Stener lesion or complete thumb UCL tear;
@@ -1280,7 +1285,7 @@ Everything else in this file can usually start with structured self-management.
 - None from cited evidence.
 
 ### Gaps
-- **UNVERIFIED leads — red flags (verify against scope #10):**
+- **NOT CONFIRMED leads (pass 2) — red flags (verify against scope #10):**
   - *Suspected scaphoid fracture* (§18): a fall plus snuffbox or tubercle tenderness → X-ray and immobilisation; MRI or repeat imaging even if the X-ray is normal.
   - *Complete distal biceps rupture* (§3): pop, bruising, reverse Popeye, positive hook test → orthopaedics within days (repair best within ~2–3 weeks).
   - *Stener lesion or complete thumb UCL tear* (§26) → hand surgeon within ~1 week.
@@ -1294,7 +1299,7 @@ Everything else in this file can usually start with structured self-management.
   - *Vascular:* a cold, pale or blue hand or finger after injury; hypothenar hammer syndrome.
   - *Systemic or inflammatory:* fever, weight loss, night pain, history of cancer, multiple swollen joints with morning stiffness over 1 hour (inflammatory arthritis).
   - *Paediatric:* any acute elbow injury with swelling (supracondylar or lateral condyle fracture, medial epicondyle avulsion); locking or loss of extension (OCD); persistent wrist pain in gymnasts.
-- **UNVERIFIED leads — look-alike map by pain location:**
+- **NOT CONFIRMED leads (pass 2) — look-alike map by pain location:**
   - *Lateral elbow:*
     - LET: epicondyle tenderness, pain with resisted wrist or middle-finger extension.
     - Radial tunnel: 3–5 cm distal, resisted supination.
@@ -1326,7 +1331,7 @@ Everything else in this file can usually start with structured self-management.
     - Dupuytren's: painless cords, tabletop test.
     - Hand OA: nodes.
     - Jammed PIP.
-- **UNVERIFIED leads — telling cervical radiculopathy from peripheral nerve problems** (depth in #8):
+- **NOT CONFIRMED leads (pass 2) — telling cervical radiculopathy from peripheral nerve problems** (depth in #8):
   - Radiculopathy features: neck pain plus dermatomal arm pain or paraesthesia; worse with neck extension or rotation to the symptomatic side (Spurling); often eased by resting the hand on the head (shoulder abduction relief sign); reflex change (C6 biceps and brachioradialis, C7 triceps); myotomal weakness.
   - *C6 vs CTS:* C6 involves the lateral forearm and a reflex change; CTS spares the forearm and palm.
   - *C8/T1 vs cubital tunnel:* C8 includes the medial forearm (medial antebrachial cutaneous nerve) and median-innervated thumb muscles (APB, FPL); cubital tunnel spares the forearm and thenar muscles.

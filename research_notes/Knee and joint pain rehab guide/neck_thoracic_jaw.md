@@ -1,10 +1,9 @@
 # Neck, upper back (thoracic spine) and jaw (temporomandibular) mechanical problems: telling them apart, self-assessment, clinic diagnosis and exercise-based treatment (scope #8)
 
-> **STATUS: INCOMPLETE. Tool limits blocked this research run (29 Nov 2026).** Only 4 web searches ran before the WebSearch budget for the turn (200 calls shared by all agents) ran out. WebFetch could not reach any literature host: this environment's network allows package registries only and has no allowed hosts, and jospt.org, pubmed.ncbi.nlm.nih.gov, bmj.com and cochranelibrary.com all failed DNS. What this means for the notes:
+> **STATUS (updated 29 Nov 2026, pass 2): PARTLY VERIFIED.** Pass 1 ran with no literature access. Pass 2 used PubMed (E-utilities, abstracts only; no full texts, no jospt/bjsm/cochrane pages) and VERIFIED, with URLs and corrected numbers: OPTIMa 2016 recommendations; Stiell 2003 and 2010 (Canadian C-spine rule); Gross 2015 Cochrane; de Zoete 2021; Ylinen 2003; Jull 2002; Hall 2007; Andersen 2011 (headache paper only); Persson 1997 (citation corrected); Engquist 2013; Kuijper 2009; Fritz 2014; Nakashima 2015; Mahmoud 2019; Damasceno 2018; Richards 2021; Busse BMJ 2023 (full recommendation list); TOS test review (Dessureault-Dober 2018); Wainner 2003 (cluster +LR 30.3 only). **Still NOT CONFIRMED (searches failed or not attempted):** NEXUS figures, original Canadian C-spine JAMA 2001 criteria, Andersen 2008 details, Wainner per-test sensitivity/specificity, deep neck flexor endurance test procedure and norms (Harris 2005/Domenech 2011), Cook 2010 myelopathy cluster, IFOMPT 2023 cervical-artery framework content (paper exists: Rushton, JOSPT 2023;53:7–22), DC/TMD sensitivity/specificity figures, Richards 2016, TMD exercise trials (Haketa, Craane, Dickerson, Idáñez-Robles), Valesan prevalence, thoracic/Scheuermann/TOS prevalence and surgery figures, all red-flag lists in Condition sections. Items labelled "NOT CONFIRMED in pass 2" are background knowledge only and must not be presented as fact. No 2024–2026 update of the Cochrane exercise review or the JOSPT 2017 neck CPG was found.
 > - **Cited Findings** are verified only at search-summary or abstract-snippet level, not against full texts.
 > - Items under **Gaps** tagged **UNVERIFIED LEAD** come from the researcher's background knowledge. They are recorded only as a verification checklist with expected citations. They are unsourced, and the report must not present them as fact until they have been checked. A "(?)" marks recall the researcher is unsure of.
 > - The per-condition exercise-resolvability ratings are provisional unless they appear under Inferences drawn from cited findings.
-> - This scope should be re-run in a follow-up turn (the search budget resets on the next user message), ideally with the hosts listed in KQ1 → Gaps allowed for WebFetch.
 
 ## KQ1. What do current guidelines recommend: JOSPT 2017 and any 2024–2026 revision, OPTIMa/Bone and Joint Decade Task Force, NICE CKS, and trauma imaging rules (Canadian C-spine rule, NEXUS)?
 
@@ -36,7 +35,7 @@ No 2024–2026 revision of the JOSPT/APTA neck pain CPG (Blanpied 2017) was foun
   - The full German 2025 guideline: issuing societies, S-level and the specific exercise or manual-therapy grades were not confirmed.
   - The retrospective analysis of CPG-intervention use [PMC10007860](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10007860/) was seen but not read.
 - Hosts to allow for WebFetch in a re-run: pubmed.ncbi.nlm.nih.gov, pmc.ncbi.nlm.nih.gov, www.ncbi.nlm.nih.gov, www.jospt.org, www.bmj.com, www.cochranelibrary.com, cks.nice.org.uk, www.nice.org.uk, journals.sagepub.com, academic.oup.com, journals.lww.com, www.jmptonline.org, www.thelancet.com, link.springer.com, www.sciencedirect.com, www.physio-pedia.com.
-- UNVERIFIED LEADS (background knowledge only; verify before use):
+- NOT CONFIRMED in pass 2 unless marked VERIFIED (background knowledge; verify before use):
   - **JOSPT 2017 structure.** Four categories, each split into acute, subacute and chronic phases:
     - (a) neck pain with mobility deficits
     - (b) neck pain with movement coordination impairments (includes WAD)
@@ -50,7 +49,7 @@ No 2024–2026 revision of the JOSPT/APTA neck pain CPG (Blanpied 2017) was foun
   - **OPTIMa 2016 (Côté, Eur Spine J 2016;25:2000–22), grade I–II neck pain or WAD:**
     - Recent onset (≤3 months): education, ROM home exercise, multimodal care.
     - Persistent (>3 months): supervised exercise, yoga, multimodal care, massage, low-level laser.
-    - Advised against (?): collars, electroacupuncture, electrical muscle stimulation, clinic heat, strain–counterstrain, relaxation massage, structured education alone.
+    - **VERIFIED (pass 2, abstract):** the guideline (grades I–II, ≤3 months) says "may consider" structured education plus ROM exercise, or multimodal care (ROM exercise plus manipulation/mobilisation), or muscle relaxants; "should not offer" education alone, strain-counterstrain, relaxation massage, cervical collar, electroacupuncture, electrotherapy or clinic-based heat. For >3 months: education plus ROM and strengthening exercise, qigong, yoga, multimodal care, clinical massage, low-level laser or NSAIDs; "should not offer" strengthening exercise alone, relaxation therapy, shortwave diathermy or botulinum toxin. Grade III (neurological signs): supervised strengthening plus education; no collar, laser or traction; refer to a physician if neurological signs and disability persist >3 months after injury. Source: [Côté 2016, Eur Spine J 25:2000–22, PubMed 26984876](https://pubmed.ncbi.nlm.nih.gov/26984876/). Evidence grade: guideline built on systematic reviews. (My earlier note that "yoga" and "massage" are for persistent pain is confirmed; "structured education alone" is NOT recommended at any stage.)
   - **2008 Task Force grades:**
     - I: no signs of serious pathology, little interference with daily activities.
     - II: interferes with daily activities.
@@ -61,8 +60,8 @@ No 2024–2026 revision of the JOSPT/APTA neck pain CPG (Blanpied 2017) was foun
     - Image if any high-risk factor: age ≥65; dangerous mechanism (fall ≥3 ft or 5 stairs, axial load such as diving, MVC >100 km/h, rollover or ejection, motorised recreational vehicle, bicycle collision); or paraesthesias in the limbs.
     - Otherwise, image unless a low-risk factor is present: simple rear-end MVC, sitting in the ED, walking at any time, delayed-onset neck pain, or no midline tenderness.
     - If a low-risk factor is present, test whether the patient can actively rotate 45° left and right. If they can, no imaging is needed.
-  - **Stiell 2003 NEJM** (8,283 patients): sensitivity 99.4% for the Canadian rule vs 90.7% for NEXUS; specificity 45.1% vs 36.8%.
-  - **NEXUS** (Hoffman 2000, 34,069 patients): sensitivity 99.0%, specificity 12.9%. Its criteria: no midline tenderness, no intoxication, normal alertness, no focal deficit, no painful distracting injury.
+  - **Stiell 2003 NEJM — VERIFIED (pass 2)** (8,283 alert, stable ED trauma patients; 2.0% had important C-spine injury): Canadian rule sensitivity 99.4% vs NEXUS 90.7%; specificity 45.1% vs 36.8%; the rule would have missed 1 patient and NEXUS 16. In 10.2% the range-of-motion step was not done. [PubMed 14695411](https://pubmed.ncbi.nlm.nih.gov/14695411/). Stiell 2010 (CMAJ 182:1173–9): triage nurses after 2 h training reached 90.2% sensitivity (rule applied by investigators 100%), specificity ~44%, and missed 4 injuries early in the study — [PubMed 20457772](https://pubmed.ncbi.nlm.nih.gov/20457772/). The rule applies only to alert, stable trauma patients. The high-risk/low-risk criteria listed above are NOT CONFIRMED in pass 2 (original JAMA 2001 abstract not retrieved) but match the widely used published rule.
+  - **NEXUS** (Hoffman 2000, 34,069 patients): sensitivity 99.0%, specificity 12.9% — NOT CONFIRMED in pass 2 (original not retrieved). In the head-to-head Stiell 2003 data NEXUS sensitivity was 90.7%, so treat NEXUS as less sensitive in that cohort. Its criteria: no midline tenderness, no intoxication, normal alertness, no focal deficit, no painful distracting injury.
   - **NICE NG41 (2016):** apply the Canadian rule in adults; CT is the first-line imaging.
 
 ## KQ2. Exercise evidence: deep neck flexor/craniocervical flexion training, scapular and upper-body strengthening (Andersen trials), Cochrane, cervicogenic headache (Jull 2002), radiculopathy (surgery vs conservative, neural mobilisation, traction), WAD (MINT, Sterling), and thoracic mobility/manipulation as adjuncts
@@ -88,8 +87,8 @@ Cochrane 2015 (Gross et al.; no later update was confirmed) is the anchor. For c
 - With "moderate at best" evidence, a lay reader should expect worthwhile but modest improvement over weeks, not cure, from exercise alone.
 
 ### Gaps
-- Not confirmed: whether Cochrane CD004250 was updated or withdrawn after 2015; Cochrane effect sizes (SMDs) and dosing analyses; network meta-analyses after 2015.
-- UNVERIFIED LEADS (background knowledge only; verify before use):
+- Pass 2: the Cochrane 2015 abstract ([PubMed 25629215](https://pubmed.ncbi.nlm.nih.gov/25629215/)) was read: 27 trials; chronic neck pain, moderate-quality evidence that cervico-scapulothoracic/upper-limb strength training reduces pain (SMD −0.71, 95% CI −1.33 to −0.10, immediately post-treatment), and combined strengthening + stretching improves pain (SMD −0.33) and function (−0.45) up to long term; low-quality evidence that breathing exercises, general fitness and stretching alone do not change pain or function; authors conclude there is no high-quality evidence. A PubMed search found no later update of CD004250 (NOT CONFIRMED either way). The de Zoete 2021 network meta-analysis (KQ2 leads) is the main post-2015 synthesis.
+- NOT CONFIRMED in pass 2 unless marked VERIFIED (background knowledge; verify before use):
   - **Craniocervical flexion test (CCFT) and training** (Jull, O'Leary & Falla 2008 JMPT 31:525–33):
     - Lie on your back, knees bent, with a pressure-biofeedback cuff under the upper neck inflated to 20 mmHg.
     - Make a gentle "nod" (no head lift) to reach 22, 24, 26, 28 and 30 mmHg, holding each stage for 10 s.
@@ -99,30 +98,30 @@ Cochrane 2015 (Gross et al.; no later update was confirmed) is the anchor. For c
   - **Andersen 2008** (Arthritis Rheum 59:84–91): about 42–48 women with trapezius myalgia, 10 weeks, 3 × 20 min/week.
     - The specific strength training group did five dumbbell exercises: one-arm row, shrug, reverse fly, upright row and lateral raise, progressing roughly 12→8 RM.
     - The comparisons were general fitness on a cycle ergometer and health counselling.
-    - Strength training gave large, lasting pain reduction; cycling gave only short-lived relief. Exact % reduction to verify.
+    - Strength training gave large, lasting pain reduction; cycling gave only short-lived relief. NOT CONFIRMED in pass 2 (the 2008 abstract was not retrieved; a later paper confirms only that the same trial randomised women with trapezius myalgia to 10 weeks of specific strength training, general fitness training or health information — [Jensen 2015, PubMed 25853139](https://pubmed.ncbi.nlm.nih.gov/25853139/)). Exercise list and dose above remain unconfirmed.
   - **Andersen 2011** (Pain 152:440–6): 198 office workers with frequent neck/shoulder pain.
     - Lateral raise with elastic tubing for 2 min/day vs 12 min/day vs weekly health information, for 10 weeks.
-    - Both training doses reduced pain and tenderness vs control (≈1.4 vs 1.9 points on 0–10?).
+    - CORRECTION (pass 2): the verified trial report is the headache secondary analysis — 198 office workers with frequent neck/shoulder pain did elastic-tubing resistance training for 2 or 12 min/day, 5 days/week, for 10 weeks vs weekly health information; headache frequency fell vs control by 0.64 days/week (2 min group; 43% below baseline) and 0.79 days/week (12 min group; 56% below baseline); headache intensity and duration did not change — [Andersen 2011, Scand J Work Environ Health 37:547–50, PubMed 21617837](https://pubmed.ncbi.nlm.nih.gov/21617837/). The neck/shoulder pain results ("≈1.4 vs 1.9 points") are NOT CONFIRMED; "weekly" was wrong (training was 5 days/week). Evidence: RCT, small effect on headache; 2 minutes/day was nearly as effective as 12.
   - **Ylinen 2003** (JAMA 289:2509–16): 180 women office workers with chronic neck pain, 12 months.
-    - High-intensity neck strength training (elastic band, about 80% MVC) and endurance training both beat stretching/aerobic advice for pain and disability. Exact % to verify.
-  - **de Zoete 2021** (BJSM 55:730–42): network meta-analysis of 40 RCTs in chronic neck pain. Motor control, yoga/pilates/tai chi/qigong and strengthening ranked most effective (SMDs ≈ −1.1 to −1.3?).
+    - VERIFIED (pass 2): 180 women (25–53) with chronic non-specific neck pain; examiner-blinded. Strength group: high-intensity isometric neck strengthening/stabilisation with elastic band; endurance group: dynamic neck lifts supine/prone; both also did dumbbell shoulder/arm work; control: advice to stretch and do aerobics 3×/week. At 12 months pain and disability were lower in both training groups than control (P<.001). Neck strength rose: flexion +110%, rotation +76%, extension +69% (strength group) vs +28/29/16% (endurance) vs +10/10/7% (control). The "about 80% MVC" figure is NOT CONFIRMED. [Ylinen 2003, PubMed 12759322](https://pubmed.ncbi.nlm.nih.gov/12759322/)
+  - **de Zoete 2021** (BJSM 55:730–42) — VERIFIED (pass 2): network meta-analysis of 40 RCTs in chronic non-specific neck pain. Vs no treatment: motor control (pain g −1.32, disability −0.87), yoga/Pilates/Tai Chi/Qigong (−1.25; −1.16) and strengthening (−1.21; −0.75) were effective; range-of-motion, balance and multimodal (3+ exercise types) were not clearly effective. Caveat: wide confidence intervals and mostly low-certainty evidence. [PubMed 33139256](https://pubmed.ncbi.nlm.nih.gov/33139256/)
   - **Jull 2002** (Spine 27:1835–43): 200 people with cervicogenic headache.
     - Arms: manipulative therapy vs low-load exercise vs combined vs control, given as 8–12 sessions over 6 weeks with 12-month follow-up.
-    - The exercise was CCF with pressure biofeedback, neck flexor/extensor co-contraction, scapular (lower trapezius/serratus) training, and frequent postural correction, plus a home programme twice daily (?).
+    - The abstract describes the exercise only as a "low-load exercise program"; the specific content (CCF with biofeedback, scapular work, home programme twice daily) is NOT CONFIRMED in pass 2 but is consistent with Jull's published method.
     - Manipulation and exercise each reduced headache frequency and intensity and neck pain vs control, maintained at 12 months.
-    - The combination was not significantly better (about 10% more responders). Responder rates of about 72–76% reaching ≥50% reduction need verifying.
-  - **Hall 2007** (JOSPT 37:100–7): C1–2 self-SNAG done twice daily reduced the headache index vs placebo at 4 weeks and 12 months (n≈32).
-  - **Radiculopathy: Persson 1997** (Spine 22:751–8; n=81 with radicular pain >3 months):
+    - VERIFIED (pass 2): 200 participants, 4 arms, 6-week treatment, follow-up to 12 months, 3.5% lost to follow-up. At 12 months manipulative therapy and specific exercise each significantly reduced headache frequency, intensity and neck pain, with moderate-or-larger effect sizes; the combination was not significantly better but 10% more patients gained relief. The responder percentages (72–76%) and "8–12 sessions" are NOT CONFIRMED. [Jull 2002, Spine 27:1835–43, PubMed 12221344](https://pubmed.ncbi.nlm.nih.gov/12221344/)
+  - **Hall 2007** (JOSPT 37:100–7) — VERIFIED (pass 2): n=32 with cervicogenic headache and a limited flexion–rotation test; C1–2 self-SNAG twice daily at home vs placebo. Headache index at 4 weeks 31 vs 51 and at 12 months 24 vs 44 (both P<.001); overall 54% reduction in the SNAG group; immediate rotation gain 15° vs 5°. Small trial. [PubMed 17416124](https://pubmed.ncbi.nlm.nih.gov/17416124/)
+  - **Radiculopathy: Persson 1997** (CORRECTION pass 2: Eur Spine J 6:256–66, not Spine; n=81, long-lasting radiculopathy with MRI/CT-confirmed root compression; [PubMed 9294750](https://pubmed.ncbi.nlm.nih.gov/9294750/)):
     - Arms: surgery vs physiotherapy vs collar.
-    - Surgery was better at about 4 months. There was no significant difference at 12 months.
+    - VERIFIED: at 4 months the surgery group had less pain, less sensory loss and better strength than both conservative groups; one year later (about 16 months from start) pain, sensory loss and paraesthesia did not differ between groups.
   - **Radiculopathy: Engquist 2013** (Spine 38:1715–22; n=63, MRI-confirmed):
     - Arms: ACDF plus physiotherapy vs physiotherapy alone, followed for 2 years.
-    - The surgery group was better on neck/arm pain and global rating (≈87% vs 62% "better"?). NDI difference was not significant (?).
-    - The 5–8-year follow-up (Engquist 2017, J Neurosurg Spine) showed attenuated differences (?).
+    - VERIFIED (pass 2; [PubMed 23778373](https://pubmed.ncbi.nlm.nih.gov/23778373/)): 63 patients, ACDF + physiotherapy (n=31) vs physiotherapy alone (n=32). NDI: no significant between-group difference (P=0.23); neck pain favoured surgery (P=0.039); arm pain did not differ (P=0.58). "Better/much better": 87% vs 62% at 12 months (P<0.05) but 81% vs 69% at 24 months (P=0.28). Both groups improved significantly from baseline; the authors advise structured physiotherapy first. Correction: the trial was in Spine 2013;38:1715–22 (as stated), but only neck pain, not arm pain, favoured surgery.
+    - The 5–8-year follow-up (Engquist 2017) is NOT CONFIRMED in pass 2.
   - **Radiculopathy: Kuijper 2009** (BMJ 339:b3883; n=205, symptoms <1 month):
-    - Arms: semi-hard collar for 3 weeks vs physiotherapy (graded exercise twice weekly for 6 weeks plus home exercise) vs wait-and-see.
-    - Collar and physiotherapy reduced arm pain faster at 6 weeks. Groups were equal by 6 months.
-  - **Radiculopathy: Fritz 2014** (JOSPT 44:45–57; n=86): exercise plus mechanical cervical traction gave lower disability at 6 and 12 months than exercise alone. Over-door traction gave no benefit, and the traction prediction rule was not supported.
+    - VERIFIED (pass 2; [PubMed 19812130](https://pubmed.ncbi.nlm.nih.gov/19812130/)): semi-hard collar plus rest for 3–6 weeks vs 12 twice-weekly physiotherapy sessions with home exercise over 6 weeks vs wait-and-see.
+    - Wait-and-see arm pain fell 19 mm (VAS 0–100) over 6 weeks; collar and physiotherapy each gave about 12 mm extra reduction. Neck pain fell significantly only with collar or physiotherapy. NDI improved significantly only with the collar. The "equal by 6 months" claim is NOT CONFIRMED (abstract reports 6 weeks only). Note: OPTIMa advises against collars for neck pain generally; the collar finding is short-term only.
+  - **Radiculopathy: Fritz 2014** (JOSPT 44:45–57; [PubMed 24405257](https://pubmed.ncbi.nlm.nih.gov/24405257/)) — VERIFIED (pass 2): n=86, 4 weeks of treatment. NDI (0–100) was lower with mechanical traction + exercise than exercise alone at 6 months (difference 13.3 points, 95% CI 5.6–21.0) and than over-door traction (8.1, CI 0.8–15.3), and also at 12 months vs exercise alone. Whether the subgrouping (prediction) rule was supported is NOT CONFIRMED in the retrieved text. Small single trial, so traction remains low-certainty (OPTIMa advises against traction for grade III ≤3 months).
   - **Radiculopathy: other reviews.** Cochrane traction review (Graham 2008): insufficient evidence. Basson 2017 (JOSPT 47:593–615): neural mobilisation helps neck-arm pain (moderate?).
   - **WAD: MINT** (Lamb 2013 Lancet 381:546–56):
     - Step 1: 3,851 ED patients. An "active management" consultation was no better than usual care.
@@ -144,13 +143,13 @@ No posture sources could be retrieved this session (search budget exhausted). Th
 - None possible without sources.
 
 ### Gaps
-- UNVERIFIED LEADS (background knowledge only; verify before use):
-  - Mahmoud 2019 (Curr Rev Musculoskelet Med 12:562–77), systematic review/meta-analysis:
+- NOT CONFIRMED in pass 2 unless marked VERIFIED (background knowledge; verify before use):
+  - Mahmoud 2019 (Curr Rev Musculoskelet Med 12:562–77, [PubMed 31773477](https://pubmed.ncbi.nlm.nih.gov/31773477/)) — VERIFIED (pass 2): 15 cross-sectional studies. Adults with neck pain had more forward head posture than pain-free adults (mean difference 4.84, 95% CI 0.14–9.54), no difference in adolescents (−1.05, CI −4.23–2.12). Moderate correlations with pain intensity (r = −0.55) and disability (r = −0.42) in adults. Age confounded the relationship; all cross-sectional (no causation). Details:
     - Adults with neck pain have slightly greater forward head posture (smaller craniovertebral angle) than pain-free adults, with weak-to-moderate correlation with pain and disability.
     - No difference in adolescents. All studies were cross-sectional, so cause and effect are unknown.
-  - Damasceno 2018 (Eur Spine J 27:1249–54): in 150 people aged 18–21, "text neck" posture and texting frequency were not associated with neck pain.
-  - Richards 2016 (Phys Ther 96:1576–87): 1,108 17-year-olds (Raine cohort) were sorted into 4 sitting-posture clusters. The association with neck pain was weak or inconsistent, and the clusters linked more with psychosocial factors (?).
-  - Richards 2021 (Phys Ther?): posture cluster at 17 did not predict neck pain at 22 (?).
+  - Damasceno 2018 (Eur Spine J 27:1249–54, [PubMed 29306972](https://pubmed.ncbi.nlm.nih.gov/29306972/)) — VERIFIED (pass 2): 150 people aged 18–21; neck posture while texting, by self-perception (OR 1.66, p=0.29) or physiotherapist judgement (OR 1.23, p=0.61), was not associated with neck pain; authors say findings challenge the belief that texting posture drives neck pain. Cross-sectional, one school. (Texting frequency association: NOT CONFIRMED.)
+  - Richards 2016 (Phys Ther 96:1576–87; 1,108 17-year-olds, four sitting-posture clusters): NOT CONFIRMED in pass 2 (abstract not retrieved).
+  - Richards 2021 (Phys Ther 101(3):pzab007, [PubMed 33444448](https://pubmed.ncbi.nlm.nih.gov/33444448/)) — VERIFIED (pass 2): 686 Raine Study participants followed 17→22 years. Pre-existing neck pain at 17 (OR 3.78) and female sex (OR 1.75) predicted pain at 22. After adjustment, sitting neck posture at 17 was not a risk factor in males; in females the more slumped/forward-head clusters had LOWER odds of pain (OR 0.24 and 0.38) than the upright cluster. Posture did not predict neck pain the way popular advice assumes.
   - Slater 2019 JOSPT editorial "'Sit up straight': time to re-evaluate". Korakakis 2019 (Musculoskelet Sci Pract 39:24–31): physiotherapists' beliefs about "optimal" posture are not evidence-based.
   - Hansraj 2014 (Surg Technol Int 25:277–9) is the source of the "60° flexion ≈ 27 kg (60 lb) load" claim. It is a modelling estimate, not clinical evidence of harm.
   - Workplace interventions:
@@ -176,14 +175,14 @@ No self-assessment sources were retrieved. The leads below describe the tests an
 - None possible without sources.
 
 ### Gaps
-- UNVERIFIED LEADS (background knowledge only; verify before use):
+- NOT CONFIRMED in pass 2 unless marked VERIFIED (background knowledge; verify before use):
   - **Neck ROM norms** (Youdas 1992 Phys Ther 72:770–80; 337 people aged 11–97): range declines with age, by about 3–5° per decade (?).
     - Young-adult ranges approx.: flexion 50–65°, extension 70–85°, rotation 70–85° each side.
     - Rotation <60° to the symptomatic side is one item in the Wainner radiculopathy cluster.
     - The Canadian C-spine rule uses 45° active rotation as its threshold.
   - **Phone apps:** iPhone clinometer/compass apps measured neck ROM in healthy people with moderate-to-excellent reliability and validity (Tousignant-Laflamme 2013 J Neuroeng Rehabil 10:69). Accuracy is worse for rotation and if the phone is badly placed (?).
   - **Deep neck flexor endurance test** (supine "chin tuck, head lift"):
-    - Lie on your back, knees bent, tuck your chin and lift your head about 2.5 cm, with a partner's hand under the back of your head.
+    - Lie on your back, knees bent, tuck your chin and lift your head about 2.5 cm, with a partner's hand under the back of your head. (Procedure, Harris 2005 norms and Domenech 2011 norms: NOT CONFIRMED in pass 2 — searches did not retrieve either paper.)
     - Stop the clock when the tuck is lost or your head rests on the hand.
     - Harris 2005 (Phys Ther 85:1349–55): healthy mean ≈38.9 s vs ≈24.1 s with neck pain.
     - Domenech 2011 (PM R 3:105–10) gives normative data (?). Norms vary by sex and age.
@@ -229,8 +228,8 @@ Only the imaging principle was verified: the 2025 German guideline advises again
 - MRI and CT should be reserved for red flags, trauma rules, progressive neurological deficit, or when surgery or injection is being considered. This follows from the verified guideline statement; the specific triggers need verifying.
 
 ### Gaps
-- UNVERIFIED LEADS (background knowledge only; verify before use):
-  - **Wainner 2003** (Spine 28:52–62; n=82; reference standard electrodiagnosis; pre-test probability about 23%?):
+- NOT CONFIRMED in pass 2 unless marked VERIFIED (background knowledge; verify before use):
+  - **Wainner 2003** (Spine 28:52–62, [PubMed 12544957](https://pubmed.ncbi.nlm.nih.gov/12544957/)) — PARTLY VERIFIED (pass 2): n=82 suspected cervical radiculopathy/CTS, reference = electrodiagnosis; 34 items; a four-item cluster gave +LR 30.3; all CIs were wide; ULTT A was the most useful test for ruling OUT; cluster needs external validation. The per-test sensitivity/specificity table, pre-test probability and the 3-of-4 (+LR 6.1) figure below are NOT CONFIRMED in pass 2 (full text not read):
 
     | Test | Sensitivity | Specificity |
     |---|---|---|
@@ -242,20 +241,20 @@ Only the imaging principle was verified: the 2025 German guideline advises again
     - Cluster of ULTT A, Spurling, distraction and rotation <60°: 3 of 4 positive gives +LR 6.1 (post-test ≈65%); 4 of 4 gives +LR 30.3 (≈90%).
     - The cluster has not been externally validated.
   - **Rubinstein 2007** (Eur Spine J): Spurling's, traction/distraction and Valsalva have high specificity; ULTT has high sensitivity.
-  - **Myelopathy cluster** (Cook 2010 J Man Manip Ther 18:175–80; n=249). Five items: gait deviation, Hoffmann's, inverted supinator, Babinski, age >45.
+  - **Myelopathy cluster** (Cook 2010 J Man Manip Ther 18:175–80; n=249) — NOT CONFIRMED in pass 2 (paper not retrieved). Five items: gait deviation, Hoffmann's, inverted supinator, Babinski, age >45.
     - 1 of 5 positive: sensitivity 0.94, −LR 0.18.
     - 3 of 5 positive: +LR 30.9.
   - **Flexion–rotation test for C1–2 cervicogenic headache** (Ogince 2007 Man Ther 12:256–62; Hall 2008 JMPT 31:293–300):
     - Rotation ≤32° (normal ≈40–45°) is positive.
     - Sensitivity ≈90–91%, specificity ≈88–90%.
-  - **Asymptomatic MRI** (Nakashima 2015 Spine 40:392–8; n=1,211):
-    - Disc bulging in ≈87.6%.
-    - Cord compression in ≈5.3%, mostly age ≥50.
-    - Signal change in ≈2.3%.
+  - **Asymptomatic MRI** (Nakashima 2015 Spine 40:392–8, [PubMed 25584950](https://pubmed.ncbi.nlm.nih.gov/25584950/)) — VERIFIED (pass 2): n=1,211 healthy volunteers aged 20–70;
+    - Disc bulging in 87.6% (73.3% of men and 78.0% of women even in their 20s).
+    - Spinal cord compression in 5.3% and increased cord signal in 2.3%, both rising mainly after age 50 (compression mostly at C5–6 41% and C6–7 27%).
+    - Take-home: MRI findings in the neck are very common without symptoms, so a scan result alone does not explain pain. Evidence level 2 (cohort).
   - **Matsumoto 1998** (JBJS Br 80:19–24; n=497): disc degeneration in ≈17% of men and 12% of women in their 20s, rising to 86% and 89% over 60.
   - **EMG/NCS:** for unclear radiculopathy vs peripheral entrapment (for example carpal tunnel; cross-reference researcher #7) or brachial plexopathy.
   - **MRI indications:** red flags, progressive deficit, myelopathy, radiculopathy failing about 6–12 weeks of conservative care, or pre-procedure (ACR Appropriateness Criteria; to verify).
-  - **DC/TMD validity** (Schiffman 2014 J Oral Facial Pain Headache 28:6–27):
+  - **DC/TMD validity** (Schiffman 2014 J Oral Facial Pain Headache 28:6–27, [DOI 10.11607/jop.1151](https://doi.org/10.11607/jop.1151)) — PARTLY VERIFIED (pass 2): the abstract confirms the consensus Axis I algorithms were revised after the original RDC/TMD fell short of the target sensitivity ≥0.70 / specificity ≥0.95, and that the revised algorithms are valid for the common pain-related TMD and one joint disorder. The specific figures in the table (myalgia 0.90/0.99, etc.) are NOT CONFIRMED in pass 2 (not in the retrieved abstract section):
 
     | Diagnosis | Sensitivity | Specificity |
     |---|---|---|
@@ -269,7 +268,7 @@ Only the imaging principle was verified: the 2025 German guideline advises again
 
     - MRI is the reference for disc position. CBCT/CT is used for degenerative joint disease.
     - Disc displacement is common in people without symptoms (≈33%; Larheim 2001?).
-  - **Thoracic outlet tests:**
+  - **Thoracic outlet tests** — PARTLY VERIFIED (pass 2): a 2018 systematic review (10 databases to Feb 2016; only 4 studies admissible, poor quality, no pooling) concludes "little evidence currently supports the validity of clinical tests for the diagnosis of TOS"; MRI during provocative positioning may help but has a high false-positive rate for venous compression ([Dessureault-Dober 2018, J Manipulative Physiol Ther 41:789–99, PubMed 30871714](https://pubmed.ncbi.nlm.nih.gov/30871714/)). Treat Adson/Roos/EAST figures below as NOT CONFIRMED and as unreliable for self-diagnosis:
     - Gillard 2001 (Joint Bone Spine 68:416–24): Adson sensitivity ≈79%, specificity ≈76%; Roos/EAST sensitivity ≈84%, specificity ≈30%.
     - Plewa 1998 (Acad Emerg Med 5:337–42): high false-positive rates in healthy volunteers, especially when pulse loss is the endpoint.
     - SVS 2016 reporting standards: neurogenic TOS needs 3 of 4 criteria (see Condition 13).
@@ -293,7 +292,7 @@ Most of the evidence is low or very low certainty, and effects may differ by TMD
 ### Cited Findings
 - Busse JW et al., "Management of chronic pain associated with temporomandibular disorders: a clinical practice guideline", BMJ 2023;383:e076227, published 15 Dec 2023. It is a BMJ Rapid Recommendation from the MAGIC Evidence Ecosystem Foundation, based on a companion systematic review and network meta-analysis (Yao et al., BMJ 2023;383:e076226) — [BMJ full text PDF](https://www.bmj.com/content/bmj/383/bmj-2023-076227.full.pdf); [PubMed 38101929](https://www.pubmed.gov/38101929/)
 - Scope: chronic TMD pain of at least 3 months. It does not apply to acute TMD pain — [BMJ 2023](https://www.bmj.com/content/bmj/383/bmj-2023-076227.full.pdf)
-- Strong recommendations in favour, compared with placebo or sham: CBT with or without biofeedback or relaxation therapy, therapist-assisted mobilisation, manual trigger point therapy, and supervised postural exercise. The search snippet was truncated, so the list may continue — [BMJ 2023](https://www.bmj.com/content/bmj/383/bmj-2023-076227.full.pdf); [PubMed](https://www.pubmed.gov/38101929/)
+- Strong recommendations in favour, compared with placebo or sham: CBT with or without biofeedback or relaxation therapy, therapist-assisted mobilisation, manual trigger point therapy, and supervised postural exercise. Pass 2 (abstract, [PubMed 38101929](https://pubmed.ncbi.nlm.nih.gov/38101929/)) completes the list: strong for supervised jaw exercise and stretching (with or without manual trigger-point therapy) and usual care (home exercises, stretching, reassurance, education); conditional FOR manipulation, supervised jaw exercise with mobilisation, CBT+NSAIDs, manipulation+postural exercise and acupuncture; conditional AGAINST reversible occlusal splints, arthrocentesis, hyaluronic acid or corticosteroid injection, low-level laser, TENS, gabapentin, botulinum toxin, relaxation therapy alone, trigger-point injection, acetaminophen, capsaicin, biofeedback alone, benzodiazepines and beta blockers — [BMJ 2023](https://www.bmj.com/content/bmj/383/bmj-2023-076227.full.pdf); [PubMed](https://www.pubmed.gov/38101929/)
 - Strong recommendations against: irreversible oral splints, discectomy, and NSAIDs combined with opioids — [BMJ 2023](https://www.bmj.com/content/bmj/383/bmj-2023-076227.full.pdf)
 - Much of the evidence is low or very low certainty, and there may be differential effects by TMD subtype — [BMJ 2023](https://www.bmj.com/content/bmj/383/bmj-2023-076227.full.pdf)
 - A MAGICapp version with shared-decision-making aids exists — [MAGICapp guideline](https://app.magicapp.org/#/guideline/EQ305L)
@@ -303,23 +302,23 @@ Most of the evidence is low or very low certainty, and effects may differ by TMD
 - The guideline excludes acute TMD, so early or acute jaw pain advice (self-care, jaw rest) must come from other sources (gap).
 
 ### Gaps
-- Not confirmed: the full recommendation list (conditional for/against), including where supervised jaw exercise/stretching, acupuncture, reversible splints, botulinum toxin, arthrocentesis and low-level laser sit; and absolute effects such as pain reduction on 0–10 and the proportion reaching a minimal important difference.
-- UNVERIFIED LEADS (background knowledge only; verify before use):
+- Resolved in pass 2 (see the Cited Findings): the full recommendation list. Still NOT CONFIRMED: absolute effects such as pain reduction on 0–10 and the proportion reaching a minimal important difference.
+- NOT CONFIRMED in pass 2 unless marked VERIFIED (background knowledge; verify before use):
   - **Exercise reviews:**
     - Armijo-Olivo 2016 (Phys Ther 96:9–25): exercise and manual therapy help, especially for myogenous TMD, with low-quality evidence.
-    - Dickerson 2017 (Clin Rehabil 31:1039–48): exercise was not clearly superior to other conservative care (?).
-    - Idáñez-Robles 2023 (Clin Rehabil 37:443–61): exercise improves pain and mouth opening (?).
+    - Dickerson 2017 (Clin Rehabil 31:1039–48): NOT CONFIRMED in pass 2.
+    - Idáñez-Robles 2023 (Clin Rehabil 37:443–61): NOT CONFIRMED in pass 2.
   - **Wright 2000** (JADA 131:202–10; n=60): posture training plus self-management beat self-management alone at 4 weeks.
   - **Schiffman 2007** (J Dent Res 86:58–63; n=106 with closed lock):
     - Arms: medical management vs rehabilitation vs arthroscopy vs arthroplasty.
     - There was no difference in outcomes, so start with non-surgical care.
-  - **Haketa 2010:** jaw-opening exercises beat a splint for disc displacement without reduction (?). Craane 2012 (J Dent Res 91:364–9): physiotherapy was no better than minimal care for closed lock (?).
+  - **Haketa 2010, Craane 2012:** NOT CONFIRMED in pass 2 (treat claims as unverified; the BMJ 2023 guideline is the verified anchor).
   - **Sleep bruxism:** Cochrane (Macedo 2007) found insufficient evidence that occlusal splints treat sleep bruxism, though they protect teeth. Riley 2020 HTA (24(7)): low or very low certainty that splints help TMD/bruxism.
   - **Bruxism consensus** (Lobbezoo 2018 J Oral Rehabil 45:837–44):
     - Bruxism is defined as a behaviour, with separate sleep and awake forms.
     - Grading: possible (self-report), probable (plus clinical inspection), definite (plus EMG or polysomnography).
   - **Prevalence:**
-    - Valesan 2021 (Clin Oral Investig): ≈31% of adults and ≈11% of children/adolescents (?).
+    - Valesan 2021 (Clin Oral Investig): ≈31% of adults and ≈11% of children/adolescents: NOT CONFIRMED in pass 2.
     - OPPERA first-onset TMD incidence ≈4%/year (Slade 2016 J Dent Res?).
     - Women are affected about 1.5–2× as often; peak age 20–40.
   - **Natural history:** many acute TMD cases remit. Untreated disc displacement without reduction: ≈40% symptom-free by about 2.5 years (Kurita 1998?).
@@ -343,7 +342,7 @@ No thoracic sources were retrieved this session. Leads point to sparse trial evi
 - None possible without sources.
 
 ### Gaps
-- UNVERIFIED LEADS (background knowledge only; verify before use):
+- NOT CONFIRMED in pass 2 unless marked VERIFIED (background knowledge; verify before use):
   - **Prevalence:** Briggs 2009 (BMC Musculoskelet Disord 10:77) reports thoracic spine pain 1-year prevalence of roughly 3–55% in adults and higher in adolescents (exact ranges to verify).
   - **Management:** Southerst 2015 (JMPT 38:521–31, OPTIMa) reviewed non-invasive care for thoracic spine and chest wall pain. There were very few low-bias RCTs, with some short-term benefit from thoracic manipulation (Schiller 2001?) and chiropractic care for musculoskeletal chest pain (Stochkendahl 2012?).
   - **Serious pathology:**
@@ -376,7 +375,7 @@ Verified: the AO Spine 2017 guideline recommends surgery for moderate and severe
 - Myelopathy is the clearest "rating C" condition in this scope. Exercise does not decompress the spinal cord, so its role is limited to supervised rehabilitation in mild, stable cases under specialist monitoring, plus rehabilitation after surgery.
 
 ### Gaps
-- UNVERIFIED LEADS (background knowledge only; verify before use):
+- NOT CONFIRMED in pass 2 unless marked VERIFIED (background knowledge; verify before use):
   - **Myelopathy:**
     - Signs: bilateral hand numbness or clumsiness, gait imbalance, Lhermitte's, hyperreflexia, Hoffmann's/Babinski, bladder changes.
     - mJOA bands: mild 15–17, moderate 12–14, severe <12.
@@ -415,7 +414,7 @@ For chronic non-specific neck pain, strengthening-based exercise has moderate-qu
 - Acute: likely self-limiting with advice and staying active. Formal exercise is optional, since no trial support exists.
 
 ### Gaps
-- UNVERIFIED LEADS (verify before use):
+- NOT CONFIRMED in pass 2 (background knowledge; verify before use):
   - **(1) Mechanism and who gets it:**
     - The tissue source is usually unidentifiable (facet joint, disc, muscle).
     - Global prevalence: ≈203 million cases in 2020 (GBD 2021, Lancet Rheumatol 2024?).
@@ -469,7 +468,7 @@ No WAD sources were retrieved. Leads indicate the following, all to be verified:
 - None possible without sources.
 
 ### Gaps
-- UNVERIFIED LEADS (verify before use):
+- NOT CONFIRMED in pass 2 (background knowledge; verify before use):
   - **(1) Mechanism:** an acceleration–deceleration S-shaped curve of the neck strains facet joints, capsules, discs and muscles. Facet joint pain was confirmed in ≈60% of chronic WAD (Lord 1996 Spine?).
   - **Grading (Quebec Task Force):**
     - 0: no complaint.
@@ -499,7 +498,7 @@ Moderate-quality evidence supports strength/endurance exercise for chronic CGH (
 - Exercise-resolvability rating: **B**. Exercise is core, and it is commonly combined with manual therapy, following the Jull 2002 combined arm (lead).
 
 ### Gaps
-- UNVERIFIED LEADS (verify before use):
+- NOT CONFIRMED in pass 2 (background knowledge; verify before use):
   - **(1) Definition and epidemiology:** ICHD-3 code 11.2.1. Prevalence ≈0.4–2.5% of the population and ≈15–20% of chronic headache (?). Usually a C1–3 source, converging on the trigeminocervical nucleus.
   - **(2) Presentation:**
     - One-sided headache that does not switch sides.
@@ -523,7 +522,7 @@ Verified: low-quality evidence shows a small benefit from exercise in acute radi
 - Provisional rating **B**: exercise is part of care but is usually combined with manual therapy, traction, medication or time. The rating becomes **C** if there is a progressive motor deficit.
 
 ### Gaps
-- UNVERIFIED LEADS (verify before use):
+- NOT CONFIRMED in pass 2 (background knowledge; verify before use):
   - **(1) Mechanism and who gets it:**
     - Nerve-root compression or inflammation from disc herniation or foraminal stenosis.
     - Incidence ≈83/100,000/year, peaking at age 50–54. C7 is most common, then C6 (Radhakrishnan 1994 Brain).
@@ -546,7 +545,7 @@ Verified: surgery is recommended for moderate and severe DCM. Mild DCM (mJOA >14
 - Exercise-resolvability rating: **C**. Self-management is inappropriate. Any suspicion needs medical (spinal) assessment, and exercise is limited to supervised rehabilitation in mild cases and after surgery.
 
 ### Gaps
-- UNVERIFIED LEADS:
+- NOT CONFIRMED in pass 2 (background knowledge):
   - **Presentation:** see KQ4 and KQ8.
   - **Clinic:** Cook 2010 cluster; MRI (T2 signal change).
   - **Asymptomatic cord compression on MRI:** ≈5% (Nakashima 2015).
@@ -563,7 +562,7 @@ No sources retrieved. Leads indicate that facet pain is common in chronic neck p
 - None possible without sources.
 
 ### Gaps
-- UNVERIFIED LEADS:
+- NOT CONFIRMED in pass 2 (background knowledge):
   - **(1) Prevalence:** ≈55% of chronic neck pain (Manchikanti 2004) and ≈60% of chronic WAD (Lord 1996) on controlled blocks.
   - **(2) Referral maps** (Dwyer 1990 Spine 15:453–7; Cooper 2007 Pain Med 8:344–53):
     - C2/3: occiput or head.
@@ -587,7 +586,7 @@ No sources retrieved. Leads indicate degenerative MRI findings are near-universa
 - An imaging label of "spondylosis" should not change exercise-based management unless neurological signs are present. This follows from the imaging guidance; prevalence data are still to be verified.
 
 ### Gaps
-- UNVERIFIED LEADS: Nakashima 2015 and Matsumoto 1998 (KQ5). Provisional rating **B**.
+- NOT CONFIRMED in pass 2 (background knowledge): Nakashima 2015 and Matsumoto 1998 (KQ5). Provisional rating **B**.
 
 ## Condition 9: "Text neck" / forward head posture
 
@@ -601,7 +600,7 @@ No sources retrieved. Leads suggest posture is a weak or uncertain cause, so "co
 - None.
 
 ### Gaps
-- UNVERIFIED LEADS: see KQ3. Provisional rating **A/B** if there is pain: manage as non-specific neck pain with strength work and variety of movement.
+- NOT CONFIRMED in pass 2 (background knowledge): see KQ3. Provisional rating **A/B** if there is pain: manage as non-specific neck pain with strength work and variety of movement.
 
 ## Condition 10: Neck–shoulder myalgia in office workers (upper trapezius, "trigger points")
 
@@ -615,7 +614,7 @@ No sources retrieved. Leads indicate strong RCT support for short progressive re
 - Provisional rating **A**, pending verification of the Andersen trials. Strength training is the best-supported single treatment in this scope according to the leads.
 
 ### Gaps
-- UNVERIFIED LEADS:
+- NOT CONFIRMED in pass 2 (background knowledge):
   - Andersen 2008/2011 (KQ2).
   - Trigger-point palpation reliability is poor (Lucas 2009 Clin J Pain 25:80–9), and the trigger-point concept has been critiqued (Quintner 2015 Rheumatology 54:392–9).
   - Dry needling gives short-term benefit vs sham, with low-to-moderate evidence (Gattie 2017 JOSPT 47:133–49?).
@@ -632,7 +631,7 @@ No sources retrieved. See KQ7. Rule out serious causes first, then use mobility,
 - None.
 
 ### Gaps
-- UNVERIFIED LEADS:
+- NOT CONFIRMED in pass 2 (background knowledge):
   - Southerst 2015.
   - Slipping rib syndrome (ribs 8–10, hooking manoeuvre) as a differential.
   - Provisional rating **B**, but only after serious pathology has been excluded.
@@ -649,7 +648,7 @@ No sources retrieved. Leads suggest exercise for mild curves, bracing for modera
 - None.
 
 ### Gaps
-- UNVERIFIED LEADS:
+- NOT CONFIRMED in pass 2 (background knowledge):
   - **Sorensen criteria:** ≥5° wedging in ≥3 adjacent vertebrae, with kyphosis >45°.
   - **Prevalence:** ≈0.4–10%, mostly boys aged 10–15 (?).
   - **Self-check:** a rigid angular hump on forward bending that doesn't correct on back extension. Postural kyphosis does correct.
@@ -671,14 +670,14 @@ No sources retrieved. Leads indicate it is a diagnosis by criteria, the provocat
 - None.
 
 ### Gaps
-- UNVERIFIED LEADS:
+- NOT CONFIRMED in pass 2 (background knowledge):
   - **SVS 2016 reporting standards** (Illig 2016 J Vasc Surg 64:e23–35): diagnosis needs 3 of 4 criteria:
     - supraclavicular or subcoracoid tenderness
     - arm symptoms worsened by elevation
     - absence of another diagnosis
     - positive scalene block
-  - Neurogenic TOS is ≈95% of all TOS (?).
-  - Physiotherapy-first outcomes: Balderman 2019 J Vasc Surg 70:832–41 (?).
+  - Neurogenic TOS is ≈95% of all TOS: NOT CONFIRMED in pass 2 (widely quoted figure, source unchecked).
+  - Physiotherapy-first outcomes: Balderman 2019 J Vasc Surg 70:832–41: NOT CONFIRMED in pass 2.
   - Provisional rating **B**.
 
 ## Condition 14: TMD – myalgia (including myofascial pain with referral and headache attributed to TMD)
@@ -693,7 +692,7 @@ For chronic TMD pain the verified BMJ 2023 guideline strongly recommends CBT, th
 - Exercise-resolvability rating: **B**, multimodal. Note the possible differences by subtype (BMJ 2023).
 
 ### Gaps
-- UNVERIFIED LEADS: DC/TMD myalgia (sensitivity 0.90, specificity 0.99); exercise protocols (KQ6).
+- NOT CONFIRMED in pass 2 (background knowledge): DC/TMD myalgia (sensitivity 0.90, specificity 0.99); exercise protocols (KQ6).
 
 ## Condition 15: TMD – TMJ arthralgia
 
@@ -707,7 +706,7 @@ No subtype-specific sources were retrieved. The BMJ 2023 chronic-TMD recommendat
 - Provisional rating **B**.
 
 ### Gaps
-- UNVERIFIED LEADS: DC/TMD arthralgia (sensitivity 0.89, specificity 0.98).
+- NOT CONFIRMED in pass 2 (background knowledge): DC/TMD arthralgia (sensitivity 0.89, specificity 0.98).
 
 ## Condition 16: TMD – disc displacement with reduction (± intermittent locking)
 
@@ -721,7 +720,7 @@ No sources retrieved. Leads suggest a painless click is common and benign, needi
 - None.
 
 ### Gaps
-- UNVERIFIED LEADS:
+- NOT CONFIRMED in pass 2 (background knowledge):
   - Clinical DC/TMD criteria are insensitive (0.34), so MRI is needed for a definitive diagnosis.
   - Disc displacement is common in people without symptoms (≈33%).
   - Provisional rating: **A** if painless; **B** if painful or intermittently locking.
@@ -738,7 +737,7 @@ No sources retrieved. Leads (Schiffman 2007) indicate non-surgical care equals a
 - Surgery should not be first-line. Provisional rating **B**.
 
 ### Gaps
-- UNVERIFIED LEADS: Schiffman 2007; Kurita 1998 natural history; jaw-opening exercise trials (Haketa 2010).
+- NOT CONFIRMED in pass 2 (background knowledge): Schiffman 2007; Kurita 1998 natural history; jaw-opening exercise trials (Haketa 2010).
 
 ## Condition 18: TMD – TMJ osteoarthritis (degenerative joint disease)
 
@@ -752,7 +751,7 @@ No sources retrieved.
 - None.
 
 ### Gaps
-- UNVERIFIED LEADS:
+- NOT CONFIRMED in pass 2 (background knowledge):
   - Crepitus on movement. Imaging is CBCT or CT.
   - DC/TMD degenerative joint disease criteria have low accuracy (sensitivity 0.55, specificity 0.61).
   - Pain often settles over 1–3 years even though imaging changes persist (?).
@@ -770,7 +769,7 @@ No sources retrieved. Leads suggest weak evidence that splints treat sleep bruxi
 - Only reversible appliances should be considered. Provisional rating **B**.
 
 ### Gaps
-- UNVERIFIED LEADS: Lobbezoo 2018 consensus; Macedo 2007 Cochrane; Riley 2020 HTA; awake-bruxism habit reversal ("lips together, teeth apart").
+- NOT CONFIRMED in pass 2 (background knowledge): Lobbezoo 2018 consensus; Macedo 2007 Cochrane; Riley 2020 HTA; awake-bruxism habit reversal ("lips together, teeth apart").
 
 ## Condition 20: Cervicogenic dizziness (with BPPV, vestibular and central differentials)
 
@@ -784,7 +783,7 @@ No sources retrieved. Leads indicate it is a diagnosis of exclusion with RCT sup
 - None.
 
 ### Gaps
-- UNVERIFIED LEADS:
+- NOT CONFIRMED in pass 2 (background knowledge):
   - **Manual therapy:** Reid 2014 (Phys Ther 94:466–76; n=86): SNAGs and Maitland mobilisation both beat placebo, maintained at 12 months (Reid 2015).
   - **Tests:** joint position error >4.5°; smooth pursuit neck torsion test.
   - **Dix–Hallpike:** sensitivity ≈79%, specificity ≈75%.

@@ -1,7 +1,8 @@
 # Knee: tibiofemoral joint, menisci, ligaments and the lateral/medial/posterior knee. Diagnosis, self-assessment, exercise-resolvability and evidence-based protocols (Researcher #2)
 
 > **Method note for the report writer (compiled 29 Nov 2026).**
-> - These notes come from 44 successful web searches.
+> - **VERIFICATION PASS 2 (29 Nov 2026).** Abstracts were retrieved from PubMed/Europe PMC and the NICE NG226 recommendations page was read directly. CONFIRMED (cited): KANON 2- and 5-year results, KANON MRI-healing papers, COMPARE, Cross Bracing Protocol (design and MRI results), Grindem 2016, FIDELITY 2013 and mechanical-symptoms analysis, Kise 2016, ESCAPE 2- and 5-year, METEOR, STARR, Cochrane 2015 exercise, RESTORE, McAlindon 2017, Pereira 2022, STEP 9, Skou 2015, GLA:D format/outcomes, Culvenor 2019, Englund 2008, Fredericson 2000, Fairclough mechanism, NICE NG226 management recs. CORRECTED: STARR difference (0.1, not 0.2); FIDELITY primary endpoint is 12 months; GLA:D has 3 education sessions; Culvenor BML/osteophyte figures; NG226 has no locking exception for arthroscopy; Juhl 2014 abstract does not state 12 sessions. STILL NOT CONFIRMED: DREAM primary paper, Cochrane 2022 headline wording, lateral-wedge insole trial citation, MCL/PCL grading and timelines, PLC, ITB gait/stretching details, pes anserine anatomy, red-flag conditions (septic arthritis, SCFE etc.), Baker's cyst, OCD, SIFK, PTFJ, arthrogenic inhibition. Items labelled NOT CONFIRMED should be presented as low-confidence background knowledge. No full texts were read except GLA:D and NICE; most numbers come from abstracts.
+> - These notes originally came from 44 successful web searches (pass 1).
 > - Full texts could not be retrieved. WebFetch was blocked by the session network allowlist for pmc.ncbi.nlm.nih.gov and nice.org.uk, so the figures come from abstracts and search-engine summaries, not full papers.
 > - The shared web-search budget (200 calls per turn, shared by all agents) ran out before these topics could be searched: Baker's cyst, OCD/focal cartilage defects, bone marrow lesions/SIFK, proximal tibiofibular joint instability, stiffness/arthrogenic muscle inhibition, hyperextension/hypermobility, crepitus, referred pain, most red-flag conditions, and several OA adjuncts (PRP, insoles, hyaluronan, GLP-1 drugs).
 > - Every bullet under "Cited Findings" has a URL.
@@ -170,9 +171,9 @@
 
 ### Gaps
 - No source was retrieved for formal imaging-appropriateness criteria (for example the ACR Appropriateness Criteria for acute or chronic knee pain).
-- The NICE NG226 text could not be fetched; the wording above comes from search snippets of the NICE pages.
+- NICE NG226 text was fetched directly in pass 2 (see KQ3 Gaps, now verified) — [NICE NG226 recommendations](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations).
 - **Verification pass 2 (29 Nov 2026):**
-  - **CONFIRMED with correction** — Culvenor 2019 (63 studies, 4,751 adults): cartilage defects 11% (<40 y) vs 43% (≥40 y); meniscal tear 4% vs 19%; bone marrow lesions 18% overall and osteophytes 25% overall; osteophyte prevalence rose with age but bone marrow lesion prevalence did not. The earlier "BML 15% vs 23%" and "osteophytes 7% vs 25%" were wrong or unconfirmed and are discarded — [PubMed 30032144](https://pubmed.ncbi.nlm.nih.gov/?term=Culvenor+asymptomatic+uninjured+knees+MRI+osteoarthritis+features+prevalence).
+  - **CONFIRMED with correction** — Culvenor 2019 (63 studies, 4,751 adults): cartilage defects 11% (<40 y) vs 43% (≥40 y); meniscal tear 4% vs 19%; bone marrow lesions 18% overall and osteophytes 25% overall; osteophyte prevalence rose with age but bone marrow lesion prevalence did not. The earlier "BML 15% vs 23%" and "osteophytes 7% vs 25%" were wrong or unconfirmed and are discarded — [Culvenor 2019, PMC6837253](https://pmc.ncbi.nlm.nih.gov/articles/PMC6837253).
   - **CONFIRMED** — Englund 2008 (NEJM, Framingham, n=991, age 50–90): tear prevalence 63% (radiographic OA with frequent symptoms) vs 60% (radiographic OA without symptoms); 32% vs 23% without radiographic OA; 61% of people with tears had no pain, aching or stiffness in the previous month; 19% (women 50–59) to 56% (men 70–90) overall — [PubMed 18784100](https://pubmed.ncbi.nlm.nih.gov/18784100/).
 
 ---
@@ -255,23 +256,25 @@
 
 ### Gaps
 - No 2023–2026 update or supersession of OARSI 2019, ACR 2019 or NICE NG226 could be checked. If a newer ACR or OARSI guideline exists, it should replace these.
-- The NICE NG226 management recommendations could not be fetched.
+- (Resolved in pass 2: NICE NG226 management recommendations were read directly; see the verified block below.)
 - Two further 2025–2026 analyses appeared only in a search summary, with unconfirmed URLs (PubMed records 40858208 and 41093618 were returned in the same search; contents not seen):
   - a JOSPT 2026 Bayesian network meta-analysis of 35 trials reporting that combined aerobic plus resistance training was strongest at ≤12 weeks;
   - an Arch Phys Med Rehabil 2025/26 dose–response analysis reporting a U-shaped relationship with energy expenditure.
 - GLA:D implementations in Australia and Alberta reportedly showed moderate improvements, but the specific URLs were not confirmed.
-- **UNVERIFIED (background knowledge):**
-  - **NICE NG226 management.** Offer therapeutic exercise tailored to the person. Weight loss of any amount helps, and 10% is likely better than 5%. Offer a topical NSAID first for knee OA. Use oral NSAIDs at the lowest dose for the shortest time, with a PPI. Do not routinely offer paracetamol or weak opioids. Consider intra-articular corticosteroid for short-term relief when other treatments are ineffective. Do not offer intra-articular hyaluronan, glucosamine, acupuncture or dry needling. Older NICE guidance (IPG230/CG177) said not to offer arthroscopic lavage or debridement unless there is a clear history of mechanical locking; check whether NG226 keeps this.
-  - **Cochrane 2015 (Fransen):** exercise reduced pain by about 12/100 (95% CI about 10–15) and improved function by about 10/100 immediately after treatment (high-quality evidence), with benefits lasting 2–6 months. Check for a 2024 Cochrane update.
-  - **Juhl 2014 dose meta-analysis:** best results with at least 12 supervised sessions, 3 times a week, of a single exercise type.
-  - **RESTORE trial (Bennell, JAMA 2021):** PRP injections were no better than saline for pain or cartilage at 12 months.
-  - **Lateral-wedge insoles (Bennell, JAMA 2011):** no benefit over flat insoles.
-  - **McAlindon (JAMA 2017):** triamcinolone injections every 3 months for 2 years caused more cartilage volume loss and gave no pain benefit vs saline.
-  - **Viscosupplementation (Pereira, BMJ 2022 meta-analysis):** pain reduction below the clinically relevant threshold, with more serious adverse events.
-  - **Semaglutide (STEP 9, Bliddal, NEJM 2024):** about 13.7% weight loss and WOMAC pain −41.7 vs −27.5 points at 68 weeks.
-  - **Total knee replacement (Skou, NEJM 2015):** TKR plus non-surgical care beat non-surgical care alone at 12 months, but 26% of the non-surgical group had TKR within a year and serious adverse events were higher with TKR.
-  - **Arthroscopic lavage/debridement:** no benefit (Moseley NEJM 2002; Kirkley NEJM 2008).
-  - **GLA:D format:** 2 education sessions plus 12 supervised neuromuscular sessions, twice weekly for 6 weeks; 3 difficulty levels. Pain during exercise is accepted if it stays at or below about 5/10 and settles within 24 h. This differs from the 8-week description in RMD Open 2026; reconcile.
+- **Verification pass 2 (29 Nov 2026) — items below were checked against the primary source unless marked NOT CONFIRMED:**
+  - **NICE NG226 management — CONFIRMED, with corrections** ([NICE NG226 recs](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations)): 1.3.1 offer therapeutic exercise tailored to the person for everyone with OA (e.g., local strengthening, general aerobic fitness); 1.3.2 consider supervision; 1.3.3 tell people pain may increase when starting exercise, and that regular, consistent exercise despite initial pain/discomfort is beneficial; 1.3.5 weight loss: any amount likely beneficial, 10% likely better than 5%; 1.3.6 manual therapy only alongside exercise and not alone; 1.3.8 do not offer acupuncture or dry needling; 1.3.9 do not offer TENS, ultrasound, interferential, laser, pulsed short-wave or NMES; 1.3.10 consider walking aids; 1.3.11 do not routinely offer insoles, braces, tape or splints unless there is joint instability/abnormal loading AND exercise is ineffective or unsuitable without them; 1.4.2 offer a topical NSAID for knee OA; 1.4.4 consider an oral NSAID if topical fails, with a gastroprotective drug (e.g., PPI); 1.4.5 do not routinely offer paracetamol or weak opioids (no strong evidence for paracetamol); 1.4.6 do not offer glucosamine or strong opioids; 1.4.9 do not offer intra-articular hyaluronan; 1.4.10 consider intra-articular corticosteroid only when other drugs fail or to support exercise, with short-term relief of 2–10 weeks; 1.6.1 consider joint-replacement referral if non-surgical management is ineffective or unsuitable (not to be withheld for BMI or age, 1.6.3).
+  - **Correction:** NICE NG226 rec 1.7.1 says "Do not offer arthroscopic lavage or debridement to people with osteoarthritis" with no mechanical-locking exception (the older caveat was not retained).
+  - **Cochrane 2015 (Fransen) — CONFIRMED:** 54 studies; land-based exercise reduced pain by 12/100 (95% CI 10–15) and improved function by 10/100 (8–13) immediately after treatment (44 trials); at 2–6 months after treatment, pain −6/100 (3–9), function −3/100 (1–5). Many trials were at risk of bias — [PubMed 26405113](https://pubmed.ncbi.nlm.nih.gov/26405113/). A 2024 Cochrane update: NOT CONFIRMED.
+  - **Juhl 2014 — PARTLY CONFIRMED, corrected:** 48 trials; aerobic, resistance and performance exercise had similar pain effects (SMD 0.67, 0.62, 0.48); single-aim programmes beat mixed programmes (SMD 0.61 vs 0.16); best results when supervised and done 3 times a week. The "at least 12 sessions" figure: NOT CONFIRMED — [PubMed 24574223](https://pubmed.ncbi.nlm.nih.gov/24574223/).
+  - **RESTORE (Bennell, JAMA 2021) — CONFIRMED:** n=288; 3 weekly PRP injections vs saline; 12-month pain change −2.1 vs −1.8 (difference −0.4, 95% CI −0.9 to 0.2); cartilage volume −1.4% vs −1.2%; 29 of 31 secondary outcomes not different — [PubMed 34812863](https://pubmed.ncbi.nlm.nih.gov/34812863/).
+  - **Lateral-wedge insoles ("Bennell, JAMA 2011"):** NOT CONFIRMED (citation may be wrong; not found in this pass). NICE 1.3.11 independently advises against routine insoles.
+  - **McAlindon (JAMA 2017) — CONFIRMED:** n=140; 40 mg triamcinolone vs saline every 12 weeks for 2 years; cartilage thickness change −0.21 vs −0.10 mm (difference −0.11 mm, 95% CI −0.20 to −0.03); no significant pain difference (−1.2 vs −1.9) — [PubMed 28510679](https://pubmed.ncbi.nlm.nih.gov/28510679/).
+  - **Viscosupplementation (Pereira, BMJ 2022) — CONFIRMED:** 169 trials, 21,163 patients; in 24 large placebo-controlled trials pain SMD −0.08 (95% CI −0.15 to −0.02), about −2.0 mm on a 100 mm scale, below the minimal clinically important difference (−0.37 SMD); relative risk of serious adverse events 1.49 — [PubMed 36333100](https://pubmed.ncbi.nlm.nih.gov/36333100/).
+  - **Semaglutide (STEP 9, NEJM 2024) — CONFIRMED:** n=407, 68 weeks, mean BMI 40.3; weight −13.7% vs −3.2%; WOMAC pain −41.7 vs −27.5; both groups got diet/activity counselling — [PubMed 39476339](https://pubmed.ncbi.nlm.nih.gov/39476339/).
+  - **Total knee replacement (Skou, NEJM 2015) — CONFIRMED:** n=100; 12-month KOOS4 gain 32.5 (TKR) vs 16.0 (non-surgical), adjusted difference 15.8 (95% CI 10.0–21.5); 26% (13 patients) of the non-surgical group had TKR within 12 months; serious adverse events 24 vs 6 — [Europe PMC 26488691](https://europepmc.org/article/MED/26488691). In a separate trial of patients not eligible for knee replacement, supervised non-surgical care vs written advice showed no significant 5-year difference (KOOS4 difference 5.3, 95% CI −1.5 to 12.1), with 30–34% having TKR — [PubMed 36428014](https://pubmed.ncbi.nlm.nih.gov/36428014/).
+  - **Arthroscopic lavage/debridement (Moseley 2002; Kirkley 2008):** Kirkley's conclusion (debridement added nothing to optimised physical and medical therapy) confirmed via a commentary — [PubMed 19252514](https://pubmed.ncbi.nlm.nih.gov/19252514/); Moseley primary abstract not retrieved (NOT CONFIRMED here; consistent with NICE 1.7.1 and the 2022 Cochrane review in KQ4).
+  - **GLA:D format — CORRECTED:** three education sessions over 2 weeks (two by a physiotherapist, one by a previous participant) plus 12 supervised 60-minute NEMEX neuromuscular sessions, twice weekly for 6 weeks, groups of 6–12; registry n=9,825; pain (0–100 VAS) improved by 12.4 points at 3 months and 13.7 at 12 months, quality of life by 5.4 and 9.4 — [Roos & Skou 2017, PMC5297181](https://pmc.ncbi.nlm.nih.gov/articles/PMC5297181/). Registry data, no control group. The "pain up to 5/10, settling within 24 h" rule was NOT CONFIRMED in this paper (see the rehab file's pain-monitoring section); the 8-week description in RMD Open 2026 probably reflects a different delivery pattern.
+  - A 2026 network meta-analysis of 51 RCTs (3,045 participants) found mind-body exercise most favourable for pain and stiffness and strength training best for muscle strength, cautioning about uncertainty — [PMC13762337](https://pmc.ncbi.nlm.nih.gov/articles/PMC13762337/). Its ranking differs from the 2025 BMJ network meta-analysis (aerobic highest); treat all exercise types as helpful.
 
 ---
 
@@ -333,7 +336,7 @@
 - **STARR (Netherlands, superiority RCT):**
   - 100 patients aged 18–45 with a recent-onset, traumatic, MRI-verified, isolated meniscal tear and no OA. APM (n=49) vs physical therapy (n=51).
   - 41% of the physical-therapy group had a delayed APM.
-  - IKDC difference at 24 months: 0.2 (95% CI −7.1 to 7.5). Early APM was not superior to physical therapy with optional later APM — [STARR results, PMC9304087](https://pmc.ncbi.nlm.nih.gov/articles/PMC9304087) (attribution from search listing); [trial rationale](https://repub.eur.nl/pub/120794/120794_Chapter_7-Rationale_and_design_of_the_STARR_trial.pdf)
+  - IKDC difference at 24 months: 0.1 (95% CI −7.6 to 7.7; both groups 78/100) — corrected in pass 2 from the abstract. Early APM was not superior to physical therapy with optional later APM — [STARR results, PMC9304087](https://pmc.ncbi.nlm.nih.gov/articles/PMC9304087) (attribution from search listing); [trial rationale](https://repub.eur.nl/pub/120794/120794_Chapter_7-Rationale_and_design_of_the_STARR_trial.pdf)
   - APM is unlikely to be cost-effective vs physical therapy as primary treatment. About 40,000 APMs are done each year in the Netherlands — [Bone Joint J 2023 cost-effectiveness](https://boneandjoint.org.uk/Article/10.1302/0301-620X.105B11.BJJ-2023-0107.R1/pdf); [EUR record](https://pure.eur.nl/en/publications/cost-effectiveness-of-arthroscopic-partial-meniscectomy-versus-ph/)
 
 ### Inferences
@@ -355,13 +358,14 @@
 - The exact Kise/Stensrud exercise list, sets, reps and progression criteria (Kise supplementary figure S1) were not retrieved.
 - STARR's physical-therapy content was not retrieved.
 - The DREAM primary paper (NEJM Evidence 2022) was not directly retrieved.
-- **UNVERIFIED (background knowledge):**
-  - **Stensrud 2012 (JOSPT case series)** describes the programme behind Kise: about 24–36 sessions; warm-up on an exercise bike; neuromuscular exercises progressed through 3 difficulty levels (e.g., single-leg balance, lunges, step-ups); strength exercises such as leg press, knee extension and hamstring curl at progressive RM loads (about 2–3 sets of 8–12 reps).
-  - **FIDELITY 2-year (Sihvonen, NEJM 2013):** no between-group difference in Lysholm, WOMET or pain after exercise at 12 months.
-  - **FIDELITY mechanical-symptoms analysis (Sihvonen, Ann Intern Med 2016):** APM did not relieve catching or occasional locking better than sham.
-  - **Cochrane 2022 (O'Connor):** high-certainty evidence that arthroscopy gives little or no clinically important benefit over placebo surgery for degenerative knee disease.
-  - **Bucket-handle tear:** a displaced longitudinal tear blocking extension; "double PCL sign" on MRI; urgent orthopaedic referral and repair where feasible (repair more likely to succeed early, in younger patients, and in the vascular peripheral zone).
-  - **Medial meniscal posterior root tears** behave biomechanically like a total meniscectomy and are linked to subchondral insufficiency fracture; repair may be considered in non-arthritic knees.
+- **Verification pass 2 (29 Nov 2026):**
+  - **Stensrud 2012 (JOSPT case series)** programme details (24–36 sessions, 3 levels, 2–3 sets of 8–12 reps): NOT CONFIRMED (abstract not retrieved). Verified instead: Kise 2016 used 12 weeks of supervised exercise, 2–3 sessions per week, with no clinically relevant KOOS4 difference at 2 years (0.9 points, 95% CI −4.3 to 6.1), greater thigh strength at 3 months with exercise, 19% crossover to surgery with no added benefit — [PubMed 27440192](https://pubmed.ncbi.nlm.nih.gov/27440192/). ESCAPE's PT protocol was 16 sessions over 8 weeks of coordination and closed-kinetic-chain strength exercise; 2-year IKDC gain 20.4 (PT) vs 26.2 (APM), difference 3.6 points, non-inferior; 29% of the PT group had APM — [PubMed 30285177](https://pubmed.ncbi.nlm.nih.gov/30285177/). ESCAPE 5-year: 278 of 321 followed; gains 29.6 (surgery) vs 25.1 (PT); PT recommended as the preferred option — [PubMed 35802374](https://pubmed.ncbi.nlm.nih.gov/35802374/).
+  - **FIDELITY (Sihvonen, NEJM 2013) — CONFIRMED, corrected:** the primary result is at 12 months (not 2 years): n=146 aged 35–65 with no OA; Lysholm +21.7 (APM) vs +23.3 (sham), difference −1.6 (95% CI −7.2 to 4.0); WOMET −2.5 (−9.2 to 4.1); pain after exercise −0.1 (−0.9 to 0.7) — [PubMed 24369076](https://pubmed.ncbi.nlm.nih.gov/24369076/).
+  - **FIDELITY mechanical symptoms (Ann Intern Med 2016) — CONFIRMED:** catching/locking at any follow-up 49% (APM) vs 43% (sham), risk difference 0.03 (95% CI −0.06 to 0.12); in those with baseline catching/locking 0.07 (−0.08 to 0.22). Caution: results apply to catching and occasional locking, not true locked knee — [PubMed 26856620](https://pubmed.ncbi.nlm.nih.gov/26856620/).
+  - **Cochrane 2022 (O'Connor) — CONFIRMED in outline:** 16 trials, 2,105 participants; arthroscopic surgery vs placebo surgery (4 trials, 380 participants) and vs exercise (8 trials). The abstract was truncated in my retrieval, so the exact "high-certainty, little or no benefit" wording is NOT CONFIRMED here — [PubMed 35238404](https://pubmed.ncbi.nlm.nih.gov/35238404/).
+  - **METEOR — CONFIRMED:** n=351; WOMAC physical function improvement 20.9 vs 18.5, difference 2.4 (95% CI −1.8 to 6.5); 30% of PT-only patients had surgery within 6 months; 6% of surgical patients did not — [PubMed 23506518](https://pubmed.ncbi.nlm.nih.gov/23506518/).
+  - **DREAM:** primary NEJM-Evidence-style paper still NOT retrieved; the 12-month figures (19.2 vs 16.4; difference 5.4, 95% CI −0.7 to 11.4) come from a conference report and remain unconfirmed. A 2025 JOSPT subgroup analysis (n=121) found effusion/synovitis on baseline MRI possibly modified the effect by 11 KOOS4 points in favour of early surgery (P=0.07), with no modification by tear type or medial/lateral side — [PubMed 39992184](https://pubmed.ncbi.nlm.nih.gov/39992184/). STARR (traumatic tears, age 18–45, n=100): IKDC 78 vs 78 at 24 months, 41% of PT patients had delayed APM — [PMC9304087](https://pmc.ncbi.nlm.nih.gov/articles/PMC9304087/).
+  - **Bucket-handle and posterior-root tear statements** (double PCL sign, urgent referral, repair, root tear behaves like total meniscectomy): NOT CONFIRMED (background knowledge only).
 
 ---
 
@@ -440,11 +444,13 @@
 - Criteria-based rehab phase guidelines (e.g., the Aspetar 2023 ACLR CPG, the Melbourne ACL Rehabilitation Guide) were not retrieved.
 - No 2024–2026 RCT results on the Cross Bracing Protocol were found.
 - No meta-analysis quantifying OA risk after ACL injury was retrieved beyond KANON.
-- **UNVERIFIED (background knowledge):**
-  - **KANON earlier results:** 2-year (NEJM 2010), KOOS4 change 39.2 vs 39.4, with about 39% (23 of 59) of the rehab group having delayed ACLR. 5-year (BMJ 2013), 51% had delayed ACLR.
-  - **Grindem 2016 details:** 7 tests (quadriceps strength LSI, 4 hop tests, KOS-ADLS, global rating). Among those returning to level-I sport, re-injury was 38.2% if criteria were failed vs 5.6% if passed. Level-I sport carried a 4.32 times higher re-injury rate.
-  - **Cross Bracing week-by-week schedule:** after 4 weeks at 90°, flexion is progressively freed and the brace removed at 12 weeks.
-  - **Typical criteria-based phases after ACL injury or ACLR:** (1) settle effusion, regain full extension, activate quadriceps, normalise gait; (2) progressive strength; (3) start running at about 3 months once effusion is minimal, range is full and quadriceps LSI is about 70–80%; (4) agility and plyometrics; (5) return to sport at 9 months or later with LSI at or above 90%.
+- **Verification pass 2 (29 Nov 2026):**
+  - **KANON 2-year (NEJM 2010) — CONFIRMED:** 121 randomised; KOOS4 gain 39.2 (early ACLR) vs 39.4 (rehab + optional delayed ACLR), difference 0.2 (95% CI −6.5 to 6.8); 23 of 59 (39%) in the rehab arm had delayed ACLR — [PubMed 20660401](https://pubmed.ncbi.nlm.nih.gov/20660401/). **5-year (BMJ 2013):** 30 of 59 (51%) of the optional-delayed group had ACLR; patient-reported outcomes comparable — [PubMed 25322347](https://pubmed.ncbi.nlm.nih.gov/25322347/).
+  - **ACL healing on MRI (Filbay, BJSM 2023, KANON secondary analysis):** at 2 years MRI evidence of ACL continuity in 16 of 54 (30%) of those randomised to rehab with optional delayed ACLR, and 16 of 30 (53%) of those who never crossed over; healed group had better 2-year KOOS-Sport/Rec (+25.1 vs non-healed) — [PubMed 36328403](https://pubmed.ncbi.nlm.nih.gov/36328403/). But the 11-year follow-up (AJSM 2025, n=105) found 5-year ACL continuity was associated with worse 11-year KOOS4 than ACLR (adjusted difference −20.2 vs delayed ACLR, −15.5 vs early ACLR) — [PubMed 40387842](https://pubmed.ncbi.nlm.nih.gov/40387842/). Evidence on whether MRI "healing" predicts good outcomes is therefore conflicting.
+  - **COMPARE (BMJ 2021) — CONFIRMED:** 167 randomised, 163 (98%) completed; IKDC at 24 months 84.7 (early ACLR) vs 79.4, difference 5.3 (95% CI 0.6 to 9.9; P=0.026), judged not clinically relevant; at 3 months rehab was better (−9.3); 41 patients (50%) in the rehab arm had ACLR; re-ruptures 4 vs 2 — [PubMed 33687926](https://pubmed.ncbi.nlm.nih.gov/33687926/).
+  - **Grindem 2016 (BJSM) — CONFIRMED, refined:** n=106 in pivoting sport followed 2 years; return to level-I sport carried a 4.32-times higher reinjury rate (p=0.048); reinjury fell by 51% for each month return was delayed until 9 months, then plateaued; 38.2% of those who failed the return criteria were reinjured vs 5.6% of those who passed (HR 0.16, p=0.075, i.e. not statistically significant on its own); pass = >90 on all tests (quadriceps strength and hop symmetry, KOS-ADLS, global rating); more symmetrical quadriceps strength reduced reinjury. This is a cohort, not a trial — [PubMed 27162233](https://pubmed.ncbi.nlm.nih.gov/27162233/).
+  - **Cross Bracing Protocol (Filbay 2023) — CONFIRMED:** 80 consecutive patients within 4 weeks of rupture; knee immobilised at 90° flexion for 4 weeks, range of motion progressively increased, brace removed at 12 weeks, with supervised rehab; 90% (72) had ACL continuity on 3-month MRI (grade 1: 50%, grade 2: 40%, grade 3: 10%); ACLOAS grade 1 had better Lysholm (98 vs 94), normal laxity (100% vs 40%) and return to pre-injury sport (92% vs 64%); 14% re-injured; median follow-up 12 months; case series, no control group — [PubMed 37316199](https://pubmed.ncbi.nlm.nih.gov/37316199/). A 2025 randomised trial protocol adding blood-flow-restriction training to bracing is registered (no results) — [PubMed 41327334](https://pubmed.ncbi.nlm.nih.gov/41327334/).
+  - **Typical criteria-based phases (extension first, running at about 3 months with LSI 70–80%, return ≥9 months with LSI ≥90%):** NOT CONFIRMED as a single source; the 9-month and >90 criteria come from Grindem above, the running threshold is background knowledge.
 
 ---
 
@@ -521,7 +527,7 @@
 - No definitive trial-based week count exists for isolated grade III MCL return to play. The figures come from clinic protocols.
 - A search summary stated that grade III tibial-sided or mid-substance MCL tears are less likely to regain valgus stability without surgery than femoral-sided tears, but the source URL could not be identified.
 - A population-based study reportedly found higher rates of symptomatic arthritis and knee replacement after isolated PCL tears; its URL was not identified.
-- **UNVERIFIED (background knowledge):**
+- **NOT CONFIRMED in pass 1 or 2 (background knowledge only; one 2026 meta-analysis of combined ACL+MCL injuries found non-operative MCL management not significantly different from surgery for IKDC, WMD −1.30, 95% CI −4.91 to 2.31 — [PubMed 43069239](https://pubmed.ncbi.nlm.nih.gov/43069239/)). The MCL/PCL timelines in the Takeaway come from clinic protocols and remain moderate-confidence:**
   - **MCL grading** (medial opening at 30°): I = 0–5 mm, II = 5–10 mm, III = more than 10 mm or no end-point. A distal (tibial) MCL avulsion displaced above the pes anserinus (a "Stener-like" lesion) usually needs surgery.
   - **PCL grading** by posterior tibial step-off at 90° (I = 0–5 mm, II = 5–10 mm, III = more than 10 mm). Grade III suggests an associated PLC injury. Typical mechanisms are a dashboard injury or a fall onto a flexed knee with the foot pointed. Combined injuries and bony avulsions are surgical.
   - **PLC tests:** dial test, external-rotation recurvatum test, varus stress at 0° and 30°. Common peroneal nerve injury (foot drop) accompanies a substantial minority of PLC injuries and dislocations. Acute repair or reconstruction is preferred within about 3 weeks.
@@ -589,7 +595,7 @@
   - **ITBS:** lateral pain over the femoral epicondyle that builds at a predictable distance in running or cycling.
   - **Popliteus:** posterolateral pain, worse downhill, with pain on resisted tibial external rotation.
   - **Semimembranosus:** posteromedial pain at the tendon insertion.
-  - **Pes anserine:** medial, below the joint line (exact location UNVERIFIED, see Gaps).
+  - **Pes anserine:** medial, below the joint line (exact location NOT CONFIRMED, see Gaps).
 - **ITBS protocol (synthesis):**
   - Reduce load that provokes symptoms (distance, downhill and track/camber running).
   - Progressive hip-abductor and gluteal strengthening for 2–8 weeks.
@@ -603,12 +609,10 @@
 - No source was retrieved on **distal biceps femoris tendinopathy**: lateral pain at the fibular head, with differentials of proximal tibiofibular joint, PLC/LCL and common peroneal nerve.
 - No source was retrieved on running gait retraining (cadence, step width) for ITBS.
 - The Fredericson 2000 primary paper was not retrieved.
-- **UNVERIFIED (background knowledge):**
-  - **Fredericson 2000 (Clin J Sport Med):** 24 distance runners with ITBS; 6 weeks of hip-abductor strengthening (side-lying hip abduction and pelvic drops, progressed from 1×15 to 3×30 reps); 22 of 24 pain-free at 6 weeks, with no recurrence at 6 months.
-  - **Gait retraining:** increasing step rate by 5–10% reduces hip and knee loading (Heiderscheit 2011). A narrow or crossover step width increases ITB strain (Meardon 2012).
-  - **ITB stretching:** the ITB is very stiff and changes little in length with stretching or foam rolling.
-  - **Tests:** the Ober test mainly reflects hip and TFL tightness; the Noble compression test reproduces pain at the epicondyle at about 30° of flexion. No accuracy data are available for either.
-  - **Pes anserine pain:** about 2–5 cm below the anteromedial joint line; associated with obesity, diabetes, female sex and coexisting medial OA; pain on stairs and at night with knees pressed together.
+- **Verification pass 2 (29 Nov 2026):**
+  - **Fredericson 2000 (Clin J Sport Med) — CONFIRMED in outline:** 24 distance runners with ITBS had weaker hip abduction on the injured side (e.g., females 7.82 vs 9.82 %BWh uninjured side); after a 6-week programme focused on gluteus medius, injured-limb abduction torque rose 34.9% (females) and 51.4% (males); 22 of 24 were pain-free and running, with no recurrence at 6 months. It was an uncontrolled case series. The exact exercise prescription (1×15 to 3×30 reps) is NOT CONFIRMED — [PubMed 10959926](https://pubmed.ncbi.nlm.nih.gov/10959926/).
+  - **ITBS mechanism — CONFIRMED:** the band cannot slide over the epicondyle; compression of the fat/connective-tissue layer is the proposed mechanism — [Fairclough 2007, PubMed 16996312](https://pubmed.ncbi.nlm.nih.gov/16996312/). A 2026 systematic review concluded that diagnosis and treatment are so heterogeneous that firm treatment conclusions are limited — [PubMed 42841071](https://pubmed.ncbi.nlm.nih.gov/42841071/).
+  - **Cadence:** a 2025 study of 31 adolescent runners found a 5–10% higher step rate reduced peak knee moment and power but increased hip loads — [PubMed 39780322](https://pubmed.ncbi.nlm.nih.gov/39780322/); the adult Heiderscheit 2011 and Meardon 2012 figures, ITB stretching/foam-rolling claims, Ober/Noble test properties and pes anserine anatomy: NOT CONFIRMED.
 
 ---
 
@@ -687,7 +691,7 @@
 
 ### Gaps
 - None of the following could be sourced this session (search budget exhausted).
-- **UNVERIFIED (background knowledge; verify before publishing):**
+- **NOT CONFIRMED (background knowledge; no source retrieved in either pass; use as a checklist of red flags, not as cited fact):**
   - **Septic arthritis:** acutely hot, swollen, very painful knee, often with fever (fever can be absent). Inability to bear weight. Risk factors: recent injection or surgery, prosthetic joint, diabetes, immunosuppression, IV drug use. Needs emergency aspiration and antibiotics; cartilage can be destroyed within days.
   - **Gout and CPPD ("pseudogout"):** acute inflammatory monoarthritis peaking within about 24 h. CPPD is common in the knee after about 60. Diagnosis by crystals on aspiration.
   - **Inflammatory arthritis:** morning stiffness over 30–60 min, several joints, systemic symptoms. Includes RA, spondyloarthritis, reactive arthritis and Lyme disease.
@@ -705,9 +709,9 @@
 ## KQ9. Remaining in-scope conditions: Baker's cyst, OCD and focal cartilage defects, bone marrow lesions / SIFK, proximal tibiofibular joint instability, stiffness and arthrogenic quadriceps inhibition, hyperextension/hypermobility, benign crepitus
 
 ### Takeaway
-- The shared web-search budget ran out before these conditions could be searched, so almost everything below is **UNVERIFIED** background knowledge.
+- These conditions were searched only briefly in pass 2 (no useful guideline-level source found), so almost everything below is **NOT CONFIRMED** background knowledge.
 - Provisional ratings: Baker's cyst B; stable juvenile OCD B/C and unstable OCD C; focal cartilage defect B; SIFK C in the acute phase, then B; proximal tibiofibular instability B; arthrogenic muscle inhibition and mild stiffness A–B but arthrofibrosis C; hyperextension/hypermobility A; painless crepitus needs no treatment.
-- Needs a follow-up search before publication.
+- Needs a follow-up search before publication; label as low-confidence in the final report.
 
 ### Cited Findings
 - **Asymptomatic MRI findings:** MRI-OA features such as cartilage defects and bone marrow lesions appear in 4–14% of asymptomatic adults under 40 and 19–43% at 40 or older. So incidental cartilage lesions and bone marrow lesions should not be over-interpreted — [Culvenor 2019, PMC6837253](https://pmc.ncbi.nlm.nih.gov/articles/PMC6837253)
@@ -722,7 +726,7 @@
 - Restoring full extension and quadriceps activation early after any injury or surgery is consistent with both CPGs and with the return-to-sport evidence.
 
 ### Gaps
-**All of the following are UNVERIFIED background knowledge, to be checked in a follow-up search:**
+**All of the following are NOT CONFIRMED background knowledge (a pass-2 search for OCD, Baker's cyst and SIFK returned no usable review-level source; a 2026 narrative review notes that whether subchondral insufficiency fracture causes spontaneous osteonecrosis or represents progression toward OA is unresolved — [PubMed 42959931](https://pubmed.ncbi.nlm.nih.gov/42959931/)):**
 - **Baker's (popliteal) cyst:**
   - What it is: distension of the gastrocnemius–semimembranosus bursa through a valve-like connection with the joint. In adults it is almost always secondary to joint pathology (OA, meniscal tear, inflammatory arthritis).
   - Presentation: posteromedial fullness or tightness, worse at full flexion or extension. Foucher's sign: tense in extension, softens at about 45° of flexion.
