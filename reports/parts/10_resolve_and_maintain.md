@@ -58,3 +58,104 @@ Pain neuroscience education alone gives small average effects: across 12 trials 
 
 No trial has tested flare-up protocols, so this is expert practice built from the principles above. Flares are expected and usually do not mean new damage. (1) Drop back to the last load that met the pain rules. (2) Keep moving with whatever does not provoke pain, including aerobic work. (3) Use short-term symptom relief if needed, as in the adjunct table below. (4) Rebuild to your pre-flare level over about 1–2 weeks once the next-morning response has settled. (5) Seek review if a red flag from chapter 9 appears, if nothing settles within about two weeks, or if you are steadily worsening. The "PEACE & LOVE" editorial for acute soft-tissue injury exists ([Dubois & Esculier 2020](https://pubmed.ncbi.nlm.nih.gov/31377722/)), but its component advice was not checked here.
 
+### Adjuncts: use them to make exercise possible, then taper them
+
+Passive treatments buy symptom relief, not a cure, so their job is to let you do the loading. The table sorts them by evidence; where a recommendation comes from NICE's osteoarthritis guideline it applies to osteoarthritis specifically ([NICE NG226](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations)).
+
+| Treatment | Verdict | Evidence |
+|---|---|---|
+| Topical anti-inflammatory gel (knee osteoarthritis) | Worth trying first | NICE recommends it first, with an oral anti-inflammatory plus stomach protection if it fails (weigh stomach, kidney, liver and heart risks) |
+| Corticosteroid injection | Weeks of relief at best; avoid repeats | In 41 trials (2,672 people) steroid injections cut pain in the short term but the effect reversed at intermediate and long term; in tennis elbow, large short-term benefit (effect 1.44) but worse results at intermediate (−0.40) and long term (−0.31); serious events were rare (1 in 991, a tendon rupture) ([Coombes 2010](https://pubmed.ncbi.nlm.nih.gov/20970844/)). In a 165-person trial, injection gave worse 1-year outcomes than placebo injection ([Coombes 2013](https://pubmed.ncbi.nlm.nih.gov/23385272/)). In knee osteoarthritis, injections every 12 weeks for two years caused more cartilage loss (−0.21 versus −0.10 mm) and no pain benefit ([McAlindon 2017](https://pubmed.ncbi.nlm.nih.gov/28510679/)). NICE allows a steroid injection when other drugs fail or to help someone exercise (relief about 2–10 weeks) |
+| Hyaluronic acid injection | Not worthwhile | 169 trials (21,163 people): pain improvement about 2 mm on a 100 mm scale, below noticeable, with more serious adverse events (risk ratio 1.49) ([Pereira 2022](https://pubmed.ncbi.nlm.nih.gov/36333100/)); NICE advises against it |
+| Platelet-rich plasma (knee osteoarthritis) | Not worthwhile | In 288 people, 12-month pain fell 2.1 versus 1.8 points with saline (difference −0.4, −0.9 to 0.2) and cartilage change was the same ([RESTORE](https://pubmed.ncbi.nlm.nih.gov/34812863/)); trials in Achilles tendon pain were not checked |
+| TENS and other electrotherapy (ultrasound, laser, interferential, pulsed shortwave, nerve stimulation) | Not recommended for osteoarthritis | NICE advises against offering them because evidence is insufficient. TENS is at best a short-lived, optional comfort measure |
+| Acupuncture, dry needling | Not recommended for osteoarthritis | NICE advises against |
+| Manual therapy | Only alongside exercise | NICE: not on its own |
+| Braces, tape, insoles | Only when joint is unstable and exercise fails without them | NICE advises against routine use; the ACR supports a cane and a brace for knee osteoarthritis ([ACR summary](https://www.aafp.org/pubs/afp/issues/2021/0115/p120.html)) |
+| Glucosamine, paracetamol, weak opioids | Not recommended | NICE advises against routine use |
+| Collagen or gelatin supplements | Unproven | One crossover study of 8 men showed a rise in a blood *marker* of collagen synthesis, not healing ([Shaw 2017](https://pubmed.ncbi.nlm.nih.gov/27852613/)) |
+| Ice, heat, massage, percussion devices | Comfort only | No verified evidence of speeding recovery; use if you like them |
+| Blood-flow restriction | A bridge to heavy loading | See above |
+
+### Surgery: first, a proper trial of exercise, and the placebo evidence
+
+Of **53 placebo-controlled surgical trials**, the sham arm improved in 39 (74%), surgery was *no better than sham in 27 (51%)*, and in the 26 where surgery was better the margin was generally small; serious adverse events occurred in the surgical arm in 41.5% of trials versus 34% of the sham arm, and only less-invasive operations have ever been placebo-tested ([Wartolowska 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC4029190); [PubMed 24850821](https://pubmed.ncbi.nlm.nih.gov/24850821/)). The knee chapter gives the flagship example: keyhole trimming of a degenerative meniscal tear was no better than sham surgery ([Sihvonen 2013](https://pubmed.ncbi.nlm.nih.gov/24369076/); knee scores rose 21.7 versus 23.3 points), and NICE advises against arthroscopic washout or debridement for osteoarthritis. The bar for non-urgent surgery for pain should therefore be high: first try properly dosed rehabilitation for at least 12 weeks, unless there is a red flag or a structural emergency such as a locked knee, a dislocation or a tendon rupture. The caveat runs the other way too: sham trials test the less-invasive procedures, and operations such as joint replacement or repair of a ruptured tendon address problems exercise cannot fix. The joint chapters name which problems fall on which side.
+
+### When rehabilitation stalls: check these seven things before escalating
+
+No trial has tested a structured plateau response, so this checklist is a synthesis. (1) **Diagnosis.** Is it still right? Any red flags, or pain referred from elsewhere (chapter 9)? (2) **Dose.** Is the load actually heavy and progressive enough, around 80% of one-repetition maximum in later phases, for at least 12 weeks for a tendon? (3) **Adherence.** Are the sessions really happening? (4) **Load outside rehab.** Are there spikes at work or in sport? (5) **Sleep, stress, fear and expectations.** (6) **Other health and body weight.** (7) **Refer** to a physiotherapist or sports-medicine doctor, to pain psychology, or for a surgical opinion if a structural problem is confirmed.
+
+### Returning to activity: a continuum gated by four checks
+
+Return to sport is not a single decision at the end of rehabilitation but, in the words of the 2016 consensus statement from 17 expert clinicians, "a continuum, paralleled with recovery and rehabilitation", with a "graded, criterion-based progression" that applies to any sport; research evidence to support specific decisions is scarce ([Ardern 2016](https://pubmed.ncbi.nlm.nih.gov/27226389/)). The pathway runs from modified participation to full training to competition, with every step gated by four checks: the pain rules are met, strength and capacity tests are passed, sport-specific tasks are tolerated, and you feel confident. For running, a conventional (unverified) gate is pain-free brisk walking for about 30 minutes plus pain-free single-leg heel raises and hops, followed by alternate-day walk-run intervals, raising total time first and pace or hills later, with a 24-hour check after each step. A limb symmetry index of at least 90% on strength and hop tests is the usual benchmark (see chapter 9). The best data are for the ACL: in 106 athletes, **every month of delay up to nine months after surgery cut re-injury by 51%**, and 38.2% of those who failed return criteria were re-injured versus 5.6% of those who passed, though the difference was not statistically significant by itself ([Grindem 2016](https://pubmed.ncbi.nlm.nih.gov/27162233/)). Across 69 articles (7,556 people), on average **81%** returned to some sport, **65%** to their previous level and **55%** to competition, with symmetrical hopping, younger age, male sex, elite sport and a positive psychological response favouring return ([Ardern 2014](https://pubmed.ncbi.nlm.nih.gov/25157180/)).
+
+### What actually prevents the next injury: strength first, stretching never
+
+A meta-analysis of 25 trials (26,610 people, 3,464 injuries) is the best map of what prevents sports injury. Relative risk below 1 means fewer injuries.
+
+| Prevention method | Relative risk of injury | What it means |
+|---|---|---|
+| Strength training | **0.315** (0.207–0.480) | About two-thirds fewer injuries |
+| Proprioception (balance) training | 0.550 (0.347–0.869) | About 45% fewer |
+| Multiple-exposure programmes | 0.655 (0.520–0.826) | About 35% fewer; smaller than the single methods |
+| Stretching | 0.963 (0.846–1.095) | **No effect** |
+
+([Lauersen 2014](https://pubmed.ncbi.nlm.nih.gov/24100287/); [BJSM blog](https://blogs.bmj.com/bjsm/2014/07/20/exercises-to-prevent-sports-injuries-lots-of-talk-but-do-they-work/).) Exercise-based programmes together cut acute injuries by about 35% (0.647) and overuse injuries by about 47% (0.527). A 2018 follow-up of 6 randomised trials (7,738 people aged 12–40) found strength-based programmes had a pooled relative risk of **0.338**, and that a 10% increase in strength-training volume cut injury risk by more than four *percentage points* ([Lauersen 2018](https://pubmed.ncbi.nlm.nih.gov/30131332/)). Sport-specific effect sizes for named programmes (such as FIFA 11+ or the Nordic hamstring exercise) were not verified here and belong in the sport chapters.
+
+### How little is enough: the minimum maintenance dose
+
+Never drop to zero. In a review of studies that cut training volume, **strength and muscle size were maintained for up to 32 weeks with as little as one strength session a week and one set per exercise**, provided the relative load stayed high, while older people may need up to **two sessions a week and 2–3 sets**; endurance was maintained for up to 15 weeks on as few as two sessions a week, or with volume cut by a third to two-thirds, provided intensity was kept up ([Spiering 2021](https://pubmed.ncbi.nlm.nih.gov/33629972)). Intensity is the variable that holds the line, and maintaining fitness is not the same as improving it. When life gets busy or you are ill, this is your floor.
+
+### Weight, protein, sleep and the other habits
+
+**Weight.** Each kilogram of weight lost removes about **four kilograms of load from the knee with every step**, measured in 142 overweight adults over 60 with knee osteoarthritis who lost on average only about 2% of body weight, though that was a mechanical measure and not proof that losing weight slows osteoarthritis ([Messier 2005](https://pubmed.ncbi.nlm.nih.gov/15986358/); [EurekAlert](https://www.eurekalert.org/pub_releases/2005-06/jws-tio062805.php)). Losing 5 kg means roughly 20 kg less on the knee with each step. In the IDEA trial, diet plus exercise gave an 11.4% weight loss and less pain than either alone ([Messier 2013](https://pubmed.ncbi.nlm.nih.gov/24065013/)); in STEP 9, weekly semaglutide with lifestyle counselling cut weight by 13.7% versus 3.2% and WOMAC pain by 41.7 versus 27.5 points ([STEP 9](https://pubmed.ncbi.nlm.nih.gov/39476339/)).
+
+**Protein.** In 49 trials (1,863 people), protein supplementation on top of resistance training added 2.49 kg to the one-repetition maximum and 0.30 kg of fat-free mass, with no further gain in muscle beyond a total intake of about **1.62 g per kg of body weight per day**, a smaller benefit with older age and a larger one in trained people ([Morton 2018](https://pubmed.ncbi.nlm.nih.gov/28698222/)). The common advice of at least 1.0–1.2 g/kg/day for older adults, at 25–40 g per meal, is lower-confidence convention. Keep calcium and vitamin D intake adequate and supplement only if deficient or at risk; the specifics were not verified here.
+
+**Sleep.** Poor sleep raises pain (above) and, in a small, retrospective survey of 112 adolescent athletes, hours of sleep and school grade were the strongest independent predictors of injury, with under 8 hours of sleep linked to about 1.7 times the injury risk, though that figure comes from later citations and the study is small, self-reported and shows only association ([Milewski 2014](https://pubmed.ncbi.nlm.nih.gov/25028798/)). Sleep recommendations of 7–9 hours for adults and 8–10 for teenagers are conventional advice; protect them as part of treatment.
+
+**Other habits, lower confidence.** Warm up with a structured routine that raises temperature, activates muscles and includes a few minutes of balance drills. Vary your activities and take lighter weeks when you are run down; ACSM found complex periodisation unnecessary for average adults. A new daily habit takes weeks to become automatic, so tie sessions to existing routines and write the week into a calendar. These points are general practice advice rather than findings this research verified.
+
+### Two weekly templates
+
+No trial has tested a complete "joint-health" week, so these are evidence-informed syntheses. The aerobic minutes are verified: the World Health Organization recommends **150–300 minutes of moderate or 75–150 minutes of vigorous activity a week** (or an equivalent mix) and regular muscle-strengthening for all adults, and less sedentary time ([WHO 2020](https://pubmed.ncbi.nlm.nih.gov/33239350/)); the resistance prescription follows ACSM 2026. Specific balance dosing and older-adult details are lower-confidence convention.
+
+**Template A: healthy adult, about 18–64 years, roughly 3.5–5 hours a week**
+
+| Day | Session | What to do |
+|---|---|---|
+| Mon | Strength A, 40–50 min | 5–10 min warm-up with 2–3 min balance drills; then 7 exercises: a squat pattern, a hip hinge (Romanian deadlift or hip thrust), a single-leg move (split squat or step-up), calf raises (straight and bent knee), an upper-body push, an upper-body pull and trunk work (side plank or carry). 2–3 sets of mostly 6–10 repetitions at about 75–85% of maximum, stopping 1–3 reps short of failure, lowering under control for 2–3 seconds |
+| Tue | Aerobic | 30–45 min at moderate effort: brisk walk, cycle, swim or easy run |
+| Wed | Aerobic or sport, plus mobility | 30–45 min, plus 10 min of mobility only for a restricted joint |
+| Thu | Strength B and power | Different variations of the same patterns; add 2–4 sets of 3–6 fast repetitions at 30–70% of maximum (jump squats, kettlebell swings, medicine-ball throws) and, if tolerated, low-volume hops or skips |
+| Fri | Rest or easy walk | |
+| Sat | Long aerobic, sport or hike | 45–90 min (vigorous minutes count double) |
+| Sun | Rest | 7–9 hours of sleep every night |
+
+Weekly totals: 150–300 minutes of aerobic activity, two strength days (about 10 hard sets per major muscle group per week), and two or three short balance blocks; a third strength day is optional. If a joint is currently painful, swap in its rehabilitation exercise for the matching pattern and apply the traffic light. Add the relevant sport prevention exercises from the activity chapter.
+
+**Template B: older adult, 65 and over, roughly 3.5–5 hours a week**
+
+| Day | Session | What to do |
+|---|---|---|
+| Mon | Strength, power and balance, 45 min | Sit-to-stand (progress to goblet squat or leg press), step-ups, hip hinge, heel raises, row, press and carry; 2–3 sets of 8–12 repetitions at roughly 70–85% of maximum (effort about 7–8/10); do one or two lifts "as fast as safely possible" on the way up at about 30–60%; then 10 min of balance work (tandem or single-leg stance, stepping, reaching) |
+| Tue | Walk plus balance | 30–45 min walk; 10–15 min of balance work or tai chi |
+| Wed | Strength, power and balance | As Monday, with different variations |
+| Thu | Walk, cycle or swim plus balance | 30–45 min |
+| Fri | Optional third strength session, or a balance class | |
+| Sat | Longer walk or social activity | 45–60 min |
+| Sun | Rest or light activity | |
+
+Balance-challenging activity on at least 3 days a week, and about 3 hours a week in total for people at risk of falls, are widely quoted figures that were not confirmed here. Consider heavier or impact loading for bone health only with medical clearance, because the best bone trial used supervised, screened, high-intensity training that is not a home protocol. **The floor** during illness or a hectic period: two short strength sessions a week at maintained effort, with at least 1–2 sets per exercise for younger adults and 2–3 for older ones ([Spiering 2021](https://pubmed.ncbi.nlm.nih.gov/33629972)).
+
+### A practical weekly checklist
+
+1. **Strength**: two sessions covering every major muscle group, heavy enough to feel hard, or at least the floor session.
+2. **Aerobic**: 150–300 minutes of moderate activity, spread across most days.
+3. **Balance and power**: a few minutes of balance in every warm-up; add fast reps if you are over 65.
+4. **Traffic light**: check pain during exercise and the next morning; hold or step back on amber, cut the aggravating part on red.
+5. **One change at a time**: progress load only after one or two weeks of sessions that met the rules; avoid sudden jumps in distance or intensity.
+6. **Body**: weight stable or heading down if excess, protein at about 1.0–1.6 g/kg/day, 7–9 hours of sleep.
+7. **Review**: every three months, repeat one chapter 9 baseline test and one questionnaire; if you are worse, or red flags appear, climb the triage ladder.
+
+Memory aids for the whole chapter: heavy beats gentle, months beat weeks, hurt is not harm but red is red, and the plan that works is the one you are still doing in a year.
